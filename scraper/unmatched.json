@@ -1,70 +1,82 @@
 [
  {
   "tekst": "mamas favoritt",
-  "antall": 75
+  "antall": 85
  },
  {
   "tekst": "citrus",
-  "antall": 58
+  "antall": 66
  },
  {
   "tekst": "urter",
-  "antall": 52
+  "antall": 53
  },
  {
   "tekst": "vegetardeig",
-  "antall": 42
+  "antall": 49
  },
  {
   "tekst": "mild mahal",
-  "antall": 41
- },
- {
-  "tekst": "svart sesammajones",
-  "antall": 32
+  "antall": 47
  },
  {
   "tekst": "knutekål",
-  "antall": 30
- },
- {
-  "tekst": "kjørvel",
-  "antall": 29
- },
- {
-  "tekst": "jordskokk",
-  "antall": 29
+  "antall": 40
  },
  {
   "tekst": "rødvinssaus",
-  "antall": 28
+  "antall": 38
  },
  {
   "tekst": "jorda rundt",
-  "antall": 28
+  "antall": 33
  },
  {
-  "tekst": "vaniljestang",
-  "antall": 28
- },
- {
-  "tekst": "solsikkefrø",
-  "antall": 26
+  "tekst": "svart sesammajones",
+  "antall": 33
  },
  {
   "tekst": "srirachamajones",
-  "antall": 26
+  "antall": 32
  },
  {
   "tekst": "aprikoschutney",
-  "antall": 26
+  "antall": 32
+ },
+ {
+  "tekst": "kjørvel",
+  "antall": 31
+ },
+ {
+  "tekst": "solsikkefrø",
+  "antall": 28
+ },
+ {
+  "tekst": "mornaysaus",
+  "antall": 28
  },
  {
   "tekst": "bakepotet",
-  "antall": 25
+  "antall": 28
+ },
+ {
+  "tekst": "jordskokk",
+  "antall": 28
  },
  {
   "tekst": "frityrolje",
+  "antall": 27
+ },
+ {
+  "tekst": "vaniljestang",
+  "antall": 26
+ },
+ {
+  "tekst": "tortelloni",
+  "antall": 25
+ },
+ {
+  "tekst": "perlepoteter",
   "antall": 25
  },
  {
@@ -72,71 +84,75 @@
   "antall": 24
  },
  {
-  "tekst": "perlepoteter",
-  "antall": 24
+  "tekst": "worcestersaus",
+  "antall": 23
  },
  {
-  "tekst": "mornaysaus",
+  "tekst": "tørket aprikos",
+  "antall": 23
+ },
+ {
+  "tekst": "landbrød",
+  "antall": 23
+ },
+ {
+  "tekst": "safran",
   "antall": 22
  },
  {
   "tekst": "sweet pickle relish",
-  "antall": 22
- },
- {
-  "tekst": "reinsdyrskav",
-  "antall": 22
- },
- {
-  "tekst": "tortelloni",
   "antall": 21
- },
- {
-  "tekst": "tørket aprikos",
-  "antall": 21
- },
- {
-  "tekst": "worcestersaus",
-  "antall": 19
  },
  {
   "tekst": "pulled beans",
-  "antall": 19
- },
- {
-  "tekst": "valnøttkjerner",
-  "antall": 19
- },
- {
-  "tekst": "landbrød",
-  "antall": 19
- },
- {
-  "tekst": "appelsinjuice",
-  "antall": 18
- },
- {
-  "tekst": "worchestershiresaus",
-  "antall": 18
+  "antall": 20
  },
  {
   "tekst": "mandelpotet",
-  "antall": 18
+  "antall": 20
  },
  {
-  "tekst": "havregryn",
-  "antall": 18
- },
- {
-  "tekst": "safran",
-  "antall": 17
- },
- {
-  "tekst": "eplejuice",
-  "antall": 17
+  "tekst": "valnøttkjerner",
+  "antall": 20
  },
  {
   "tekst": "tyttebærsyltetøy",
+  "antall": 19
+ },
+ {
+  "tekst": "worcestershire sauce",
+  "antall": 19
+ },
+ {
+  "tekst": "worchestershiresaus",
+  "antall": 19
+ },
+ {
+  "tekst": "reinsdyrskav",
+  "antall": 19
+ },
+ {
+  "tekst": "havregryn",
+  "antall": 19
+ },
+ {
+  "tekst": "spisskummenfrø",
+  "antall": 18
+ },
+ {
+  "tekst": "eplejuice",
+  "antall": 18
+ },
+ {
+  "tekst": "veganske",
+  "antall": 17
+ },
+ {
+  "tekst": "brødrasp",
+  "antall": 17
+ },
+ {
+  "tekst": "trøffelolje",
   "antall": 16
  },
  {
@@ -144,11 +160,15 @@
   "antall": 16
  },
  {
-  "tekst": "brødrasp",
+  "tekst": "appelsinjuice",
   "antall": 16
  },
  {
-  "tekst": "worcestershire sauce",
+  "tekst": "bønnespirer",
+  "antall": 16
+ },
+ {
+  "tekst": "brie",
   "antall": 16
  },
  {
@@ -156,35 +176,35 @@
   "antall": 16
  },
  {
-  "tekst": "calabresepesto",
-  "antall": 15
- },
- {
   "tekst": "mørk sjokolade",
+  "antall": 16
+ },
+ {
+  "tekst": "vegansk sesammajones",
   "antall": 15
  },
  {
-  "tekst": "kremet pestodressing",
-  "antall": 14
+  "tekst": "rugbrød",
+  "antall": 15
  },
  {
-  "tekst": "sataysaus",
-  "antall": 14
- },
- {
-  "tekst": "bønnespirer",
-  "antall": 14
- },
- {
-  "tekst": "brie",
-  "antall": 14
+  "tekst": "lammekotelett",
+  "antall": 15
  },
  {
   "tekst": "fiken",
-  "antall": 14
+  "antall": 15
  },
  {
   "tekst": "rosemary",
+  "antall": 15
+ },
+ {
+  "tekst": "brun saus",
+  "antall": 14
+ },
+ {
+  "tekst": "calabresepesto",
   "antall": 14
  },
  {
@@ -192,15 +212,19 @@
   "antall": 13
  },
  {
-  "tekst": "vegansk sesammajones",
+  "tekst": "kremet pestodressing",
   "antall": 13
  },
  {
-  "tekst": "spisskummenfrø",
+  "tekst": "sataysaus",
   "antall": 13
  },
  {
-  "tekst": "rugbrød",
+  "tekst": "ingefærpasta",
+  "antall": 13
+ },
+ {
+  "tekst": "goan xacuti",
   "antall": 13
  },
  {
@@ -208,15 +232,23 @@
   "antall": 13
  },
  {
+  "tekst": "kantarell",
+  "antall": 13
+ },
+ {
+  "tekst": "tyttebær",
+  "antall": 13
+ },
+ {
   "tekst": "einebær",
   "antall": 13
  },
  {
-  "tekst": "brun saus",
-  "antall": 12
+  "tekst": "kokosmasse",
+  "antall": 13
  },
  {
-  "tekst": "goan xacuti",
+  "tekst": "nakkekoteletter av svin",
   "antall": 12
  },
  {
@@ -224,27 +256,23 @@
   "antall": 12
  },
  {
-  "tekst": "kantarell",
-  "antall": 12
- },
- {
-  "tekst": "tyttebær",
-  "antall": 12
- },
- {
   "tekst": "gelatinplater",
   "antall": 12
  },
  {
-  "tekst": "sommerkoteletter",
+  "tekst": "hummer",
   "antall": 12
  },
  {
-  "tekst": "gelatin",
-  "antall": 12
+  "tekst": "østershatter",
+  "antall": 11
  },
  {
-  "tekst": "nakkekoteletter av svin",
+  "tekst": "vegansk srirachamajones",
+  "antall": 11
+ },
+ {
+  "tekst": "vanilla extract",
   "antall": 11
  },
  {
@@ -252,19 +280,51 @@
   "antall": 11
  },
  {
-  "tekst": "hummer",
+  "tekst": "blåmuggost",
   "antall": 11
+ },
+ {
+  "tekst": "wasabi",
+  "antall": 11
+ },
+ {
+  "tekst": "kveitefilet",
+  "antall": 11
+ },
+ {
+  "tekst": "flatbiff av reinsdyr",
+  "antall": 11
+ },
+ {
+  "tekst": "matyoghurt",
+  "antall": 11
+ },
+ {
+  "tekst": "medisterdeig",
+  "antall": 11
+ },
+ {
+  "tekst": "misopasta",
+  "antall": 10
+ },
+ {
+  "tekst": "mung bean sprouts",
+  "antall": 10
+ },
+ {
+  "tekst": "andebryst",
+  "antall": 10
  },
  {
   "tekst": "tynnribbe",
   "antall": 10
  },
  {
-  "tekst": "blåmuggost",
+  "tekst": "rosépepper",
   "antall": 10
  },
  {
-  "tekst": "nykål, sommerkål",
+  "tekst": "alfalfaspirer",
   "antall": 10
  },
  {
@@ -272,15 +332,35 @@
   "antall": 10
  },
  {
-  "tekst": "flatbiff av reinsdyr",
+  "tekst": "perlesukker",
   "antall": 10
  },
  {
-  "tekst": "meny potetmos",
+  "tekst": "konjakk",
   "antall": 10
  },
  {
-  "tekst": "trøffelolje",
+  "tekst": "vaniljekrem",
+  "antall": 10
+ },
+ {
+  "tekst": "finhakkede urter",
+  "antall": 10
+ },
+ {
+  "tekst": "potetsalat",
+  "antall": 10
+ },
+ {
+  "tekst": "rabarbra",
+  "antall": 10
+ },
+ {
+  "tekst": "snake beans",
+  "antall": 10
+ },
+ {
+  "tekst": "knollselleri",
   "antall": 9
  },
  {
@@ -288,15 +368,19 @@
   "antall": 9
  },
  {
-  "tekst": "vanilla extract",
-  "antall": 9
- },
- {
   "tekst": "bean sprouts",
   "antall": 9
  },
  {
-  "tekst": "andebryst",
+  "tekst": "portobellosopp",
+  "antall": 9
+ },
+ {
+  "tekst": "lakserogn",
+  "antall": 9
+ },
+ {
+  "tekst": "nykål, sommerkål",
   "antall": 9
  },
  {
@@ -304,15 +388,11 @@
   "antall": 9
  },
  {
-  "tekst": "kveitefilet",
-  "antall": 9
- },
- {
   "tekst": "fenalår",
   "antall": 9
  },
  {
-  "tekst": "perlesukker",
+  "tekst": "vannmelon",
   "antall": 9
  },
  {
@@ -320,55 +400,43 @@
   "antall": 9
  },
  {
-  "tekst": "konjakk",
+  "tekst": "lettkokte havregryn",
   "antall": 9
  },
  {
-  "tekst": "medisterdeig",
+  "tekst": "lammekraft",
   "antall": 9
  },
  {
-  "tekst": "matyoghurt",
+  "tekst": "lammecarré",
   "antall": 9
  },
  {
-  "tekst": "vaniljekrem",
+  "tekst": "meny potetmos",
   "antall": 9
  },
  {
-  "tekst": "kokosmasse",
+  "tekst": "småløk",
   "antall": 9
  },
  {
-  "tekst": "potetsalat",
+  "tekst": "gelatin",
   "antall": 9
  },
  {
-  "tekst": "rabarbra",
+  "tekst": "persillerøtter",
   "antall": 9
  },
  {
-  "tekst": "østershatter",
+  "tekst": "ponzudressing",
   "antall": 8
  },
  {
-  "tekst": "vegansk srirachamajones",
+  "tekst": "bearnaisesaus",
   "antall": 8
  },
  {
-  "tekst": "fullkornscouscous",
-  "antall": 8
- },
- {
-  "tekst": "rosépepper",
-  "antall": 8
- },
- {
-  "tekst": "lakserogn",
-  "antall": 8
- },
- {
-  "tekst": "wasabi",
+  "tekst": "buttermilk",
   "antall": 8
  },
  {
@@ -376,27 +444,23 @@
   "antall": 8
  },
  {
+  "tekst": "filodeig",
+  "antall": 8
+ },
+ {
   "tekst": "ribbe",
   "antall": 8
  },
  {
-  "tekst": "lettkokte havregryn",
+  "tekst": "manchego",
   "antall": 8
  },
  {
-  "tekst": "sukkerkulør",
-  "antall": 8
- },
- {
-  "tekst": "lammekotelett",
+  "tekst": "sommerkoteletter",
   "antall": 8
  },
  {
   "tekst": "pinnekjøtt",
-  "antall": 8
- },
- {
-  "tekst": "røkt svinekam",
   "antall": 8
  },
  {
@@ -408,27 +472,15 @@
   "antall": 8
  },
  {
-  "tekst": "snake beans",
+  "tekst": "durumhvetemel",
   "antall": 8
  },
  {
-  "tekst": "knollselleri",
+  "tekst": "spart nudelvann",
   "antall": 7
  },
  {
-  "tekst": "ponzudressing",
-  "antall": 7
- },
- {
-  "tekst": "ingefærpasta",
-  "antall": 7
- },
- {
-  "tekst": "buttermilk",
-  "antall": 7
- },
- {
-  "tekst": "mung bean sprouts",
+  "tekst": "kokos",
   "antall": 7
  },
  {
@@ -436,23 +488,7 @@
   "antall": 7
  },
  {
-  "tekst": "portobellosopp",
-  "antall": 7
- },
- {
-  "tekst": "alfalfaspirer",
-  "antall": 7
- },
- {
-  "tekst": "vannmelon",
-  "antall": 7
- },
- {
-  "tekst": "solbærsirup",
-  "antall": 7
- },
- {
-  "tekst": "manchego",
+  "tekst": "sukkerkulør",
   "antall": 7
  },
  {
@@ -460,15 +496,23 @@
   "antall": 7
  },
  {
+  "tekst": "solbærsirup",
+  "antall": 7
+ },
+ {
+  "tekst": "hvit saus",
+  "antall": 7
+ },
+ {
+  "tekst": "medisterfarse",
+  "antall": 7
+ },
+ {
   "tekst": "tørket steinsopp",
   "antall": 7
  },
  {
-  "tekst": "lammekraft",
-  "antall": 7
- },
- {
-  "tekst": "lammecarré",
+  "tekst": "lammeskav",
   "antall": 7
  },
  {
@@ -476,27 +520,15 @@
   "antall": 7
  },
  {
-  "tekst": "baby leaf mix",
-  "antall": 7
- },
- {
-  "tekst": "vaniljeis",
-  "antall": 7
- },
- {
   "tekst": "mandelmel",
   "antall": 7
  },
  {
-  "tekst": "durumhvetemel",
+  "tekst": "baby leaf mix",
   "antall": 7
  },
  {
-  "tekst": "persillerøtter",
-  "antall": 7
- },
- {
-  "tekst": "småløk",
+  "tekst": "rakfiskfilet",
   "antall": 7
  },
  {
@@ -504,15 +536,27 @@
   "antall": 7
  },
  {
-  "tekst": "bearnaisesaus",
-  "antall": 6
+  "tekst": "noriark",
+  "antall": 7
  },
  {
-  "tekst": "plomme",
+  "tekst": "bambusmatte",
+  "antall": 7
+ },
+ {
+  "tekst": "fullkornscouscous",
   "antall": 6
  },
  {
   "tekst": "sterk kaffe",
+  "antall": 6
+ },
+ {
+  "tekst": "ripsgelé",
+  "antall": 6
+ },
+ {
+  "tekst": "surkål",
   "antall": 6
  },
  {
@@ -528,7 +572,7 @@
   "antall": 6
  },
  {
-  "tekst": "filodeig",
+  "tekst": "marinert grillribbe",
   "antall": 6
  },
  {
@@ -540,11 +584,7 @@
   "antall": 6
  },
  {
-  "tekst": "puylinser",
-  "antall": 6
- },
- {
-  "tekst": "hokkaidogresskar",
+  "tekst": "kakaopulver",
   "antall": 6
  },
  {
@@ -556,11 +596,11 @@
   "antall": 6
  },
  {
-  "tekst": "spekepølse",
+  "tekst": "skreifilet",
   "antall": 6
  },
  {
-  "tekst": "skreifilet",
+  "tekst": "sherry",
   "antall": 6
  },
  {
@@ -568,7 +608,19 @@
   "antall": 6
  },
  {
+  "tekst": "røkt svinekam",
+  "antall": 6
+ },
+ {
+  "tekst": "lakseloin",
+  "antall": 6
+ },
+ {
   "tekst": "papaya",
+  "antall": 6
+ },
+ {
+  "tekst": "spareribs",
   "antall": 6
  },
  {
@@ -576,7 +628,19 @@
   "antall": 6
  },
  {
-  "tekst": "hamburgere",
+  "tekst": "vaniljeis",
+  "antall": 6
+ },
+ {
+  "tekst": "selbu blå",
+  "antall": 6
+ },
+ {
+  "tekst": "kjøttboller",
+  "antall": 6
+ },
+ {
+  "tekst": "romano mix",
   "antall": 6
  },
  {
@@ -584,7 +648,7 @@
   "antall": 6
  },
  {
-  "tekst": "rakfiskfilet",
+  "tekst": "jicama",
   "antall": 6
  },
  {
@@ -592,15 +656,27 @@
   "antall": 6
  },
  {
-  "tekst": "bringebærsyltetøy",
+  "tekst": "ice cubes",
   "antall": 6
  },
  {
-  "tekst": "misopasta",
+  "tekst": "pig ears",
   "antall": 6
  },
  {
-  "tekst": "ground nutmeg",
+  "tekst": "pig’s liver",
+  "antall": 6
+ },
+ {
+  "tekst": "cooking procedure",
+  "antall": 6
+ },
+ {
+  "tekst": "unripe jackfruit",
+  "antall": 6
+ },
+ {
+  "tekst": "hello sunrise",
   "antall": 5
  },
  {
@@ -612,15 +688,39 @@
   "antall": 5
  },
  {
+  "tekst": "grapefrukt",
+  "antall": 5
+ },
+ {
+  "tekst": "plomme",
+  "antall": 5
+ },
+ {
   "tekst": "nori ark",
   "antall": 5
  },
  {
-  "tekst": "surkål",
+  "tekst": "pul biber",
+  "antall": 5
+ },
+ {
+  "tekst": "béarnaisesaus",
+  "antall": 5
+ },
+ {
+  "tekst": "lammebog",
+  "antall": 5
+ },
+ {
+  "tekst": "rørt tyttebær",
   "antall": 5
  },
  {
   "tekst": "hvetekli",
+  "antall": 5
+ },
+ {
+  "tekst": "kokosflak",
   "antall": 5
  },
  {
@@ -632,31 +732,27 @@
   "antall": 5
  },
  {
-  "tekst": "ripsgelé",
-  "antall": 5
- },
- {
   "tekst": "glutenfrie havregryn",
   "antall": 5
  },
  {
-  "tekst": "hvit saus",
+  "tekst": "flintstek",
   "antall": 5
  },
  {
-  "tekst": "marinert grillribbe",
+  "tekst": "sjøkreps",
   "antall": 5
  },
  {
-  "tekst": "medisterfarse",
+  "tekst": "hokkaidogresskar",
   "antall": 5
  },
  {
-  "tekst": "kakaopulver",
+  "tekst": "chilikrydder",
   "antall": 5
  },
  {
-  "tekst": "lammeskav",
+  "tekst": "urtesmør",
   "antall": 5
  },
  {
@@ -664,11 +760,15 @@
   "antall": 5
  },
  {
-  "tekst": "sherry",
+  "tekst": "appelsinskall",
   "antall": 5
  },
  {
-  "tekst": "lakseloin",
+  "tekst": "m fåretarm",
+  "antall": 5
+ },
+ {
+  "tekst": "spekepølse",
   "antall": 5
  },
  {
@@ -680,7 +780,7 @@
   "antall": 5
  },
  {
-  "tekst": "spareribs",
+  "tekst": "pitahaya",
   "antall": 5
  },
  {
@@ -696,15 +796,23 @@
   "antall": 5
  },
  {
-  "tekst": "finhakkede urter",
-  "antall": 5
- },
- {
   "tekst": "vegetarbiter",
   "antall": 5
  },
  {
   "tekst": "ferdigstekt ribbe",
+  "antall": 5
+ },
+ {
+  "tekst": "kryddersmør",
+  "antall": 5
+ },
+ {
+  "tekst": "plommer",
+  "antall": 5
+ },
+ {
+  "tekst": "hamburgere",
   "antall": 5
  },
  {
@@ -716,39 +824,39 @@
   "antall": 5
  },
  {
+  "tekst": "chiafrø",
+  "antall": 5
+ },
+ {
+  "tekst": "honningmelon",
+  "antall": 5
+ },
+ {
+  "tekst": "gryr matfløyel",
+  "antall": 5
+ },
+ {
   "tekst": "tørket frukt",
   "antall": 5
  },
  {
-  "tekst": "kokosflak",
+  "tekst": "potetmos",
   "antall": 5
  },
  {
-  "tekst": "klementiner",
+  "tekst": "tørkede aprikoser",
   "antall": 5
  },
  {
-  "tekst": "urtesmør",
+  "tekst": "mangochutney",
   "antall": 5
  },
  {
-  "tekst": "romano mix",
-  "antall": 5
- },
- {
-  "tekst": "selbu blå",
+  "tekst": "wonton wrapper",
   "antall": 5
  },
  {
   "tekst": "pig liver",
-  "antall": 5
- },
- {
-  "tekst": "ice cubes",
-  "antall": 5
- },
- {
-  "tekst": "pig ears",
   "antall": 5
  },
  {
@@ -760,28 +868,16 @@
   "antall": 5
  },
  {
-  "tekst": "unripe jackfruit",
-  "antall": 5
- },
- {
-  "tekst": "cooking procedure",
-  "antall": 5
- },
- {
   "tekst": "nan",
   "antall": 5
  },
  {
-  "tekst": "fishsauce",
+  "tekst": "bringebærsyltetøy",
   "antall": 5
  },
  {
-  "tekst": "veganske",
-  "antall": 4
- },
- {
-  "tekst": "kokos",
-  "antall": 4
+  "tekst": "melisdryss",
+  "antall": 5
  },
  {
   "tekst": "tyttebærmarmelade",
@@ -792,7 +888,19 @@
   "antall": 4
  },
  {
+  "tekst": "ground nutmeg",
+  "antall": 4
+ },
+ {
   "tekst": "meatballs",
+  "antall": 4
+ },
+ {
+  "tekst": "sweet relish",
+  "antall": 4
+ },
+ {
+  "tekst": "7-up",
   "antall": 4
  },
  {
@@ -804,15 +912,11 @@
   "antall": 4
  },
  {
-  "tekst": "kamias",
+  "tekst": "singkamas, and 1/2-inch cubes",
   "antall": 4
  },
  {
   "tekst": "dry sherry",
-  "antall": 4
- },
- {
-  "tekst": "grapefrukt",
   "antall": 4
  },
  {
@@ -828,11 +932,15 @@
   "antall": 4
  },
  {
-  "tekst": "lammebog",
+  "tekst": "ponzusaus",
   "antall": 4
  },
  {
-  "tekst": "rørt tyttebær",
+  "tekst": "ramsløk",
+  "antall": 4
+ },
+ {
+  "tekst": "hvalkjøtt",
   "antall": 4
  },
  {
@@ -840,7 +948,31 @@
   "antall": 4
  },
  {
+  "tekst": "elghakk",
+  "antall": 4
+ },
+ {
+  "tekst": "kyllingbuljongterning",
+  "antall": 4
+ },
+ {
+  "tekst": "rispapir",
+  "antall": 4
+ },
+ {
+  "tekst": "valmuefrø",
+  "antall": 4
+ },
+ {
+  "tekst": "grovhakkede valnøttkjerner",
+  "antall": 4
+ },
+ {
   "tekst": "østers",
+  "antall": 4
+ },
+ {
+  "tekst": "limejuice",
   "antall": 4
  },
  {
@@ -848,11 +980,11 @@
   "antall": 4
  },
  {
-  "tekst": "breiflabbfilet",
+  "tekst": "kongekrabbe",
   "antall": 4
  },
  {
-  "tekst": "appelsinskall",
+  "tekst": "breiflabbfilet",
   "antall": 4
  },
  {
@@ -860,7 +992,7 @@
   "antall": 4
  },
  {
-  "tekst": "béarnaisesaus",
+  "tekst": "puylinser",
   "antall": 4
  },
  {
@@ -876,23 +1008,27 @@
   "antall": 4
  },
  {
-  "tekst": "ramsløk",
-  "antall": 4
- },
- {
   "tekst": "krepsehaler",
   "antall": 4
  },
  {
-  "tekst": "sølvløk",
+  "tekst": "salatmix",
   "antall": 4
  },
  {
-  "tekst": "valmuefrø",
+  "tekst": "harissa",
+  "antall": 4
+ },
+ {
+  "tekst": "potetchips",
   "antall": 4
  },
  {
   "tekst": "lompe",
+  "antall": 4
+ },
+ {
+  "tekst": "medisterpølse",
   "antall": 4
  },
  {
@@ -904,7 +1040,11 @@
   "antall": 4
  },
  {
-  "tekst": "kongekrabbe",
+  "tekst": "sichuanpepper",
+  "antall": 4
+ },
+ {
+  "tekst": "nypotet",
   "antall": 4
  },
  {
@@ -916,15 +1056,7 @@
   "antall": 4
  },
  {
-  "tekst": "sjøkreps",
-  "antall": 4
- },
- {
   "tekst": "maismel",
-  "antall": 4
- },
- {
-  "tekst": "pitahaya",
   "antall": 4
  },
  {
@@ -936,11 +1068,7 @@
   "antall": 4
  },
  {
-  "tekst": "kryddersmør",
-  "antall": 4
- },
- {
-  "tekst": "plommer",
+  "tekst": "fikenmarmelade",
   "antall": 4
  },
  {
@@ -952,11 +1080,7 @@
   "antall": 4
  },
  {
-  "tekst": "créme fraîche",
-  "antall": 4
- },
- {
-  "tekst": "gryr matfløyel",
+  "tekst": "hoi sin saus",
   "antall": 4
  },
  {
@@ -964,19 +1088,43 @@
   "antall": 4
  },
  {
-  "tekst": "melon",
-  "antall": 4
- },
- {
   "tekst": "nykål",
   "antall": 4
  },
  {
-  "tekst": "pastaplater",
+  "tekst": "sommerkål",
   "antall": 4
  },
  {
-  "tekst": "kjøttboller",
+  "tekst": "klementiner",
+  "antall": 4
+ },
+ {
+  "tekst": "chimichurri",
+  "antall": 4
+ },
+ {
+  "tekst": "angus culotte",
+  "antall": 4
+ },
+ {
+  "tekst": "kalkun",
+  "antall": 4
+ },
+ {
+  "tekst": "gelatinpulver",
+  "antall": 4
+ },
+ {
+  "tekst": "selskapserter",
+  "antall": 4
+ },
+ {
+  "tekst": "sjokolade",
+  "antall": 4
+ },
+ {
+  "tekst": "bjørnebær",
   "antall": 4
  },
  {
@@ -988,35 +1136,35 @@
   "antall": 4
  },
  {
+  "tekst": "kryddersildfileter",
+  "antall": 4
+ },
+ {
+  "tekst": "byggrynsris",
+  "antall": 4
+ },
+ {
   "tekst": "appelsinsaft",
   "antall": 4
  },
  {
-  "tekst": "mangochutney",
+  "tekst": "angus biffsnadder",
   "antall": 4
  },
  {
-  "tekst": "pepperoni",
+  "tekst": "physalis",
   "antall": 4
  },
  {
-  "tekst": "limejuice",
+  "tekst": "jackfruit",
   "antall": 4
  },
  {
-  "tekst": "wonton wrapper",
+  "tekst": "noodles",
   "antall": 4
  },
  {
-  "tekst": "jicama",
-  "antall": 4
- },
- {
-  "tekst": "pig’s liver",
-  "antall": 4
- },
- {
-  "tekst": "knorr ginataang gulay recipe mix",
+  "tekst": "ox tripe",
   "antall": 4
  },
  {
@@ -1024,31 +1172,27 @@
   "antall": 4
  },
  {
-  "tekst": "melisdryss",
+  "tekst": "søte havrekjeks",
   "antall": 4
  },
  {
-  "tekst": "havrekjeks",
+  "tekst": "kimchi",
   "antall": 4
  },
  {
-  "tekst": "noriark",
-  "antall": 4
- },
- {
-  "tekst": "bambusmatte",
-  "antall": 4
- },
- {
-  "tekst": "spart nudelvann",
+  "tekst": "homemade broth",
   "antall": 3
  },
  {
-  "tekst": "sweet relish",
+  "tekst": "sweet gherkins pickles",
   "antall": 3
  },
  {
-  "tekst": "calabasa, and 1-inch cubes",
+  "tekst": "kamias",
+  "antall": 3
+ },
+ {
+  "tekst": "canola",
   "antall": 3
  },
  {
@@ -1064,7 +1208,15 @@
   "antall": 3
  },
  {
+  "tekst": "tonkatsu sauce",
+  "antall": 3
+ },
+ {
   "tekst": "andelår",
+  "antall": 3
+ },
+ {
+  "tekst": "suovas eller reinsdyrskav",
   "antall": 3
  },
  {
@@ -1072,7 +1224,7 @@
   "antall": 3
  },
  {
-  "tekst": "pul biber",
+  "tekst": "chilipaste",
   "antall": 3
  },
  {
@@ -1080,7 +1232,31 @@
   "antall": 3
  },
  {
+  "tekst": "aïoli",
+  "antall": 3
+ },
+ {
+  "tekst": "camembert",
+  "antall": 3
+ },
+ {
   "tekst": "crabsticks",
+  "antall": 3
+ },
+ {
+  "tekst": "smult",
+  "antall": 3
+ },
+ {
+  "tekst": "næringsgjær",
+  "antall": 3
+ },
+ {
+  "tekst": "lettsaltet svineknoke",
+  "antall": 3
+ },
+ {
+  "tekst": "kålrotstappe",
   "antall": 3
  },
  {
@@ -1092,23 +1268,7 @@
   "antall": 3
  },
  {
-  "tekst": "malt anis",
-  "antall": 3
- },
- {
-  "tekst": "kyllingbuljongterning",
-  "antall": 3
- },
- {
-  "tekst": "rispapir",
-  "antall": 3
- },
- {
-  "tekst": "flintstek",
-  "antall": 3
- },
- {
-  "tekst": "grovhakkede valnøttkjerner",
+  "tekst": "anisfrø",
   "antall": 3
  },
  {
@@ -1128,39 +1288,35 @@
   "antall": 3
  },
  {
-  "tekst": "aïoli",
-  "antall": 3
- },
- {
-  "tekst": "chilikrydder",
-  "antall": 3
- },
- {
   "tekst": "bringebæreddik",
   "antall": 3
  },
  {
-  "tekst": "m fåretarm",
+  "tekst": "smal svinetarm 28/30 eller fåretarm 24/26 eller 26/28",
   "antall": 3
  },
  {
-  "tekst": "salatmix",
+  "tekst": "sølvløk",
   "antall": 3
  },
  {
-  "tekst": "harissa",
+  "tekst": "laksekotelett",
   "antall": 3
  },
  {
-  "tekst": "kålrotstappe",
+  "tekst": "kjebog",
   "antall": 3
  },
  {
-  "tekst": "potetchips",
+  "tekst": "kyllinglever",
   "antall": 3
  },
  {
-  "tekst": "medisterpølse",
+  "tekst": "havreris",
+  "antall": 3
+ },
+ {
+  "tekst": "sylte",
   "antall": 3
  },
  {
@@ -1176,7 +1332,15 @@
   "antall": 3
  },
  {
-  "tekst": "nypotet",
+  "tekst": "ferdigstekt kyllingkjøtt",
+  "antall": 3
+ },
+ {
+  "tekst": "rester av ferdigdampet pinnekjøtt",
+  "antall": 3
+ },
+ {
+  "tekst": "gorgonzola",
   "antall": 3
  },
  {
@@ -1184,27 +1348,15 @@
   "antall": 3
  },
  {
-  "tekst": "lettsaltet svineknoke",
-  "antall": 3
- },
- {
-  "tekst": "skreifilet eller skreiloin",
-  "antall": 3
- },
- {
-  "tekst": "rundstykke",
-  "antall": 3
- },
- {
   "tekst": "formloff",
   "antall": 3
  },
  {
-  "tekst": "sommerskinke",
+  "tekst": "rips",
   "antall": 3
  },
  {
-  "tekst": "rips",
+  "tekst": "meny biffkrydder",
   "antall": 3
  },
  {
@@ -1216,11 +1368,19 @@
   "antall": 3
  },
  {
+  "tekst": "kokoskrem",
+  "antall": 3
+ },
+ {
   "tekst": "klippfisk",
   "antall": 3
  },
  {
   "tekst": "baconburger",
+  "antall": 3
+ },
+ {
+  "tekst": "mørbradbiffer",
   "antall": 3
  },
  {
@@ -1232,15 +1392,19 @@
   "antall": 3
  },
  {
-  "tekst": "baguetteskiver",
-  "antall": 3
- },
- {
   "tekst": "angusburgere",
   "antall": 3
  },
  {
-  "tekst": "fikenmarmelade",
+  "tekst": "baguetteskiver",
+  "antall": 3
+ },
+ {
+  "tekst": "angusburger",
+  "antall": 3
+ },
+ {
+  "tekst": "østavind",
   "antall": 3
  },
  {
@@ -1252,15 +1416,19 @@
   "antall": 3
  },
  {
+  "tekst": "hvitløkfedd",
+  "antall": 3
+ },
+ {
   "tekst": "bakekakao",
   "antall": 3
  },
  {
-  "tekst": "elghakk",
+  "tekst": "créme fraîche",
   "antall": 3
  },
  {
-  "tekst": "chiafrø",
+  "tekst": "vaniljeekstrakt",
   "antall": 3
  },
  {
@@ -1268,7 +1436,7 @@
   "antall": 3
  },
  {
-  "tekst": "hoi sin saus",
+  "tekst": "cognac",
   "antall": 3
  },
  {
@@ -1276,11 +1444,19 @@
   "antall": 3
  },
  {
-  "tekst": "potetmos",
+  "tekst": "melon",
   "antall": 3
  },
  {
-  "tekst": "sommerkål",
+  "tekst": "jyttemel arv",
+  "antall": 3
+ },
+ {
+  "tekst": "redikker",
+  "antall": 3
+ },
+ {
+  "tekst": "meny bbq glaze",
   "antall": 3
  },
  {
@@ -1292,7 +1468,7 @@
   "antall": 3
  },
  {
-  "tekst": "hvitløkfedd",
+  "tekst": "pastaplater",
   "antall": 3
  },
  {
@@ -1300,23 +1476,7 @@
   "antall": 3
  },
  {
-  "tekst": "chimichurri",
-  "antall": 3
- },
- {
-  "tekst": "kalkun",
-  "antall": 3
- },
- {
-  "tekst": "selskapserter",
-  "antall": 3
- },
- {
-  "tekst": "sjokolade",
-  "antall": 3
- },
- {
-  "tekst": "tørkede aprikoser",
+  "tekst": "lodderogn",
   "antall": 3
  },
  {
@@ -1328,6 +1488,10 @@
   "antall": 3
  },
  {
+  "tekst": "blåbærsyltetøy",
+  "antall": 3
+ },
+ {
   "tekst": "meny klassisk brun saus",
   "antall": 3
  },
@@ -1336,7 +1500,15 @@
   "antall": 3
  },
  {
-  "tekst": "bjørnebær",
+  "tekst": "vegetarburger",
+  "antall": 3
+ },
+ {
+  "tekst": "meny ratatouille",
+  "antall": 3
+ },
+ {
+  "tekst": "salvieblader",
   "antall": 3
  },
  {
@@ -1344,11 +1516,11 @@
   "antall": 3
  },
  {
-  "tekst": "byggrynsris",
+  "tekst": "lakseburger",
   "antall": 3
  },
  {
-  "tekst": "lakseburger",
+  "tekst": "pepperoni",
   "antall": 3
  },
  {
@@ -1360,15 +1532,15 @@
   "antall": 3
  },
  {
-  "tekst": "vinaigrette",
+  "tekst": "gruyere",
   "antall": 3
  },
  {
-  "tekst": "angus biffsnadder",
+  "tekst": "syltetøy",
   "antall": 3
  },
  {
-  "tekst": "skreiloin",
+  "tekst": "nellikspiker",
   "antall": 3
  },
  {
@@ -1380,11 +1552,7 @@
   "antall": 3
  },
  {
-  "tekst": "physalis",
-  "antall": 3
- },
- {
-  "tekst": "honningmelon",
+  "tekst": "cantalopemelon",
   "antall": 3
  },
  {
@@ -1392,7 +1560,11 @@
   "antall": 3
  },
  {
-  "tekst": "purple yam",
+  "tekst": "beer",
+  "antall": 3
+ },
+ {
+  "tekst": "pico de gallo",
   "antall": 3
  },
  {
@@ -1400,15 +1572,19 @@
   "antall": 3
  },
  {
-  "tekst": "noodles",
+  "tekst": "half and half",
   "antall": 3
  },
  {
-  "tekst": "ox tripe",
+  "tekst": "orange juice",
   "antall": 3
  },
  {
   "tekst": "anchovies",
+  "antall": 3
+ },
+ {
+  "tekst": "knorr ginataang gulay recipe mix",
   "antall": 3
  },
  {
@@ -1420,24 +1596,28 @@
   "antall": 3
  },
  {
-  "tekst": "pikekyss",
+  "tekst": "fishsauce",
   "antall": 3
  },
  {
-  "tekst": "hvitt perlesukker",
+  "tekst": "bringebærsyltetøy eller annet syltetøy",
   "antall": 3
  },
  {
-  "tekst": "oksefond",
+  "tekst": "linfrø",
   "antall": 3
  },
  {
-  "tekst": "søte havrekjeks",
+  "tekst": "syltetøyglass",
   "antall": 3
  },
  {
-  "tekst": "chilipaste",
+  "tekst": "krydderurter",
   "antall": 3
+ },
+ {
+  "tekst": "umamisaus",
+  "antall": 2
  },
  {
   "tekst": "baharat kryddermiks",
@@ -1452,7 +1632,11 @@
   "antall": 2
  },
  {
-  "tekst": "hello sunrise",
+  "tekst": "havabbor",
+  "antall": 2
+ },
+ {
+  "tekst": "oysters,, well",
   "antall": 2
  },
  {
@@ -1464,7 +1648,7 @@
   "antall": 2
  },
  {
-  "tekst": "homemade broth",
+  "tekst": "poaching liquid",
   "antall": 2
  },
  {
@@ -1476,15 +1660,27 @@
   "antall": 2
  },
  {
-  "tekst": "7-up",
-  "antall": 2
- },
- {
   "tekst": "frog legs",
   "antall": 2
  },
  {
-  "tekst": "sweet gherkins pickles",
+  "tekst": "danggit",
+  "antall": 2
+ },
+ {
+  "tekst": "calabasa, and 1-inch cubes",
+  "antall": 2
+ },
+ {
+  "tekst": "broth, reserved from cooking tripe",
+  "antall": 2
+ },
+ {
+  "tekst": "chestnuts",
+  "antall": 2
+ },
+ {
+  "tekst": "liver, 1-inch strips",
   "antall": 2
  },
  {
@@ -1492,15 +1688,19 @@
   "antall": 2
  },
  {
-  "tekst": "canola",
-  "antall": 2
- },
- {
   "tekst": "liver",
   "antall": 2
  },
  {
-  "tekst": "baby back ribs, serving portions",
+  "tekst": "4 cups ubod, matchsticks",
+  "antall": 2
+ },
+ {
+  "tekst": "nonstick cooking spray",
+  "antall": 2
+ },
+ {
+  "tekst": "saffron threads",
   "antall": 2
  },
  {
@@ -1508,23 +1708,7 @@
   "antall": 2
  },
  {
-  "tekst": "singkamas, and 1/2-inch cubes",
-  "antall": 2
- },
- {
-  "tekst": "furikake",
-  "antall": 2
- },
- {
-  "tekst": "nori seaweed sheets",
-  "antall": 2
- },
- {
-  "tekst": "tonkatsu sauce",
-  "antall": 2
- },
- {
-  "tekst": "silverfish, well",
+  "tekst": "pig face )",
   "antall": 2
  },
  {
@@ -1544,15 +1728,27 @@
   "antall": 2
  },
  {
-  "tekst": "suovas eller reinsdyrskav",
+  "tekst": "reddikspirer",
   "antall": 2
  },
  {
-  "tekst": "ponzusaus",
+  "tekst": "utvannet klippfisk",
+  "antall": 2
+ },
+ {
+  "tekst": "hermetiske vannkastanjer",
   "antall": 2
  },
  {
   "tekst": "fullkorntorilla",
+  "antall": 2
+ },
+ {
+  "tekst": "benfritt kjekjøtt",
+  "antall": 2
+ },
+ {
+  "tekst": "koreansk chilipaste",
   "antall": 2
  },
  {
@@ -1561,6 +1757,14 @@
  },
  {
   "tekst": "eplejuice til spraying",
+  "antall": 2
+ },
+ {
+  "tekst": "hamburger",
+  "antall": 2
+ },
+ {
+  "tekst": "hamburgerdressing",
   "antall": 2
  },
  {
@@ -1576,7 +1780,11 @@
   "antall": 2
  },
  {
-  "tekst": "næringsgjær",
+  "tekst": "rundstykke",
+  "antall": 2
+ },
+ {
+  "tekst": "lammenyre",
   "antall": 2
  },
  {
@@ -1588,7 +1796,11 @@
   "antall": 2
  },
  {
-  "tekst": "anisfrø",
+  "tekst": "malt anis",
+  "antall": 2
+ },
+ {
+  "tekst": "urter eller spirer",
   "antall": 2
  },
  {
@@ -1597,6 +1809,10 @@
  },
  {
   "tekst": "tørkede dadler",
+  "antall": 2
+ },
+ {
+  "tekst": "miso",
   "antall": 2
  },
  {
@@ -1624,6 +1840,14 @@
   "antall": 2
  },
  {
+  "tekst": "halloumiost",
+  "antall": 2
+ },
+ {
+  "tekst": "havremel",
+  "antall": 2
+ },
+ {
   "tekst": "aprikos",
   "antall": 2
  },
@@ -1640,14 +1864,6 @@
   "antall": 2
  },
  {
-  "tekst": "smal svinetarm 28/30 eller fåretarm 24/26 eller 26/28",
-  "antall": 2
- },
- {
-  "tekst": "hvalkjøtt",
-  "antall": 2
- },
- {
   "tekst": "klippfisk loin",
   "antall": 2
  },
@@ -1660,15 +1876,11 @@
   "antall": 2
  },
  {
-  "tekst": "laksekotelett",
-  "antall": 2
- },
- {
   "tekst": "kalvestek",
   "antall": 2
  },
  {
-  "tekst": "kjebog",
+  "tekst": "eplecider",
   "antall": 2
  },
  {
@@ -1680,15 +1892,7 @@
   "antall": 2
  },
  {
-  "tekst": "kyllinglever",
-  "antall": 2
- },
- {
-  "tekst": "havreris",
-  "antall": 2
- },
- {
-  "tekst": "halloumiost",
+  "tekst": "konjakk eller akevitt",
   "antall": 2
  },
  {
@@ -1696,11 +1900,11 @@
   "antall": 2
  },
  {
-  "tekst": "sylte",
+  "tekst": "ørretrogn",
   "antall": 2
  },
  {
-  "tekst": "ørretrogn",
+  "tekst": "ferdig potetmos",
   "antall": 2
  },
  {
@@ -1709,6 +1913,10 @@
  },
  {
   "tekst": "valnøttkjerner eller hasselnøttkjerner",
+  "antall": 2
+ },
+ {
+  "tekst": "ananasjuice",
   "antall": 2
  },
  {
@@ -1724,10 +1932,6 @@
   "antall": 2
  },
  {
-  "tekst": "ferdigstekt kyllingkjøtt",
-  "antall": 2
- },
- {
   "tekst": "ananasring",
   "antall": 2
  },
@@ -1736,27 +1940,11 @@
   "antall": 2
  },
  {
-  "tekst": "miso",
-  "antall": 2
- },
- {
-  "tekst": "sichuanpepper",
-  "antall": 2
- },
- {
   "tekst": "cæsar dressing",
   "antall": 2
  },
  {
-  "tekst": "rester av ferdigdampet pinnekjøtt",
-  "antall": 2
- },
- {
   "tekst": "multer",
-  "antall": 2
- },
- {
-  "tekst": "gorgonzola",
   "antall": 2
  },
  {
@@ -1776,19 +1964,11 @@
   "antall": 2
  },
  {
-  "tekst": "reinsdyrkraft",
-  "antall": 2
- },
- {
   "tekst": "solbær",
   "antall": 2
  },
  {
   "tekst": "tynnribbe eller familieribbe",
-  "antall": 2
- },
- {
-  "tekst": "hønsekjøtt",
   "antall": 2
  },
  {
@@ -1800,19 +1980,11 @@
   "antall": 2
  },
  {
-  "tekst": "steelcut havre eller andre havregryn",
-  "antall": 2
- },
- {
-  "tekst": "havremel eller lettkokte havregryn",
+  "tekst": "tamarindvann",
   "antall": 2
  },
  {
   "tekst": "stk. klementin",
-  "antall": 2
- },
- {
-  "tekst": "hermetiske tomatbønner",
   "antall": 2
  },
  {
@@ -1824,19 +1996,19 @@
   "antall": 2
  },
  {
+  "tekst": "skreifilet eller skreiloin",
+  "antall": 2
+ },
+ {
   "tekst": "eggerøre",
   "antall": 2
  },
  {
-  "tekst": "urter eller spirer",
+  "tekst": "sommerskinke",
   "antall": 2
  },
  {
-  "tekst": "fullkornspagetti",
-  "antall": 2
- },
- {
-  "tekst": "ferdigstekt kyllingkjøtt eller andre rester",
+  "tekst": "makrellfilet",
   "antall": 2
  },
  {
@@ -1844,11 +2016,11 @@
   "antall": 2
  },
  {
-  "tekst": "spiselige blomster",
+  "tekst": "grovhakkede pecannøtter",
   "antall": 2
  },
  {
-  "tekst": "valnøtt",
+  "tekst": "spiselige blomster",
   "antall": 2
  },
  {
@@ -1856,11 +2028,7 @@
   "antall": 2
  },
  {
-  "tekst": "meny biffkrydder",
-  "antall": 2
- },
- {
-  "tekst": "kokoskrem",
+  "tekst": "angus denver steak",
   "antall": 2
  },
  {
@@ -1872,11 +2040,11 @@
   "antall": 2
  },
  {
-  "tekst": "mørbradbiffer",
+  "tekst": "timianblader",
   "antall": 2
  },
  {
-  "tekst": "grønn & salattopping",
+  "tekst": "reinsdyrkjøtt",
   "antall": 2
  },
  {
@@ -1892,6 +2060,10 @@
   "antall": 2
  },
  {
+  "tekst": "chipotlemajones",
+  "antall": 2
+ },
+ {
   "tekst": "ferdigstekte buffalo wings",
   "antall": 2
  },
@@ -1900,19 +2072,7 @@
   "antall": 2
  },
  {
-  "tekst": "angusburger",
-  "antall": 2
- },
- {
   "tekst": "angus burger",
-  "antall": 2
- },
- {
-  "tekst": "hamburger",
-  "antall": 2
- },
- {
-  "tekst": "østavind",
   "antall": 2
  },
  {
@@ -1956,11 +2116,7 @@
   "antall": 2
  },
  {
-  "tekst": "vaniljeekstrakt",
-  "antall": 2
- },
- {
-  "tekst": "camembert",
+  "tekst": "råkost mix",
   "antall": 2
  },
  {
@@ -1968,7 +2124,7 @@
   "antall": 2
  },
  {
-  "tekst": "smult",
+  "tekst": "reinskav",
   "antall": 2
  },
  {
@@ -1984,7 +2140,11 @@
   "antall": 2
  },
  {
-  "tekst": "cognac",
+  "tekst": "flat iron steak",
+  "antall": 2
+ },
+ {
+  "tekst": "saltstenger",
   "antall": 2
  },
  {
@@ -1996,15 +2156,15 @@
   "antall": 2
  },
  {
-  "tekst": "jyttemel arv",
-  "antall": 2
- },
- {
   "tekst": "gruyère",
   "antall": 2
  },
  {
-  "tekst": "redikker",
+  "tekst": "hollandaise saus",
+  "antall": 2
+ },
+ {
+  "tekst": "marinert flintstek",
   "antall": 2
  },
  {
@@ -2012,19 +2172,15 @@
   "antall": 2
  },
  {
-  "tekst": "meny bbq glaze",
+  "tekst": "marinade",
   "antall": 2
  },
  {
-  "tekst": "lodderogn",
+  "tekst": "gyros kjøtt",
   "antall": 2
  },
  {
-  "tekst": "sunniva appelsinjuice",
-  "antall": 2
- },
- {
-  "tekst": "angus culotte",
+  "tekst": "crispi mix",
   "antall": 2
  },
  {
@@ -2036,11 +2192,31 @@
   "antall": 2
  },
  {
-  "tekst": "gelatinpulver",
+  "tekst": "lakseside",
   "antall": 2
  },
  {
   "tekst": "taleggio",
+  "antall": 2
+ },
+ {
+  "tekst": "ferdig pinnekjøtt",
+  "antall": 2
+ },
+ {
+  "tekst": "kraftkar",
+  "antall": 2
+ },
+ {
+  "tekst": "kryddersildfilet",
+  "antall": 2
+ },
+ {
+  "tekst": "pepperkaker",
+  "antall": 2
+ },
+ {
+  "tekst": "burger av kalkun",
   "antall": 2
  },
  {
@@ -2052,11 +2228,11 @@
   "antall": 2
  },
  {
-  "tekst": "vegetarburger",
+  "tekst": "rucculasalat",
   "antall": 2
  },
  {
-  "tekst": "rucculasalat",
+  "tekst": "kikertlake",
   "antall": 2
  },
  {
@@ -2064,11 +2240,7 @@
   "antall": 2
  },
  {
-  "tekst": "meny ratatouille",
-  "antall": 2
- },
- {
-  "tekst": "krabbeskjell",
+  "tekst": "wokmix",
   "antall": 2
  },
  {
@@ -2076,15 +2248,15 @@
   "antall": 2
  },
  {
-  "tekst": "kryddersildfileter",
-  "antall": 2
- },
- {
-  "tekst": "salvieblader",
+  "tekst": "vannkastanjer",
   "antall": 2
  },
  {
   "tekst": "middelhavs mix",
+  "antall": 2
+ },
+ {
+  "tekst": "crême fraiche",
   "antall": 2
  },
  {
@@ -2112,7 +2284,11 @@
   "antall": 2
  },
  {
-  "tekst": "reinsdyrkjøtt",
+  "tekst": "mortadella",
+  "antall": 2
+ },
+ {
+  "tekst": "nacho chips",
   "antall": 2
  },
  {
@@ -2124,11 +2300,11 @@
   "antall": 2
  },
  {
-  "tekst": "marengs",
+  "tekst": "vinaigrette",
   "antall": 2
  },
  {
-  "tekst": "gangstad karveost",
+  "tekst": "marengs",
   "antall": 2
  },
  {
@@ -2136,15 +2312,11 @@
   "antall": 2
  },
  {
-  "tekst": "reinsdyrplomme",
+  "tekst": "skreiloin",
   "antall": 2
  },
  {
-  "tekst": "nellikspiker",
-  "antall": 2
- },
- {
-  "tekst": "ferdig pinnekjøtt",
+  "tekst": "sennepsmajones",
   "antall": 2
  },
  {
@@ -2160,7 +2332,15 @@
   "antall": 2
  },
  {
-  "tekst": "cantalopemelon",
+  "tekst": "bibringe med ben",
+  "antall": 2
+ },
+ {
+  "tekst": "litt trøffelolje",
+  "antall": 2
+ },
+ {
+  "tekst": "rotfruktchips",
   "antall": 2
  },
  {
@@ -2176,11 +2356,7 @@
   "antall": 2
  },
  {
-  "tekst": "extra virgin oliveolje",
-  "antall": 2
- },
- {
-  "tekst": "gruyere",
+  "tekst": "bukettblomkål",
   "antall": 2
  },
  {
@@ -2188,23 +2364,43 @@
   "antall": 2
  },
  {
-  "tekst": "crispi mix",
+  "tekst": "kardemommekapsler",
   "antall": 2
  },
  {
-  "tekst": "blåbærsyltetøy",
+  "tekst": "brødkrutonger",
   "antall": 2
  },
  {
-  "tekst": "hollandaise saus",
+  "tekst": "hvitløksmør",
   "antall": 2
  },
  {
-  "tekst": "kryddersildfilet",
+  "tekst": "stroganoff gryte",
   "antall": 2
  },
  {
-  "tekst": "jackfruit",
+  "tekst": "mandelpotetlefser",
+  "antall": 2
+ },
+ {
+  "tekst": "syltede trøfler",
+  "antall": 2
+ },
+ {
+  "tekst": "vegetarboller",
+  "antall": 2
+ },
+ {
+  "tekst": "yoghurtbrød",
+  "antall": 2
+ },
+ {
+  "tekst": "reinsdyrfilet",
+  "antall": 2
+ },
+ {
+  "tekst": "tørket fiken",
   "antall": 2
  },
  {
@@ -2212,19 +2408,39 @@
   "antall": 2
  },
  {
-  "tekst": "pig or cow’s intestine",
-  "antall": 2
- },
- {
   "tekst": "pastry dough",
   "antall": 2
  },
  {
-  "tekst": "beer",
+  "tekst": "lobster tails",
   "antall": 2
  },
  {
-  "tekst": "pico de gallo",
+  "tekst": "spring mix",
+  "antall": 2
+ },
+ {
+  "tekst": "balsamic vinaigrette",
+  "antall": 2
+ },
+ {
+  "tekst": "pig intestine",
+  "antall": 2
+ },
+ {
+  "tekst": "coconut",
+  "antall": 2
+ },
+ {
+  "tekst": "purple yam",
+  "antall": 2
+ },
+ {
+  "tekst": "calamari rings",
+  "antall": 2
+ },
+ {
+  "tekst": "croutons",
   "antall": 2
  },
  {
@@ -2232,11 +2448,15 @@
   "antall": 2
  },
  {
-  "tekst": "cola drink",
+  "tekst": "safflower",
   "antall": 2
  },
  {
-  "tekst": "4lb. pig leg",
+  "tekst": "sweet pickle juice",
+  "antall": 2
+ },
+ {
+  "tekst": "ox tongue",
   "antall": 2
  },
  {
@@ -2244,15 +2464,23 @@
   "antall": 2
  },
  {
-  "tekst": "half and half",
+  "tekst": "jute leaves",
   "antall": 2
  },
  {
-  "tekst": "orange juice",
+  "tekst": "pig’s heart",
   "antall": 2
  },
  {
-  "tekst": "safflower",
+  "tekst": "pig’s intestine",
+  "antall": 2
+ },
+ {
+  "tekst": "cassava",
+  "antall": 2
+ },
+ {
+  "tekst": "pig's intestine",
   "antall": 2
  },
  {
@@ -2260,7 +2488,11 @@
   "antall": 2
  },
  {
-  "tekst": "smelt )",
+  "tekst": "santol",
+  "antall": 2
+ },
+ {
+  "tekst": "molasses",
   "antall": 2
  },
  {
@@ -2268,19 +2500,11 @@
   "antall": 2
  },
  {
-  "tekst": "jute leaves",
+  "tekst": "latik",
   "antall": 2
  },
  {
-  "tekst": "hearts palm",
-  "antall": 2
- },
- {
-  "tekst": "roasted peanut",
-  "antall": 2
- },
- {
-  "tekst": "cassava",
+  "tekst": "peanut",
   "antall": 2
  },
  {
@@ -2292,11 +2516,15 @@
   "antall": 2
  },
  {
-  "tekst": "miso paste",
+  "tekst": "to 12 snake beans",
   "antall": 2
  },
  {
-  "tekst": "pig face",
+  "tekst": "knorr sinigang sa sampaloc mix original )",
+  "antall": 2
+ },
+ {
+  "tekst": "miso paste",
   "antall": 2
  },
  {
@@ -2304,7 +2532,7 @@
   "antall": 2
  },
  {
-  "tekst": "pig intestine",
+  "tekst": "pig face",
   "antall": 2
  },
  {
@@ -2312,7 +2540,27 @@
   "antall": 2
  },
  {
+  "tekst": "silverfish",
+  "antall": 2
+ },
+ {
+  "tekst": "instant noodles",
+  "antall": 2
+ },
+ {
+  "tekst": "persillerøtter, i grove",
+  "antall": 2
+ },
+ {
   "tekst": "bløtleggingsvannet",
+  "antall": 2
+ },
+ {
+  "tekst": "ruter mørk kokesjokolade",
+  "antall": 2
+ },
+ {
+  "tekst": "litt safran",
   "antall": 2
  },
  {
@@ -2320,51 +2568,35 @@
   "antall": 2
  },
  {
-  "tekst": "kokevann",
+  "tekst": "pikekyss",
   "antall": 2
  },
  {
-  "tekst": "urtedressing, se link under",
+  "tekst": "hirsefrø",
   "antall": 2
  },
  {
-  "tekst": "bringebærsyltetøy eller annet syltetøy",
+  "tekst": "hvitt perlesukker",
   "antall": 2
  },
  {
-  "tekst": "miniasparges",
+  "tekst": "havrekjeks",
   "antall": 2
  },
  {
-  "tekst": "syltetøyglass",
+  "tekst": "lasagne",
   "antall": 2
  },
  {
-  "tekst": "godt bød",
+  "tekst": "sjøtangsalat",
   "antall": 2
  },
  {
-  "tekst": "sitronkrem",
+  "tekst": "oksefond",
   "antall": 2
  },
  {
-  "tekst": "krydderurter",
-  "antall": 2
- },
- {
-  "tekst": "kyllingfilter",
-  "antall": 2
- },
- {
-  "tekst": "lammefilet",
-  "antall": 2
- },
- {
-  "tekst": "småløk, i to",
-  "antall": 2
- },
- {
-  "tekst": "springform, 22-23 cm i diameter",
+  "tekst": "lakriskuler, kan sløyfes",
   "antall": 2
  },
  {
@@ -2376,32 +2608,64 @@
   "antall": 2
  },
  {
-  "tekst": "rabarbra, i",
+  "tekst": "hyssing eller tannpirkere",
   "antall": 2
  },
  {
-  "tekst": "fiken, i 4",
+  "tekst": "paiform 24-26 cm i diameter",
   "antall": 2
  },
  {
-  "tekst": "syltetøy",
+  "tekst": "sukkerbrød",
   "antall": 2
  },
  {
-  "tekst": "benfritt kjekjøtt",
+  "tekst": "jordbærsyltetøy eller bringebærsyltetøy",
   "antall": 2
  },
  {
-  "tekst": "pepperkaker",
+  "tekst": "marsipan eller et ferdigutkjevlet marsipanlokk",
   "antall": 2
  },
  {
-  "tekst": "coconut",
+  "tekst": "søt gjærdeig",
   "antall": 2
  },
  {
-  "tekst": "umamisaus",
-  "antall": 1
+  "tekst": "kryddersild, utvannet og",
+  "antall": 2
+ },
+ {
+  "tekst": "5 dl eller 2 mindre glass",
+  "antall": 2
+ },
+ {
+  "tekst": "andebryst, sous vide",
+  "antall": 2
+ },
+ {
+  "tekst": "kalkunbiff",
+  "antall": 2
+ },
+ {
+  "tekst": "ground peanut",
+  "antall": 2
+ },
+ {
+  "tekst": "grove fiskeburgere",
+  "antall": 2
+ },
+ {
+  "tekst": "lår av kje",
+  "antall": 2
+ },
+ {
+  "tekst": "lake fra kimchi",
+  "antall": 2
+ },
+ {
+  "tekst": "kyllingkjøtt",
+  "antall": 2
  },
  {
   "tekst": "casarecce",
@@ -2436,19 +2700,15 @@
   "antall": 1
  },
  {
+  "tekst": "sopptortelloni",
+  "antall": 1
+ },
+ {
   "tekst": "lysing",
   "antall": 1
  },
  {
-  "tekst": "havabbor",
-  "antall": 1
- },
- {
   "tekst": "plantebasert burger",
-  "antall": 1
- },
- {
-  "tekst": "oysters,, well",
   "antall": 1
  },
  {
@@ -2512,10 +2772,6 @@
   "antall": 1
  },
  {
-  "tekst": "poaching liquid",
-  "antall": 1
- },
- {
   "tekst": "desiccated coconut, unsweetened",
   "antall": 1
  },
@@ -2564,15 +2820,7 @@
   "antall": 1
  },
  {
-  "tekst": "danggit",
-  "antall": 1
- },
- {
   "tekst": "green langka, and well",
-  "antall": 1
- },
- {
-  "tekst": "broth, reserved from cooking tripe",
   "antall": 1
  },
  {
@@ -2580,15 +2828,7 @@
   "antall": 1
  },
  {
-  "tekst": "chestnuts",
-  "antall": 1
- },
- {
   "tekst": "green jackfruit",
-  "antall": 1
- },
- {
-  "tekst": "liver, 1-inch strips",
   "antall": 1
  },
  {
@@ -2636,14 +2876,6 @@
   "antall": 1
  },
  {
-  "tekst": "4 cups ubod, matchsticks",
-  "antall": 1
- },
- {
-  "tekst": "nonstick cooking spray",
-  "antall": 1
- },
- {
   "tekst": "ancho chiles",
   "antall": 1
  },
@@ -2676,10 +2908,6 @@
   "antall": 1
  },
  {
-  "tekst": "saffron threads",
-  "antall": 1
- },
- {
   "tekst": "black fungus",
   "antall": 1
  },
@@ -2693,6 +2921,10 @@
  },
  {
   "tekst": "young coconut, shredded",
+  "antall": 1
+ },
+ {
+  "tekst": "baby back ribs, serving portions",
   "antall": 1
  },
  {
@@ -2720,10 +2952,6 @@
   "antall": 1
  },
  {
-  "tekst": "pig face )",
-  "antall": 1
- },
- {
   "tekst": "balut, and",
   "antall": 1
  },
@@ -2737,6 +2965,18 @@
  },
  {
   "tekst": "black olive, pitted",
+  "antall": 1
+ },
+ {
+  "tekst": "furikake",
+  "antall": 1
+ },
+ {
+  "tekst": "nori seaweed sheets",
+  "antall": 1
+ },
+ {
+  "tekst": "silverfish, well",
   "antall": 1
  },
  {
@@ -2804,14 +3044,6 @@
   "antall": 1
  },
  {
-  "tekst": "reddikspirer",
-  "antall": 1
- },
- {
-  "tekst": "utvannet klippfisk",
-  "antall": 1
- },
- {
   "tekst": "alfalfaspirer eller andre spirer",
   "antall": 1
  },
@@ -2820,7 +3052,7 @@
   "antall": 1
  },
  {
-  "tekst": "hermetiske vannkastanjer",
+  "tekst": "gorgonzola eller annen blåmuggost",
   "antall": 1
  },
  {
@@ -2829,6 +3061,10 @@
  },
  {
   "tekst": "krabbeklo",
+  "antall": 1
+ },
+ {
+  "tekst": "ciabattabrød",
   "antall": 1
  },
  {
@@ -2844,15 +3080,15 @@
   "antall": 1
  },
  {
-  "tekst": "koreansk chilipaste",
-  "antall": 1
- },
- {
   "tekst": "ferdig kimchi",
   "antall": 1
  },
  {
   "tekst": "tørket aprikos i",
+  "antall": 1
+ },
+ {
+  "tekst": "ferdig klippfisk",
   "antall": 1
  },
  {
@@ -2864,6 +3100,10 @@
   "antall": 1
  },
  {
+  "tekst": "tapiokastivelse",
+  "antall": 1
+ },
+ {
   "tekst": "brisket",
   "antall": 1
  },
@@ -2872,7 +3112,19 @@
   "antall": 1
  },
  {
+  "tekst": "ferdig stekt kjekjøtt",
+  "antall": 1
+ },
+ {
+  "tekst": "fikensyltetøy eller marmelade",
+  "antall": 1
+ },
+ {
   "tekst": "magerost",
+  "antall": 1
+ },
+ {
+  "tekst": "cola",
   "antall": 1
  },
  {
@@ -2908,6 +3160,10 @@
   "antall": 1
  },
  {
+  "tekst": "kjøtt av kje med ben",
+  "antall": 1
+ },
+ {
   "tekst": "stenfrie dadler",
   "antall": 1
  },
@@ -2921,6 +3177,10 @@
  },
  {
   "tekst": "kastanjer",
+  "antall": 1
+ },
+ {
+  "tekst": "gyoza dumplings",
   "antall": 1
  },
  {
@@ -2940,7 +3200,19 @@
   "antall": 1
  },
  {
+  "tekst": "skinkebiff",
+  "antall": 1
+ },
+ {
   "tekst": "peking duck pannekaker",
+  "antall": 1
+ },
+ {
+  "tekst": "berbere",
+  "antall": 1
+ },
+ {
+  "tekst": "nakkekotelett",
   "antall": 1
  },
  {
@@ -2957,6 +3229,10 @@
  },
  {
   "tekst": "lammeside",
+  "antall": 1
+ },
+ {
+  "tekst": "sagtang",
   "antall": 1
  },
  {
@@ -2980,6 +3256,10 @@
   "antall": 1
  },
  {
+  "tekst": "ferdig marinert lammekotelett",
+  "antall": 1
+ },
+ {
   "tekst": "svisker i",
   "antall": 1
  },
@@ -2992,6 +3272,18 @@
   "antall": 1
  },
  {
+  "tekst": "og lutefisk",
+  "antall": 1
+ },
+ {
+  "tekst": "pillet ferdigdampet pinnekjøtt",
+  "antall": 1
+ },
+ {
+  "tekst": "margbein av reinsdyr",
+  "antall": 1
+ },
+ {
   "tekst": "akevitt eller konjakk",
   "antall": 1
  },
@@ -3000,7 +3292,27 @@
   "antall": 1
  },
  {
+  "tekst": "gresskarpuré",
+  "antall": 1
+ },
+ {
   "tekst": "valnøttkjerner eller pecannøtter",
+  "antall": 1
+ },
+ {
+  "tekst": "speket andebryst",
+  "antall": 1
+ },
+ {
+  "tekst": "doble lammekotelett",
+  "antall": 1
+ },
+ {
+  "tekst": "brunt perlesukker",
+  "antall": 1
+ },
+ {
+  "tekst": "blank rom",
   "antall": 1
  },
  {
@@ -3008,15 +3320,19 @@
   "antall": 1
  },
  {
+  "tekst": "lettkokte lettkokte havregryn",
+  "antall": 1
+ },
+ {
   "tekst": "grillpølse, i to",
   "antall": 1
  },
  {
-  "tekst": "havremel",
+  "tekst": "havrekli",
   "antall": 1
  },
  {
-  "tekst": "havrekli",
+  "tekst": "rester av stekt ribbe",
   "antall": 1
  },
  {
@@ -3172,10 +3488,6 @@
   "antall": 1
  },
  {
-  "tekst": "eplecider",
-  "antall": 1
- },
- {
   "tekst": "ferdig utvannet klippfisk",
   "antall": 1
  },
@@ -3217,10 +3529,6 @@
  },
  {
   "tekst": "kyllingkjøtt fra lår eller filet",
-  "antall": 1
- },
- {
-  "tekst": "konjakk eller akevitt",
   "antall": 1
  },
  {
@@ -3304,10 +3612,6 @@
   "antall": 1
  },
  {
-  "tekst": "ferdig potetmos",
-  "antall": 1
- },
- {
   "tekst": "stenfrie svisker",
   "antall": 1
  },
@@ -3365,10 +3669,6 @@
  },
  {
   "tekst": "grovbakstmel",
-  "antall": 1
- },
- {
-  "tekst": "ananasjuice",
   "antall": 1
  },
  {
@@ -3552,11 +3852,19 @@
   "antall": 1
  },
  {
+  "tekst": "reinsdyrkraft",
+  "antall": 1
+ },
+ {
   "tekst": "eller tyttebær",
   "antall": 1
  },
  {
   "tekst": "squashblomt",
+  "antall": 1
+ },
+ {
+  "tekst": "hønsekjøtt",
   "antall": 1
  },
  {
@@ -3600,6 +3908,10 @@
   "antall": 1
  },
  {
+  "tekst": "steelcut havre eller andre havregryn",
+  "antall": 1
+ },
+ {
   "tekst": "kalvebrissel eller lammebrissel",
   "antall": 1
  },
@@ -3616,7 +3928,7 @@
   "antall": 1
  },
  {
-  "tekst": "tamarindvann",
+  "tekst": "havremel eller lettkokte havregryn",
   "antall": 1
  },
  {
@@ -3641,6 +3953,10 @@
  },
  {
   "tekst": "tørket butare",
+  "antall": 1
+ },
+ {
+  "tekst": "hermetiske tomatbønner",
   "antall": 1
  },
  {
@@ -3681,322 +3997,6 @@
  },
  {
   "tekst": "fikensyltetøy eller eplemos",
-  "antall": 1
- },
- {
-  "tekst": "stekt skinkestek",
-  "antall": 1
- },
- {
-  "tekst": "moreller",
-  "antall": 1
- },
- {
-  "tekst": "eller fryst steinsopp",
-  "antall": 1
- },
- {
-  "tekst": "eller fryst kantarell",
-  "antall": 1
- },
- {
-  "tekst": "ferdig sterk kaffe",
-  "antall": 1
- },
- {
-  "tekst": "hermetiske artiskokker, i fire",
-  "antall": 1
- },
- {
-  "tekst": "cantaloupe melon eller annen moden melon",
-  "antall": 1
- },
- {
-  "tekst": "cantaloupe melon",
-  "antall": 1
- },
- {
-  "tekst": "ferdig eggerøre",
-  "antall": 1
- },
- {
-  "tekst": "porter",
-  "antall": 1
- },
- {
-  "tekst": "makrellfilet",
-  "antall": 1
- },
- {
-  "tekst": "strutsevingknopper",
-  "antall": 1
- },
- {
-  "tekst": "lammesadel á 1.5 kg",
-  "antall": 1
- },
- {
-  "tekst": "svinekam u/ben",
-  "antall": 1
- },
- {
-  "tekst": "druejuice",
-  "antall": 1
- },
- {
-  "tekst": "grovhakkede pecannøtter",
-  "antall": 1
- },
- {
-  "tekst": "portvinsgelé / ripsgelé",
-  "antall": 1
- },
- {
-  "tekst": "mandelpotet eller andre gourmetpoteter",
-  "antall": 1
- },
- {
-  "tekst": "dypfryst elgstek eller hjortestek",
-  "antall": 1
- },
- {
-  "tekst": "ferdigdampet pinnekjøtt, og plukket",
-  "antall": 1
- },
- {
-  "tekst": "tomahawk",
-  "antall": 1
- },
- {
-  "tekst": "oumph chunk",
-  "antall": 1
- },
- {
-  "tekst": "liquid smoke",
-  "antall": 1
- },
- {
-  "tekst": "gryr til matlaging",
-  "antall": 1
- },
- {
-  "tekst": "havremelk",
-  "antall": 1
- },
- {
-  "tekst": "melange",
-  "antall": 1
- },
- {
-  "tekst": "kikertelake",
-  "antall": 1
- },
- {
-  "tekst": "angus brisket",
-  "antall": 1
- },
- {
-  "tekst": "fettet fra steking av andebryst",
-  "antall": 1
- },
- {
-  "tekst": "angus denver steak",
-  "antall": 1
- },
- {
-  "tekst": "hvitvinsddik",
-  "antall": 1
- },
- {
-  "tekst": "krydret grillribbe",
-  "antall": 1
- },
- {
-  "tekst": "romeosalat",
-  "antall": 1
- },
- {
-  "tekst": "sitrongrss",
-  "antall": 1
- },
- {
-  "tekst": "friterte løkringer",
-  "antall": 1
- },
- {
-  "tekst": "timianblader",
-  "antall": 1
- },
- {
-  "tekst": "bagels",
-  "antall": 1
- },
- {
-  "tekst": "håndfuller rucculasalat",
-  "antall": 1
- },
- {
-  "tekst": "mont d'or",
-  "antall": 1
- },
- {
-  "tekst": "baguett",
-  "antall": 1
- },
- {
-  "tekst": "béarnaise saus",
-  "antall": 1
- },
- {
-  "tekst": "angussnadder",
-  "antall": 1
- },
- {
-  "tekst": "minimais",
-  "antall": 1
- },
- {
-  "tekst": "løkringer",
-  "antall": 1
- },
- {
-  "tekst": "popcorn",
-  "antall": 1
- },
- {
-  "tekst": "granateplelkjerne",
-  "antall": 1
- },
- {
-  "tekst": "flytende akasiehonning",
-  "antall": 1
- },
- {
-  "tekst": "chipotlemajones",
-  "antall": 1
- },
- {
-  "tekst": "baconjam",
-  "antall": 1
- },
- {
-  "tekst": "cannelloni",
-  "antall": 1
- },
- {
-  "tekst": "melkesjokolade",
-  "antall": 1
- },
- {
-  "tekst": "jacobs utvalgte pistasjkrem",
-  "antall": 1
- },
- {
-  "tekst": "marsipan",
-  "antall": 1
- },
- {
-  "tekst": "meny sennepssaus",
-  "antall": 1
- },
- {
-  "tekst": "myke medjool dadler",
-  "antall": 1
- },
- {
-  "tekst": "karamellsaus",
-  "antall": 1
- },
- {
-  "tekst": "søt kjeks",
-  "antall": 1
- },
- {
-  "tekst": "geletopper",
-  "antall": 1
- },
- {
-  "tekst": "lakriskuler",
-  "antall": 1
- },
- {
-  "tekst": "carambole",
-  "antall": 1
- },
- {
-  "tekst": "rambutan",
-  "antall": 1
- },
- {
-  "tekst": "taco kryddermix",
-  "antall": 1
- },
- {
-  "tekst": "fiske- eller skalldyrkraft",
-  "antall": 1
- },
- {
-  "tekst": "kebabkjøtt",
-  "antall": 1
- },
- {
-  "tekst": "kålrabi",
-  "antall": 1
- },
- {
-  "tekst": "artisjokkhjerter",
-  "antall": 1
- },
- {
-  "tekst": "ramsløkmajones fra røros meieriene",
-  "antall": 1
- },
- {
-  "tekst": "tacomix",
-  "antall": 1
- },
- {
-  "tekst": "meksikansk kit",
-  "antall": 1
- },
- {
-  "tekst": "bufar",
-  "antall": 1
- },
- {
-  "tekst": "søtpotetfries",
-  "antall": 1
- },
- {
-  "tekst": "fajitas krydder",
-  "antall": 1
- },
- {
-  "tekst": "rester av fårikål",
-  "antall": 1
- },
- {
-  "tekst": "reinskav",
-  "antall": 1
- },
- {
-  "tekst": "tørkede enebær",
-  "antall": 1
- },
- {
-  "tekst": "muskatt",
-  "antall": 1
- },
- {
-  "tekst": "lofoten fiskeburger",
-  "antall": 1
- },
- {
-  "tekst": "hvitløkssmør",
-  "antall": 1
- },
- {
-  "tekst": "spinatblader",
   "antall": 1
  }
 ]
