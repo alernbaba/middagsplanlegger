@@ -1,7 +1,7 @@
 {
  "agurk": {
   "query": "agurk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 66.52,
    "product": "Agurker Hele 580g Nora",
@@ -15,7 +15,7 @@
  },
  "ananas": {
   "query": "ananas",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1247,
    "product": "Ananas 400g Cevita",
@@ -29,11 +29,11 @@
  },
  "asparges": {
   "query": "asparges",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 69.9,
-   "product": "Asparges Hvit 185g Casagrande",
-   "url": "https://meny.no/varer/middagstilbehor/hermetisk-gront/hermetisk-asparges/asparges-hvit-8427352631355"
+   "perUnit": 85,
+   "product": "Asparges Grønn Bunt 250g Import",
+   "url": "https://meny.no/varer/frukt-gront/gronnsaker/asparges/asparges-3392"
   },
   "oda": {
    "perUnit": 34.5,
@@ -43,7 +43,7 @@
  },
  "aubergine": {
   "query": "aubergine",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 29.9,
    "product": "Aubergin stykk",
@@ -57,16 +57,16 @@
  },
  "avokado": {
   "query": "avokado",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
-   "perUnit": 14.95,
-   "product": "Avokado modnet Colombia/ Peru/ Mexico",
-   "url": "https://oda.com/no/products/9452-avokado-modnet-colombia-peru-mexico/"
+   "perUnit": 14.96,
+   "product": "Ekstra Stor Avokado moden Sør Afrika / Peru",
+   "url": "https://oda.com/no/products/23548-ekstra-stor-avokado-moden-sor-afrika-peru/"
   }
  },
  "bacon": {
   "query": "bacon",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.378,
    "product": "Bacon i skiver Tørrsaltet 500g Jæren Smak",
@@ -80,7 +80,7 @@
  },
  "baer": {
   "query": "blåbær",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2396,
    "product": "Blåbær 2,5kg Norrek",
@@ -94,7 +94,7 @@
  },
  "bakepulver": {
   "query": "bakepulver",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2136,
    "product": "Bakepulver 140g Dr. Oetker",
@@ -108,15 +108,15 @@
  },
  "bananblomst": {
   "query": "plantain",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "basilikum": {
   "query": "basilikum",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 69.9,
-   "product": "Basilikum Magic Blue 650g Ravnsborg",
-   "url": "https://meny.no/varer/frukt-gront/krydderurter/basilikum/basilikum-7072770008800"
+   "perUnit": 52.9,
+   "product": "Basilikum 15g Albert Ménès",
+   "url": "https://meny.no/varer/middagstilbehor/krydder/basilikum-torket/basilikum-3234750047528"
   },
   "oda": {
    "perUnit": 30.4,
@@ -126,11 +126,11 @@
  },
  "biff": {
   "query": "biff",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "blomkal": {
   "query": "blomkål",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 74.28,
    "product": "Brokkoli&blomkål 500g Findus",
@@ -144,7 +144,7 @@
  },
  "brod": {
   "query": "brød",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 111.1,
    "product": "Brød Lyst glutenfri 450g Elda Bakeri",
@@ -158,7 +158,7 @@
  },
  "brokkoli": {
   "query": "brokkoli",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 68.62,
    "product": "Fiskefileter Ovnsbakt Brokkoli 380g Findus",
@@ -172,7 +172,7 @@
  },
  "buljong": {
   "query": "buljong",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 0.00531,
    "product": "Toro Mørk kjøttbuljong Gir 7,5l ferdig buljong",
@@ -181,7 +181,7 @@
  },
  "burgerbrod": {
   "query": "hamburgerbrød",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 14.61,
    "product": "Hamburgerbrød glutenfri 4stk 320g Hatting",
@@ -195,7 +195,7 @@
  },
  "cherrytomater": {
   "query": "cherrytomater",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.09975,
    "product": "Cherrytomater 400g Mutti",
@@ -209,7 +209,7 @@
  },
  "chili": {
   "query": "chili",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 17.46,
    "product": "Chili Crushed 36g glass Hindu",
@@ -223,7 +223,7 @@
  },
  "chiliflak": {
   "query": "chiliflak",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 1.065,
    "product": "Chiliflak 60g Tutto Calabria",
@@ -237,11 +237,11 @@
  },
  "chorizo": {
   "query": "chorizo",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.5733,
-   "product": "Chorizo Dulce 225g Noel",
-   "url": "https://meny.no/varer/palegg-frokost/spekemat/spekepolser/chorizo/chorizo-8410783013111"
+   "product": "Chorizo Spicy 225g Noel",
+   "url": "https://meny.no/varer/palegg-frokost/spekemat/spekepolser/chorizo/chorizo-8410783013128"
   },
   "oda": {
    "perUnit": 0.4115,
@@ -251,7 +251,7 @@
  },
  "couscous": {
   "query": "couscous",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.07975,
    "product": "Couscous Fullkorn 400g Gogreen",
@@ -265,7 +265,7 @@
  },
  "creme_fraiche": {
   "query": "crème fraîche",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1063,
    "product": "Crème Fraîche Lett 17% 300g Q",
@@ -279,7 +279,7 @@
  },
  "dill": {
   "query": "dill",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 17.9,
    "product": "Dill 9g glass Hindu",
@@ -293,7 +293,7 @@
  },
  "eddik": {
   "query": "eddik",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.105,
    "product": "Eplecider Eddik 500ml Il Torrione",
@@ -307,21 +307,21 @@
  },
  "egg": {
   "query": "egg",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 6.325,
-   "product": "Egg Frittgående L/XL 10stk Prior",
-   "url": "https://meny.no/varer/meieri-egg/egg/egg-frittgaende-7039610007010"
+   "perUnit": 5.548,
+   "product": "Egg Frittgående m/L 12stk Prior",
+   "url": "https://meny.no/varer/meieri-egg/egg/egg-frittgaende-7039610000172"
   },
   "oda": {
-   "perUnit": 4.555,
+   "perUnit": 4.24,
    "product": "Prior Økologiske egg Str M/XL",
    "url": "https://oda.com/no/products/64922-prior-okologiske-egg-str-m-xl/"
   }
  },
  "eggnudler": {
   "query": "eggnudler",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0716,
    "product": "Eggnudler 250g Eldorado",
@@ -335,11 +335,11 @@
  },
  "eple": {
   "query": "eple",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 6.735,
-   "product": "Epler golden delicious pr stk",
-   "url": "https://meny.no/varer/frukt-gront/frukt/epler/epler-golden-4021"
+   "perUnit": 9.207,
+   "product": "Eple Kissabel 4pk Cevita",
+   "url": "https://meny.no/varer/frukt-gront/frukt/epler/eple-7039281558316"
   },
   "oda": {
    "perUnit": 7.147,
@@ -349,11 +349,11 @@
  },
  "erter": {
   "query": "erter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.08422,
-   "product": "Erter Grønne Ekstra Fine 690g Kedainiu",
-   "url": "https://meny.no/varer/middagstilbehor/hermetisk-gront/hermetiske-erter/erter-gronne-4770583217220"
+   "perUnit": 0.0956,
+   "product": "Erter Tørrede 410g Eldorado",
+   "url": "https://meny.no/varer/middagstilbehor/hermetisk-gront/hermetiske-erter/erter-torrede-7311041002353"
   },
   "oda": {
    "perUnit": 0.0426,
@@ -363,7 +363,7 @@
  },
  "falafel": {
   "query": "falafel",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2495,
    "product": "Falafel Fersk Orginal 200g Sevan",
@@ -377,11 +377,11 @@
  },
  "fennikel": {
   "query": "fennikel",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 87.7,
-   "product": "Gourmetsild Fennikel/dill 320g Jacobs",
-   "url": "https://meny.no/varer/palegg-frokost/fiskepalegg/sild-ansjos/gourmetsild-7035620032653"
+   "perUnit": 49.92,
+   "product": "Salsicciadeig Fennikel 300g Jacobs Utvalgte",
+   "url": "https://meny.no/varer/kjott/kjottdeig-og-farse/kjottfarse/salsicciadeig-7035620068737"
   },
   "oda": {
    "perUnit": 26.55,
@@ -391,7 +391,7 @@
  },
  "feta": {
   "query": "fetaost",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.3745,
    "product": "Fetaost Gresk 200g Kolios",
@@ -405,49 +405,49 @@
  },
  "fiskekaker": {
   "query": "fiskekaker",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1511,
    "product": "Fiskekaker 65% 350g Fiskemannen",
    "url": "https://meny.no/varer/middag/fiskeretter/fiskekaker/fiskekaker-7035620071911"
   },
   "oda": {
-   "perUnit": 0.1588,
-   "product": "Engerviks Fiskekaker 70% Laktosefri",
-   "url": "https://oda.com/no/products/33206-engerviks-fiskekaker-70-laktosefri/"
+   "perUnit": 0.1639,
+   "product": "Engerviks Fiskekaker 6x60g",
+   "url": "https://oda.com/no/products/69294-engerviks-fiskekaker-6x60g/"
   }
  },
  "fiskesaus": {
   "query": "fiskesaus",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.796,
    "product": "Fiskesaus 250ml Jadarr",
    "url": "https://meny.no/varer/middagstilbehor/kraft-og-buljong/buljong/fiskesaus-7090052880159"
   },
   "oda": {
-   "perUnit": 0.8082,
+   "perUnit": 0.7941,
    "product": "Toro Lofoten fiskesaus",
    "url": "https://oda.com/no/products/755-toro-lofoten-fiskesaus/"
   }
  },
  "gjaer": {
   "query": "gjær",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.138,
    "product": "Gjær Fersk 50g Mors Hjemmebakte Idun",
    "url": "https://meny.no/varer/bakevarer-og-kjeks/gjaer/gjaer-fersk-70117608"
   },
   "oda": {
-   "perUnit": 0.11,
-   "product": "Idun Mh Fersk gjær original",
-   "url": "https://oda.com/no/products/41-idun-mh-fersk-gjaer-original/"
+   "perUnit": 0.055,
+   "product": "Idun industri AS Fersk gjær original blå",
+   "url": "https://oda.com/no/products/41590-idun-industri-as-fersk-gjaer-original-bla/"
   }
  },
  "gresk_yoghurt": {
   "query": "gresk yoghurt",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1065,
    "product": "Yoghurt Gresk Naturell 0% 750g Synnøve",
@@ -461,7 +461,7 @@
  },
  "gresslok": {
   "query": "gressløk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 39.9,
    "product": "Gressløk 6g boks Hindu",
@@ -475,7 +475,7 @@
  },
  "grønne_bonner": {
   "query": "aspargesbønner",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.143,
    "product": "Aspargesbønner Våre Utvalgte 300g Findus",
@@ -489,7 +489,7 @@
  },
  "grytekjott": {
   "query": "grytekjøtt",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 0.2799,
    "product": "Strøm-Larsen AS Storfe Grytekjøtt Ternet",
@@ -498,21 +498,21 @@
  },
  "gulrot": {
   "query": "gulrot",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.04653,
    "product": "Gulrot Økologisk 750g Vilje",
    "url": "https://meny.no/varer/frukt-gront/gronnsaker/rotgronnsaker/gulrotter/gulrot-7039281548294"
   },
   "oda": {
-   "perUnit": 0.2612,
-   "product": "Klart Gulrot Staver",
-   "url": "https://oda.com/no/products/69744-klart-gulrot-staver/"
+   "perUnit": 0.1517,
+   "product": "Huseby Gaard KUTTA Gulrot i Staver Norge",
+   "url": "https://oda.com/no/products/22483-huseby-gaard-kutta-gulrot-i-staver-norge/"
   }
  },
  "gurkemeie": {
   "query": "gurkemeie",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 1.028,
    "product": "Gurkemeie 32g St.maria",
@@ -526,7 +526,7 @@
  },
  "hakkede_tomater": {
   "query": "hakkede tomater",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 15.9,
    "product": "Tomater Hakkede Naturell 390g Eldorado",
@@ -534,13 +534,13 @@
   },
   "oda": {
    "perUnit": 14.9,
-   "product": "R Hakkede tomater Med chili",
-   "url": "https://oda.com/no/products/8480-r-hakkede-tomater-med-chili/"
+   "product": "R Hakkede tomater Med hvitløk",
+   "url": "https://oda.com/no/products/8484-r-hakkede-tomater-med-hvitlok/"
   }
  },
  "halloumi": {
   "query": "halloumi",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.356,
    "product": "Halloumi 250g Petrou",
@@ -554,7 +554,7 @@
  },
  "hel_kylling": {
   "query": "hel kylling",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 188.5,
    "product": "Kylling hel Ca1,8kg Lerstang",
@@ -568,7 +568,7 @@
  },
  "honning": {
   "query": "honning",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2429,
    "product": "Honning No.4 Kremet Økol 350g Petters",
@@ -582,11 +582,11 @@
  },
  "hummus": {
   "query": "hummus",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.2116,
-   "product": "Hummus Koriander 250g Deli Dip",
-   "url": "https://meny.no/varer/middagstilbehor/sauser/hummus/hummus-9120061931011"
+   "perUnit": 0.2178,
+   "product": "Hummus Soltørk Tomater 275g Sevan",
+   "url": "https://meny.no/varer/middagstilbehor/sauser/hummus/hummus-7331217013013"
   },
   "oda": {
    "perUnit": 0.1702,
@@ -596,11 +596,11 @@
  },
  "hvetemel": {
   "query": "hvetemel",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0339,
-   "product": "Hvetemel Økologisk 1kg Regal",
-   "url": "https://meny.no/varer/bakevarer-og-kjeks/mel-og-gryn/mel/hvetemel-7044410094283"
+   "product": "Hvetemel Steinmalt 1kg Kvelde Mølle",
+   "url": "https://meny.no/varer/bakevarer-og-kjeks/mel-og-gryn/mel/hvetemel-7090006049601"
   },
   "oda": {
    "perUnit": 0.0175,
@@ -610,7 +610,7 @@
  },
  "hvite_bonner": {
   "query": "hvite bønner",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 26.5,
    "product": "Bønner Hvite 400g Ciao",
@@ -624,7 +624,7 @@
  },
  "hvitlok": {
   "query": "hvitløk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 10.95,
    "product": "Hvitløk u/fedd 100g",
@@ -638,7 +638,7 @@
  },
  "hvitlokspulver": {
   "query": "hvitløkspulver",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.6411,
    "product": "Hvitløkspulver 56g glass Hindu",
@@ -652,34 +652,34 @@
  },
  "ingefaer": {
   "query": "ingefær",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.99,
-   "product": "Ingefær Malt 10g Pos Hindu",
-   "url": "https://meny.no/varer/middagstilbehor/krydder/ingefaer-torket/ingefaer-malt-7045010001114"
+   "perUnit": 1.287,
+   "product": "Malt Ingefær 31g Santa-maria",
+   "url": "https://meny.no/varer/middagstilbehor/krydder/ingefaer-torket/malt-ingefaer-7311311015298"
   },
   "oda": {
-   "perUnit": 0.232,
-   "product": "Økologisk Ingefær Kina/ Peru",
-   "url": "https://oda.com/no/products/31143-okologisk-ingefaer-kina-peru/"
+   "perUnit": 0.139,
+   "product": "Ingefær Brasil/ Kina",
+   "url": "https://oda.com/no/products/9272-ingefaer-brasil-kina/"
   }
  },
  "jalapenos": {
   "query": "jalapeños",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
-   "perUnit": 0.08213,
+   "perUnit": 0.1244,
    "product": "Old El Paso Jalapeños",
    "url": "https://oda.com/no/products/28173-old-el-paso-jalapenos/"
   }
  },
  "kal": {
   "query": "hvitkål",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "kanel": {
   "query": "kanel",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 1.35,
    "product": "Kanel hel 10g Pos Hindu",
@@ -693,11 +693,11 @@
  },
  "karbonadedeig": {
   "query": "karbonadedeig",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.1998,
-   "product": "Karbonadedeig 400g First Price",
-   "url": "https://meny.no/varer/kjott/kjottdeig-og-farse/karbonadedeig/karbonadedeig-7035620040948"
+   "perUnit": 0.265,
+   "product": "Karbonadedeig Angus 5% 400g Meny",
+   "url": "https://meny.no/varer/kjott/kjottdeig-og-farse/karbonadedeig/karbonadedeig-7020098005780"
   },
   "oda": {
    "perUnit": 0.2397,
@@ -707,7 +707,7 @@
  },
  "karri": {
   "query": "karri",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.9382,
    "product": "Karri Malt 34g glass Hindu",
@@ -721,7 +721,7 @@
  },
  "karripasta": {
   "query": "curry paste",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2991,
    "product": "Green Curry Paste 110g St.maria",
@@ -735,21 +735,21 @@
  },
  "kesam": {
   "query": "kesam",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.08548,
    "product": "Kesam Naturell Laktfri. 420g Tine",
    "url": "https://meny.no/varer/meieri-egg/kesam/kesam-7038010072987"
   },
   "oda": {
-   "perUnit": 0.05886,
+   "perUnit": 0.07357,
    "product": "TINE Kesam naturell Laktosefri",
    "url": "https://oda.com/no/products/67715-tine-kesam-naturell-laktosefri/"
   }
  },
  "ketchup": {
   "query": "ketchup",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0996,
    "product": "Ketchup 250g Bergbys",
@@ -763,7 +763,7 @@
  },
  "kidneybonner": {
   "query": "kidneybønner",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 14.9,
    "product": "Kidneybønner Økologisk 380g Vilje",
@@ -777,7 +777,7 @@
  },
  "kikerter": {
   "query": "kikerter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 29.9,
    "product": "Kikerter Gourmet 150g Bonduelle",
@@ -791,7 +791,7 @@
  },
  "kjottdeig": {
   "query": "kjøttdeig",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2175,
    "product": "Kjøttdeig Angus 14% 400g Meny",
@@ -805,7 +805,7 @@
  },
  "kjottdeig_svin": {
   "query": "kjøttdeig svin",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2,
    "product": "Kjøttdeig Storfe&svin 600g Meny",
@@ -819,7 +819,7 @@
  },
  "kokosmelk": {
   "query": "kokosmelk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 9.9,
    "product": "Kokosmelk Lett 250ml Eldorado",
@@ -833,11 +833,11 @@
  },
  "koriander": {
   "query": "koriander",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 41.9,
-   "product": "Koriander Blad 10g glass Hindu",
-   "url": "https://meny.no/varer/middagstilbehor/krydder/koriander-torket/koriander-blad-7045010003316"
+   "perUnit": 30.9,
+   "product": "Koriander 29g glass Hindu",
+   "url": "https://meny.no/varer/middagstilbehor/krydder/koriander-torket/koriander-7045010003590"
   },
   "oda": {
    "perUnit": 24.9,
@@ -847,7 +847,7 @@
  },
  "koteletter": {
   "query": "koteletter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 0.2118,
    "product": "Heldiggris Koteletter Frilandsgris 2 stk, ca 500g",
@@ -856,7 +856,7 @@
  },
  "kremflote": {
   "query": "kremfløte",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1017,
    "product": "Kremfløte 0,3l Q",
@@ -870,11 +870,11 @@
  },
  "kremost": {
   "query": "kremost",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.3727,
-   "product": "Jærsk Kremost Gressløk 150g Ystepikene",
-   "url": "https://meny.no/varer/ost/smoreoster/kremost/jaersk-kremost-7090052420430"
+   "product": "Jærsk Kremost Chili 150g Ystepikene",
+   "url": "https://meny.no/varer/ost/smoreoster/kremost/jaersk-kremost-7090052420379"
   },
   "oda": {
    "perUnit": 0.2995,
@@ -884,11 +884,11 @@
  },
  "kyllingfilet": {
   "query": "kyllingfilet",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.1986,
-   "product": "Kyllingfilet 700g Prior",
-   "url": "https://meny.no/varer/kylling-og-fjaerkre/kylling/kyllingfilet/kyllingfilet-7039610012977"
+   "perUnit": 0.1983,
+   "product": "Kyllingfilet Strimlet 600g Kyllinggården",
+   "url": "https://meny.no/varer/kylling-og-fjaerkre/kylling/kyllingfilet/kyllingfilet-7035620069598"
   },
   "oda": {
    "perUnit": 0.2127,
@@ -898,7 +898,7 @@
  },
  "kyllingkjottdeig": {
   "query": "kyllingkjøttdeig",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1107,
    "product": "Kyllingkjøttdeig 600g First Price",
@@ -912,21 +912,21 @@
  },
  "kyllinglar": {
   "query": "lårfilet kylling",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.225,
    "product": "Kylling Lårfilet 600g Favorittkylling",
    "url": "https://meny.no/varer/kylling-og-fjaerkre/kylling/kyllingfilet/kylling-larfilet-7039610026646"
   },
   "oda": {
-   "perUnit": 0.4618,
-   "product": "Homlagarden Lårfilet kylling Økologisk",
-   "url": "https://oda.com/no/products/68072-homlagarden-larfilet-kylling-okologisk/"
+   "perUnit": 0.4072,
+   "product": "Hovelsrud Økologisk lårfilet av kylling",
+   "url": "https://oda.com/no/products/60203-hovelsrud-okologisk-larfilet-av-kylling/"
   }
  },
  "laks": {
   "query": "laks",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.4552,
    "product": "Laks Backloin 1/1 Ca380g Frøya",
@@ -940,11 +940,11 @@
  },
  "lam": {
   "query": "lam",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.315,
-   "product": "Lam Lårskiver Hverdagslam Ca500g Gilde",
-   "url": "https://meny.no/varer/kjott/lammekjott/lammelar/lam-larskiver-23012801"
+   "perUnit": 0.249,
+   "product": "Lam Rulleskinn u/ben pr Kg",
+   "url": "https://meny.no/varer/kjott/lammekjott/lam-slagside/lam-rulleskinn-7796"
   },
   "oda": {
    "perUnit": 0.4798,
@@ -954,7 +954,7 @@
  },
  "lasagneplater": {
   "query": "lasagneplater",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0678,
    "product": "Lasagneplater 500g Eldorado",
@@ -968,7 +968,7 @@
  },
  "laurbaerblad": {
   "query": "laurbærblad",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 3.083,
    "product": "Laurbærblader 8g Pos Hindu",
@@ -982,11 +982,11 @@
  },
  "leverpostei": {
   "query": "leverpostei",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.1487,
-   "product": "Leverpostei Ovnsbakt 185g Mills",
-   "url": "https://meny.no/varer/palegg-frokost/postei-og-pate/leverpostei/leverpostei-7036110007724"
+   "perUnit": 0.1616,
+   "product": "Leverpostei Grov Ovnsbakt 185g Folkets",
+   "url": "https://meny.no/varer/palegg-frokost/postei-og-pate/leverpostei/leverpostei-7035620017841"
   },
   "oda": {
    "perUnit": 0.1245,
@@ -996,11 +996,11 @@
  },
  "lime": {
   "query": "lime",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 5.94,
-   "product": "Lime pr stk",
-   "url": "https://meny.no/varer/frukt-gront/frukt/sitrusfrukt/lime/lime-4048"
+   "perUnit": 3.3,
+   "product": "Farris Lime 0,5l flaske",
+   "url": "https://meny.no/varer/drikke/vann/vann-med-kullsyre/farris-7044610874760"
   },
   "oda": {
    "perUnit": 5.46,
@@ -1010,21 +1010,21 @@
  },
  "linser": {
   "query": "linser",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0738,
    "product": "Linser Grønne 500g Jasmin",
    "url": "https://meny.no/varer/middagstilbehor/linser-og-fro/linser/linser-gronne-7090034903807"
   },
   "oda": {
-   "perUnit": 0.0713,
+   "perUnit": 0.06913,
    "product": "Kolonihagen Røde linser Økologisk",
    "url": "https://oda.com/no/products/23657-kolonihagen-rode-linser-okologisk/"
   }
  },
  "lok": {
   "query": "løk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 5.84,
    "product": "Løk Gul 2stk 450g Strømpe",
@@ -1038,11 +1038,11 @@
  },
  "mais": {
   "query": "mais",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 24.9,
-   "product": "Maissnack Mais Gulrot Mango Øko 20g Lovemade",
-   "url": "https://meny.no/varer/barneprodukter/barnekjeks/maissnack-5745001279073"
+   "perUnit": 72.5,
+   "product": "Gigant-mais Ristede&saltet 400g",
+   "url": "https://meny.no/varer/bakevarer-og-kjeks/torket-frukt-og-notter/torket-frukt/gigant-mais-7040512834055"
   },
   "oda": {
    "perUnit": 26.8,
@@ -1052,21 +1052,21 @@
  },
  "maisenna": {
   "query": "maizena",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1123,
    "product": "Maizena Maisstivelse 400g",
    "url": "https://meny.no/varer/bakevarer-og-kjeks/baking/maisstivelse/maizena-8718114782591"
   },
   "oda": {
-   "perUnit": 0.1476,
-   "product": "Maizena Jevner brun",
-   "url": "https://oda.com/no/products/7654-maizena-jevner-brun/"
+   "perUnit": 0.1013,
+   "product": "Maizena Maisstivelse",
+   "url": "https://oda.com/no/products/31-maizena-maisstivelse/"
   }
  },
  "majones": {
   "query": "majones",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1418,
    "product": "Majones 400ml Winiary",
@@ -1080,7 +1080,7 @@
  },
  "makrell": {
   "query": "makrell i tomat",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 29.9,
    "product": "Makrell i Tomat Original 110g Lofoten",
@@ -1094,7 +1094,7 @@
  },
  "matflote": {
   "query": "matfløte",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.093,
    "product": "Matfløte Lett 10% 3dl Tine",
@@ -1108,7 +1108,7 @@
  },
  "melk": {
   "query": "melk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0279,
    "product": "Mellommelk Melk 2% Fett 1l Tine",
@@ -1122,11 +1122,11 @@
  },
  "mozzarella": {
   "query": "mozzarella",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.3592,
-   "product": "Mozzarella 220g Granarolo",
-   "url": "https://meny.no/varer/ost/mozzarella/mozzarella-8002670004205"
+   "perUnit": 0.268,
+   "product": "Mozzarella Norsk 225g Tine",
+   "url": "https://meny.no/varer/ost/mozzarella/mozzarella-7038010072864"
   },
   "oda": {
    "perUnit": 0.2495,
@@ -1136,7 +1136,7 @@
  },
  "mynte": {
   "query": "mynte",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 33.9,
    "product": "Mynte 9g St.maria",
@@ -1150,7 +1150,7 @@
  },
  "notter": {
   "query": "cashewnøtter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.3153,
    "product": "Cashewnøtter m/havsalt 190g Dln",
@@ -1164,11 +1164,11 @@
  },
  "oliven": {
   "query": "oliven",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.3464,
-   "product": "Oliven Grønne u/sten 290g Gaea",
-   "url": "https://meny.no/varer/middagstilbehor/hermetisk-gront/oliven/oliven-gronne-5201671000534"
+   "perUnit": 0.3773,
+   "product": "Oliven Grønne u/sten 230g Ybarra",
+   "url": "https://meny.no/varer/middagstilbehor/hermetisk-gront/oliven/oliven-gronne-8410086977332"
   },
   "oda": {
    "perUnit": 0.3023,
@@ -1178,21 +1178,21 @@
  },
  "olivenolje": {
   "query": "olivenolje",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.45,
-   "product": "Olivenolje Kalamata Ex.virgin Økol.500ml boks",
-   "url": "https://meny.no/varer/middagstilbehor/matoljer/olivenolje/olivenolje-5201043003668"
+   "perUnit": 0.31,
+   "product": "Olivenolje Gresk Ex.virgin 500ml Gaea",
+   "url": "https://meny.no/varer/middagstilbehor/matoljer/olivenolje/olivenolje-5201671000015"
   },
   "oda": {
-   "perUnit": 0.2458,
-   "product": "Ybarra Olivenolje",
-   "url": "https://oda.com/no/products/69628-ybarra-olivenolje/"
+   "perUnit": 0.3578,
+   "product": "Helios Olivenolje Spansk Extra Virgin Økologisk, kaldpresset",
+   "url": "https://oda.com/no/products/20272-helios-olivenolje-spansk-extra-virgin-okologisk-ka/"
   }
  },
  "olje": {
   "query": "rapsolje",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1318,
    "product": "Rapsolje Kaldpresset 0,5l Jacobs Utvalgte",
@@ -1206,7 +1206,7 @@
  },
  "oregano": {
   "query": "oregano",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 2.433,
    "product": "Oregano 9g glass Hindu",
@@ -1220,7 +1220,7 @@
  },
  "ost": {
   "query": "norvegia",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.203,
    "product": "Norvegia 26% skivet 300g Tine",
@@ -1234,7 +1234,7 @@
  },
  "pak_choi": {
   "query": "pak choi",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 20.88,
    "product": "Mini Pak Choi Tyskland",
@@ -1243,7 +1243,7 @@
  },
  "panko": {
   "query": "panko",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2995,
    "product": "Panko Gl.fri 200g Olda",
@@ -1257,9 +1257,9 @@
  },
  "paprika": {
   "query": "paprika",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 19.8,
+   "perUnit": 21.8,
    "product": "Paprika Grønn",
    "url": "https://meny.no/varer/frukt-gront/gronnsaker/paprika/paprika-4065"
   },
@@ -1271,7 +1271,7 @@
  },
  "paprikapulver": {
   "query": "paprikapulver",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.8458,
    "product": "Paprikapulver 59g Santa-maria",
@@ -1280,7 +1280,7 @@
  },
  "parmesan": {
   "query": "parmesan",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.7267,
    "product": "Parmesan Trekant 12mnd 150g Parmareggio",
@@ -1294,7 +1294,7 @@
  },
  "passata": {
   "query": "passata",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.05103,
    "product": "Tomater Passata 390g Eldorado",
@@ -1308,7 +1308,7 @@
  },
  "pasta": {
   "query": "spaghetti",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0718,
    "product": "Spaghetti 500g La Molisana",
@@ -1322,7 +1322,7 @@
  },
  "peanotter": {
   "query": "peanøtter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1997,
    "product": "Peanøtter m/skall 300g Husk!",
@@ -1336,7 +1336,7 @@
  },
  "peanottsmor": {
   "query": "peanøttsmør",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1732,
    "product": "Peanøttsmør Creamy 340g Skippy",
@@ -1350,7 +1350,7 @@
  },
  "pepper": {
   "query": "pepper",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.6077,
    "product": "Pepper Sort hel 13g Pos Hindu",
@@ -1364,7 +1364,7 @@
  },
  "persille": {
   "query": "persille",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 27.9,
    "product": "Persille 12g glass Hindu",
@@ -1378,7 +1378,7 @@
  },
  "pesto": {
   "query": "pesto",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.285,
    "product": "Pesto Fersk 140g Eldorado",
@@ -1392,7 +1392,7 @@
  },
  "pinjekjerner": {
   "query": "pinjekjerner",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.7686,
    "product": "Pinjekjerner Naturell 35g Grønn&frisk",
@@ -1406,7 +1406,7 @@
  },
  "pita": {
   "query": "pitabrød",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 8.15,
    "product": "Pitabrød 420g Bread Of The World",
@@ -1420,7 +1420,7 @@
  },
  "pizzadeig": {
   "query": "pizzadeig",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.09326,
    "product": "Pizzadeig Italiensk Premium 460g Westend",
@@ -1434,7 +1434,7 @@
  },
  "polser": {
   "query": "pølser",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 0.3097,
    "product": "Strøm-Larsen AS Over Oslo pølser med ramsløk Norgesmester 2020",
@@ -1443,11 +1443,11 @@
  },
  "pommes_frites": {
   "query": "pommes frites",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.04983,
-   "product": "Pommes Frites 600g Eldorado",
-   "url": "https://meny.no/varer/middag/potetretter/pommes-frites/pommes-frites-7035620003936"
+   "perUnit": 0.01992,
+   "product": "Pommes Frites 1,2kg First Price",
+   "url": "https://meny.no/varer/middag/potetretter/pommes-frites/pommes-frites-7035620004537"
   },
   "oda": {
    "perUnit": 0.03325,
@@ -1457,7 +1457,7 @@
  },
  "potet": {
   "query": "poteter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0259,
    "product": "Poteter pr stk",
@@ -1471,7 +1471,7 @@
  },
  "purre": {
   "query": "purre",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 16.23,
    "product": "Purre pr Kg",
@@ -1480,7 +1480,7 @@
  },
  "quinoa": {
   "query": "quinoa",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1197,
    "product": "Quinoa 400g Gogreen",
@@ -1494,7 +1494,7 @@
  },
  "reddik": {
   "query": "reddik",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.186,
    "product": "Reddiker 150g",
@@ -1508,15 +1508,15 @@
  },
  "rekepasta": {
   "query": "rekepasta",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "reker": {
   "query": "reker",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.199,
-   "product": "Reker Frosne m/skall 50/70 1kg Fiskemannen",
-   "url": "https://meny.no/varer/fisk-skalldyr/skalldyr/reker/reker-frosne-7035620071768"
+   "perUnit": 0.315,
+   "product": "Lyngen Reker pr Kg",
+   "url": "https://meny.no/varer/fisk-skalldyr/skalldyr/reker/lyngen-reker-1797"
   },
   "oda": {
    "perUnit": 0.3975,
@@ -1526,7 +1526,7 @@
  },
  "ris": {
   "query": "ris",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0645,
    "product": "Jasmine Ris Premium 2kg Emmys",
@@ -1535,7 +1535,7 @@
  },
  "ris_kokt": {
   "query": "ris",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0645,
    "product": "Jasmine Ris Premium 2kg Emmys",
@@ -1544,7 +1544,7 @@
  },
  "risnudler": {
   "query": "risnudler",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2396,
    "product": "Risnudler 250g Bali Kitchen",
@@ -1553,7 +1553,7 @@
  },
  "rodbete": {
   "query": "rødbeter",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 19.47,
    "product": "Rødbeter 500g Økologisk Sous Vide",
@@ -1567,7 +1567,7 @@
  },
  "rodlok": {
   "query": "rødløk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 6.64,
    "product": "Rødløk 2stk i Strømpe",
@@ -1581,7 +1581,7 @@
  },
  "romme": {
   "query": "rømme",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1796,
    "product": "Rømme 39% Økologisk 250ml Røros",
@@ -1595,11 +1595,11 @@
  },
  "roykt_laks": {
   "query": "røkt laks",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.679,
-   "product": "Laks Røkt skivet 100g Troll",
-   "url": "https://meny.no/varer/fisk-skalldyr/fisk/laks/laks-rokt/laks-rokt-7090009651122"
+   "perUnit": 0.645,
+   "product": "Laks Røkt Bit 200g Garnvik",
+   "url": "https://meny.no/varer/fisk-skalldyr/fisk/laks/laks-rokt/laks-rokt-7090041530003"
   },
   "oda": {
    "perUnit": 0.714,
@@ -1609,7 +1609,7 @@
  },
  "salat": {
   "query": "isbergsalat",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 33.5,
    "product": "Stor Isbergsalat Nederland / Spania",
@@ -1618,7 +1618,7 @@
  },
  "salt": {
   "query": "salt",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.02488,
    "product": "Salt Grovt u/jod 800g Jozo",
@@ -1632,35 +1632,35 @@
  },
  "selleri": {
   "query": "stangselleri",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 39.9,
    "product": "Stangselleri 400g Gartner",
    "url": "https://meny.no/varer/frukt-gront/gronnsaker/stangselleri/stangselleri-5016143222228"
   },
   "oda": {
-   "perUnit": 37.5,
+   "perUnit": 26.25,
    "product": "Stangselleri / Stilkselleri Spania",
    "url": "https://oda.com/no/products/9368-stangselleri-stilkselleri-spania/"
   }
  },
  "sennep": {
   "query": "sennep",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2345,
    "product": "Sennep Dijon Grov 205g Fallot",
    "url": "https://meny.no/varer/middagstilbehor/ketchup-og-sennep/sennep/sennep-dijon-3230140002511"
   },
   "oda": {
-   "perUnit": 0.06627,
-   "product": "Bergbys Sennep",
-   "url": "https://oda.com/no/products/1032-bergbys-sennep/"
+   "perUnit": 0.05782,
+   "product": "Idun Grov sennep",
+   "url": "https://oda.com/no/products/1167-idun-grov-sennep/"
   }
  },
  "sesamfro": {
   "query": "sesamfrø",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1597,
    "product": "Sesamfrø Økologisk 325g Helios",
@@ -1674,7 +1674,7 @@
  },
  "sesamolje": {
   "query": "sesamolje",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.396,
    "product": "Sesamolje 250ml International Collection",
@@ -1688,7 +1688,7 @@
  },
  "sitron": {
   "query": "sitron",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 11.88,
    "product": "Sitron økologisk pr stk",
@@ -1702,11 +1702,11 @@
  },
  "sitrongress": {
   "query": "sitrongress",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 28.76,
-   "product": "Sitrongress i Lake 100g Lien Ying",
-   "url": "https://meny.no/varer/middagstilbehor/sauser/asiatiske-sauser/ovrig-asiatisk/sitrongress-4013200882105"
+   "perUnit": 8.76,
+   "product": "Sitrongress 50g pakke",
+   "url": "https://meny.no/varer/frukt-gront/krydderurter/sitrongress/sitrongress-8717662025754"
   },
   "oda": {
    "perUnit": 8.72,
@@ -1716,7 +1716,7 @@
  },
  "sjalottlok": {
   "query": "sjalottløk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 2.991,
    "product": "Sjalottløk 350g pakke",
@@ -1730,11 +1730,11 @@
  },
  "skinke": {
   "query": "skinke",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.4433,
-   "product": "Kokt Skinke Ekte 90g Finsbråten",
-   "url": "https://meny.no/varer/palegg-frokost/kjottpalegg/paleggskinker/kokte-skinker/kokt-skinke/kokt-skinke-7025050023246"
+   "perUnit": 0.5718,
+   "product": "Skinke Løvtynn 110g Gilde",
+   "url": "https://meny.no/varer/palegg-frokost/kjottpalegg/paleggskinker/kokte-skinker/kokt-skinke/skinke-7037206100107"
   },
   "oda": {
    "perUnit": 0.339,
@@ -1744,9 +1744,9 @@
  },
  "smor": {
   "query": "smør",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.1876,
+   "perUnit": 0.1916,
    "product": "Smør Laktosefritt 250g Tine",
    "url": "https://meny.no/varer/palegg-frokost/smor-margarin-og-matfett/smor/smor-laktosefritt-7038010061172"
   },
@@ -1758,20 +1758,20 @@
  },
  "sopp": {
   "query": "sjampinjong",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
-   "perUnit": 0.07565,
+   "perUnit": 0.07174,
    "product": "R Sjampinjong Hele",
    "url": "https://oda.com/no/products/8642-r-sjampinjong-hele/"
   }
  },
  "sotpotet": {
   "query": "søtpotet",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 11.52,
-   "product": "Søtpotet pr stk",
-   "url": "https://meny.no/varer/frukt-gront/gronnsaker/rotgronnsaker/sotpotet/sotpotet-4091"
+   "perUnit": 27.97,
+   "product": "Søtpotet Lilla Kg",
+   "url": "https://meny.no/varer/frukt-gront/gronnsaker/rotgronnsaker/sotpotet/sotpotet-3333"
   },
   "oda": {
    "perUnit": 17.71,
@@ -1781,7 +1781,7 @@
  },
  "soyasaus": {
   "query": "soyasaus",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2271,
    "product": "Soyasaus Mindre Salt 480ml Kikkoman",
@@ -1795,7 +1795,7 @@
  },
  "spinat": {
   "query": "spinat",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2495,
    "product": "Spinat 200g Økologisk",
@@ -1809,9 +1809,9 @@
  },
  "spisskummen": {
   "query": "spisskummen",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 1.209,
+   "perUnit": 1.148,
    "product": "Spisskummen 33g Santa-maria",
    "url": "https://meny.no/varer/middagstilbehor/krydder/spisskummen/spisskummen-7311311015304"
   },
@@ -1823,21 +1823,21 @@
  },
  "squash": {
   "query": "squash",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 23.91,
-   "product": "Squash Grønn stykk",
-   "url": "https://meny.no/varer/frukt-gront/gronnsaker/squash/squash-gronn-4067"
+   "perUnit": 24.77,
+   "product": "Grønn squash pr stk",
+   "url": "https://meny.no/varer/frukt-gront/gronnsaker/squash/gronn-squash-4067"
   },
   "oda": {
-   "perUnit": 16.9,
+   "perUnit": 23.32,
    "product": "Squash Grønn Spania/ Nederland",
    "url": "https://oda.com/no/products/9287-squash-gronn-spania-nederland/"
   }
  },
  "sukker": {
   "query": "sukker",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0429,
    "product": "Sukker Finkornet 1kg Dansukker",
@@ -1851,7 +1851,7 @@
  },
  "svarte_bonner": {
   "query": "svarte bønner",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 25.9,
    "product": "Bønner Svarte 380g Gogreen",
@@ -1860,20 +1860,15 @@
  },
  "svinefilet": {
   "query": "svinefilet",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "svineside": {
   "query": "svinebog",
-  "date": "2026-12-07",
-  "meny": {
-   "perUnit": 0.129,
-   "product": "Svinebog hel pr Kg",
-   "url": "https://meny.no/varer/kjott/svinekjott/skinkestek/svinebog-7485"
-  }
+  "date": "2026-12-14"
  },
  "sweet_chili": {
   "query": "sweet chili",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.478,
    "product": "Ravioli Nøtter Sweet Chili 60g Dln",
@@ -1887,11 +1882,11 @@
  },
  "tacokrydder": {
   "query": "tacokrydder",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.266,
-   "product": "Tacokrydder Økologisk 150g Superbra",
-   "url": "https://meny.no/varer/middag/taco/tacokryddermix/tacokrydder-7090024960841"
+   "perUnit": 0.7986,
+   "product": "Tacokrydder Økologisk Helios",
+   "url": "https://meny.no/varer/middag/taco/tacokryddermix/tacokrydder-7029123164904"
   },
   "oda": {
    "perUnit": 0.2653,
@@ -1901,7 +1896,7 @@
  },
  "tacosaus": {
   "query": "tacosaus",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "oda": {
    "perUnit": 0.02565,
    "product": "R Tacosaus Medium",
@@ -1910,11 +1905,11 @@
  },
  "tacoskjell": {
   "query": "tacoskjell",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "tahini": {
   "query": "tahini",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2639,
    "product": "Tahini Økologisk 360g Helios",
@@ -1928,11 +1923,11 @@
  },
  "tamarind": {
   "query": "sinigang",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
  },
  "timian": {
   "query": "timian",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 49.5,
    "product": "Timian 15g Albert Ménès",
@@ -1946,7 +1941,7 @@
  },
  "tofu": {
   "query": "tofu",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1393,
    "product": "Tofu Fersk Norsk 300g Miss Gin Garden",
@@ -1960,11 +1955,11 @@
  },
  "tomat": {
   "query": "tomat",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 11.98,
-   "product": "Tomat Søt 500g Spann",
-   "url": "https://meny.no/varer/frukt-gront/gronnsaker/tomater/tomat-sot-6111255910823"
+   "perUnit": 21.09,
+   "product": "Tomat Søt 175g Shaker Season",
+   "url": "https://meny.no/varer/frukt-gront/gronnsaker/tomater/tomat-sot-7039281548164"
   },
   "oda": {
    "perUnit": 6.475,
@@ -1974,7 +1969,7 @@
  },
  "tomatpure": {
   "query": "tomatpuré",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.2069,
    "product": "Tomatpuré m/hvitløk 130g Mutti",
@@ -1988,11 +1983,11 @@
  },
  "torsk": {
   "query": "torsk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.419,
-   "product": "Lettsaltet Torsk Filet Tint Råvare pr Kg",
-   "url": "https://meny.no/varer/fisk-skalldyr/fisk/torsk/lettsaltet-torsk-9124"
+   "perUnit": 0.429,
+   "product": "Torsk Filet u/skinn Vill pr Kg",
+   "url": "https://meny.no/varer/fisk-skalldyr/fisk/torsk/torsk-filet-1931"
   },
   "oda": {
    "perUnit": 0.396,
@@ -2002,11 +1997,11 @@
  },
  "tortilla": {
   "query": "tortilla",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 4.302,
-   "product": "Tortilla Original Large 6stk 371g St.maria",
-   "url": "https://meny.no/varer/middag/taco/tortillalefser/tortilla-original-7311311021169"
+   "perUnit": 3.738,
+   "product": "Tortilla Original Medium 8stk 320g St.maria",
+   "url": "https://meny.no/varer/middag/taco/tortillalefser/tortilla-original-7311311020599"
   },
   "oda": {
    "perUnit": 2.324,
@@ -2016,9 +2011,9 @@
  },
  "tortillachips": {
   "query": "tortillachips",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
-   "perUnit": 0.2429,
+   "perUnit": 0.1709,
    "product": "Tortillachips Cheese 175g Maarud",
    "url": "https://meny.no/varer/middag/taco/tortillachips/tortillachips-7050122121094"
   },
@@ -2030,21 +2025,21 @@
  },
  "tunfisk": {
   "query": "tunfisk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 24.5,
    "product": "Tunfisk Msc Thai Chili 85g King Oscar",
    "url": "https://meny.no/varer/middag/fiskeretter/hermetisk-fisk-og-sjomat/hermetisk-tunfisk/tunfisk-msc-7027110111894"
   },
   "oda": {
-   "perUnit": 12.4,
-   "product": "Prima Lavpris Tunfisk i vann MSC",
-   "url": "https://oda.com/no/products/22252-prima-lavpris-tunfisk-i-vann-msc/"
+   "perUnit": 20.5,
+   "product": "R Tunfisk i vann MSC-merket",
+   "url": "https://oda.com/no/products/67685-r-tunfisk-i-vann-msc-merket/"
   }
  },
  "tzatziki": {
   "query": "tzatziki",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1838,
    "product": "Tzatziki 130ml Eldorado",
@@ -2058,7 +2053,7 @@
  },
  "varlok": {
   "query": "vårløk",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 32.9,
    "product": "Vårløk Bunt 125g Season",
@@ -2072,21 +2067,21 @@
  },
  "varrullark": {
   "query": "vårrull",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 1.998,
    "product": "Vårruller Grønnsaker 600g Food Court",
    "url": "https://meny.no/varer/middag/ferdigretter/varruller/varruller-7042961001873"
   },
   "oda": {
-   "perUnit": 2.459,
+   "perUnit": 4.372,
    "product": "Waldemars Vårruller med storfekjøtt",
    "url": "https://oda.com/no/products/32911-waldemars-varruller-med-storfekjott/"
   }
  },
  "wokgronnsaker": {
   "query": "wok",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.1793,
    "product": "Asian Wok Chop Suey 150g Santa Maria",
@@ -2100,7 +2095,7 @@
  },
  "yoghurt": {
   "query": "yoghurt naturell",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "meny": {
    "perUnit": 0.0478,
    "product": "Yoghurt Naturell 500g Tine",

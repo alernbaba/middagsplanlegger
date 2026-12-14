@@ -23,6 +23,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://meny.no/oppskrifter/bakst/allergivennlige-pepperkakemuffins": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/bakst/arme-riddere": {
   "reason": "ikke middag",
   "date": "2026-11-16"
@@ -38,6 +42,10 @@
  "https://meny.no/oppskrifter/bakst/bananmuffins": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/bakst/barnas-restevafler": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/bakst/belgiske-vafler": {
   "reason": "ikke middag",
@@ -103,6 +111,10 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/bakst/eltefritt-hvitloksbrod": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/bakst/enkle-muffins": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -126,6 +138,10 @@
  "https://meny.no/oppskrifter/bakst/focaccia": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://meny.no/oppskrifter/bakst/focaccia-med-druer-og-fennikelsukker": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/bakst/focaccia-med-varlok": {
   "reason": "ikke middag",
@@ -151,6 +167,14 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/bakst/glutenfri-loff": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/bakst/glutenfri-protein-pizzaboller": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/bakst/glutenfri-proteinrundstykker": {
   "reason": "ikke middag",
   "date": "2026-11-16"
@@ -162,6 +186,10 @@
  "https://meny.no/oppskrifter/bakst/glutenfrie-blabarmuffins": {
   "reason": "ikke middag",
   "date": "2026-11-02"
+ },
+ "https://meny.no/oppskrifter/bakst/glutenfrie-fastelavnsboller": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/bakst/glutenfrie-tykklefser": {
   "reason": "ikke middag",
@@ -331,6 +359,10 @@
   "reason": "ikke middag",
   "date": "2026-11-16"
  },
+ "https://meny.no/oppskrifter/bakst/hjemmelaget-polarbrod-med-sotpotet": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/bakst/hjemmelaget-suppebrod-med-enkel-tomatsuppe": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -399,6 +431,10 @@
   "reason": "ikke middag",
   "date": "2026-11-09"
  },
+ "https://meny.no/oppskrifter/bakst/saftig-quinoabrod": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/bakst/saftige-bananmuffins": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -418,6 +454,10 @@
  "https://meny.no/oppskrifter/bakst/sjokolademuffins": {
   "reason": "ikke middag",
   "date": "2026-11-16"
+ },
+ "https://meny.no/oppskrifter/bakst/spro-rommevafler-med-skogsbar": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/bakst/squashbrod": {
   "reason": "ikke middag",
@@ -579,6 +619,14 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/dessert/dessertpizza-med-lemon-curd": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/dessert/dessertspyd-med-fersken": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/dessert/desserttaco-med-karamellis-og-mangosalsa": {
   "reason": "ikke middag",
   "date": "2026-10-26"
@@ -598,6 +646,10 @@
  "https://meny.no/oppskrifter/dessert/enkel-iskremsandwich-med-karamellsaus": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/dessert/enkel-sjokoladefondant-med-iskrem": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/dessert/festdessert-med-iskrem-og-bar": {
   "reason": "ikke middag",
@@ -658,6 +710,10 @@
  "https://meny.no/oppskrifter/dessert/hjemmelaget-vaniljeis": {
   "reason": "ikke middag",
   "date": "2026-11-02"
+ },
+ "https://meny.no/oppskrifter/dessert/honningglaserte-parer-med-ingefar-og-mascarpone": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/dessert/isbombe-baked-alaska": {
   "reason": "ikke middag",
@@ -767,6 +823,10 @@
   "reason": "ikke middag",
   "date": "2026-12-07"
  },
+ "https://meny.no/oppskrifter/dessert/muffins-av-iskrem-med-sjokoladetopping": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/dessert/multe-sabayonne": {
   "reason": "ikke middag",
   "date": "2026-12-07"
@@ -791,9 +851,25 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/dessert/panna-cotta-med-bringebar": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/dessert/panna-cotta-med-bringebarsaus": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/dessert/panna-cotta-med-gele": {
   "reason": "ikke middag",
   "date": "2026-11-30"
+ },
+ "https://meny.no/oppskrifter/dessert/panna-cotta-med-gloggmarinerte-jordbar": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/dessert/panna-cotta-med-grillet-ananas": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/dessert/panna-cotta-med-jordbar": {
   "reason": "ikke middag",
@@ -802,6 +878,10 @@
  "https://meny.no/oppskrifter/dessert/panna-cotta-med-kaffe-og-stekte-plommer": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://meny.no/oppskrifter/dessert/panna-cotta-med-kirsebar-og-pepperkaker": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/dessert/panna-cotta-uten-melk": {
   "reason": "ikke middag",
@@ -846,6 +926,10 @@
  "https://meny.no/oppskrifter/dessert/rabarbragrot": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://meny.no/oppskrifter/dessert/rabarbrasuppe-med-jordbaer": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/dessert/rask-sorbet": {
   "reason": "ikke middag",
@@ -907,6 +991,10 @@
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://meny.no/oppskrifter/dessert/tilslorte-bondepiker-og-eplemos": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/dessert/tilslorte-julepiker": {
   "reason": "ikke middag",
   "date": "2026-11-16"
@@ -955,6 +1043,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://meny.no/oppskrifter/dessert/vegansk-vaniljekrem": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/dessert/yoghurt-med-bakte-parer-og-hasselnotter": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -970,6 +1062,10 @@
  "https://meny.no/oppskrifter/drikke/alkoholfri-mimosa": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://meny.no/oppskrifter/drikke/alkoholfri-mojito-med-sorbet": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/alkoholfri-pina-colada": {
   "reason": "ikke middag",
@@ -1002,6 +1098,10 @@
  "https://meny.no/oppskrifter/drikke/chai-latte": {
   "reason": "ikke middag",
   "date": "2026-10-26"
+ },
+ "https://meny.no/oppskrifter/drikke/dalgona-kaffe": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/eggnog": {
   "reason": "ikke middag",
@@ -1059,6 +1159,10 @@
   "reason": "ikke middag",
   "date": "2026-11-09"
  },
+ "https://meny.no/oppskrifter/drikke/halloween-mocktail": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/drikke/hibiscus-sangria": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -1070,6 +1174,10 @@
  "https://meny.no/oppskrifter/drikke/hjemmelaget-havremelk": {
   "reason": "ikke middag",
   "date": "2026-11-30"
+ },
+ "https://meny.no/oppskrifter/drikke/hjemmelaget-mandelmelk": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/hylleblomstsaft": {
   "reason": "ikke middag",
@@ -1127,6 +1235,10 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://meny.no/oppskrifter/drikke/kirsebarshake-med-coca-cola": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/drikke/lakris-og-bringebarmilkshake": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -1175,6 +1287,10 @@
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://meny.no/oppskrifter/drikke/mocktail-med-bringebaer": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/drikke/mocktail-med-coca-cola-og-bringebar": {
   "reason": "ikke middag",
   "date": "2026-11-09"
@@ -1194,6 +1310,10 @@
  "https://meny.no/oppskrifter/drikke/mocktail-med-pasjonsfrukt": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/drikke/mocktail-med-pitahaya-og-vannmelon": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/mocktail-med-rode-bar-og-sprudlende-eple": {
   "reason": "ikke middag",
@@ -1218,6 +1338,10 @@
  "https://meny.no/oppskrifter/drikke/mocktail-punch-med-eplejuice-sitronsaft-og-einebar": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/drikke/oreo-milkshake": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/pumpkin-spice-latte": {
   "reason": "ikke middag",
@@ -1250,6 +1374,10 @@
  "https://meny.no/oppskrifter/drikke/smoothie-med-gulrot-og-appelsin": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/drikke/smoothie-med-kiwi": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/smoothie-med-mandelmelk": {
   "reason": "ikke middag",
@@ -1294,6 +1422,10 @@
  "https://meny.no/oppskrifter/drikke/tropisk-sommer-mocktail": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://meny.no/oppskrifter/drikke/virgin-mojito": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/drikke/virgin-moscow-mule": {
   "reason": "ikke middag",
@@ -1343,6 +1475,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/fisk/lettsaltet-torsk-og-sukkererter-i-folie-med-dill-og-chilismor": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/fisk/orretfilet-med-kremet-saus": {
   "reason": "ikke middag",
   "date": "2026-11-30"
@@ -1350,6 +1486,14 @@
  "https://meny.no/oppskrifter/fisk/ovnsbakt-torsk-med-bacon": {
   "reason": "ikke middag",
   "date": "2026-11-02"
+ },
+ "https://meny.no/oppskrifter/fisk/ovnsbakt-torsk-med-hvit-saus": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/fisk/posjert-kveite-med-smordampede-gronnsaker-og-sandefjordsmor": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/fisk/sesamstekt-laks-med-soyadressing": {
   "reason": "ikke middag",
@@ -1451,6 +1595,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://meny.no/oppskrifter/frokost/yoghurt-med-notter": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/frokost/yoghurt-med-rorte-bar-og-granola": {
   "reason": "ikke middag",
   "date": "2026-12-07"
@@ -1462,6 +1610,14 @@
  "https://meny.no/oppskrifter/frokost/yoghurtbowl-med-granola-og-banan": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/grillmat/grillet-biff-med-coca-cola-smor": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/gronnsaker/aspargesbonner-og-sukkererter-med-sennepsdressing": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/gronnsaker/aspargesbonner-og-sukkererter-med-thai-dressing": {
   "reason": "ikke middag",
@@ -1519,9 +1675,17 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://meny.no/oppskrifter/gronnsaker/ra-gronnsaker-med-tomatpesto": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/gronnsaker/rodbettartar-med-grillet-chevre-og-sennepsvinaigrette": {
   "reason": "ikke middag",
   "date": "2026-11-16"
+ },
+ "https://meny.no/oppskrifter/gronnsaker/saftige-potetkaker": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/gronnsaker/sitrussalat-med-grapefrukt-og-limedressing": {
   "reason": "ikke middag",
@@ -1539,6 +1703,10 @@
   "reason": "ikke middag",
   "date": "2026-11-16"
  },
+ "https://meny.no/oppskrifter/gronnsaker/stekte-gronne-bonner-med-hvitlok-chili-og-oyster-sauce": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/grot/bakt-havregrot-med-bar": {
   "reason": "ikke middag",
   "date": "2026-11-09"
@@ -1546,6 +1714,10 @@
  "https://meny.no/oppskrifter/grot/floyelsgrot": {
   "reason": "ikke middag",
   "date": "2026-11-02"
+ },
+ "https://meny.no/oppskrifter/grot/grot-med-rug-og-quinoa": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/grot/havregrot-med-nottesmor": {
   "reason": "ikke middag",
@@ -1559,6 +1731,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://meny.no/oppskrifter/grot/hjemmelaget-havregrot": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/grot/hjemmelaget-hirsegrot": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -1570,6 +1746,10 @@
  "https://meny.no/oppskrifter/grot/klassisk-semulegrynsgrot": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://meny.no/oppskrifter/grot/lapper-av-havregrot": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/grot/risgrot": {
   "reason": "ikke middag",
@@ -1595,6 +1775,10 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/gryte/spicy-kyllinggryte": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/julekaker/allergivennlige-krumkaker": {
   "reason": "ikke middag",
   "date": "2026-11-23"
@@ -1615,6 +1799,10 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://meny.no/oppskrifter/julekaker/krumkaker": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/julekaker/pepperkake-kjarlighet": {
   "reason": "ikke middag",
   "date": "2026-11-16"
@@ -1630,6 +1818,10 @@
  "https://meny.no/oppskrifter/julekaker/pepperkaker-med-karamellfyll": {
   "reason": "ikke middag",
   "date": "2026-11-02"
+ },
+ "https://meny.no/oppskrifter/julekaker/pepperkaketrofler": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/julekaker/sandkaker": {
   "reason": "ikke middag",
@@ -1654,6 +1846,10 @@
  "https://meny.no/oppskrifter/kaker/allergivennlig-skumkake": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://meny.no/oppskrifter/kaker/amerikansk-ostekake-med-friske-bar": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/baklava": {
   "reason": "ikke middag",
@@ -1686,6 +1882,10 @@
  "https://meny.no/oppskrifter/kaker/brookies": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://meny.no/oppskrifter/kaker/brownie-i-kopp": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/brownies-med-pistasj-og-hvit-sjokolade": {
   "reason": "ikke middag",
@@ -1763,6 +1963,10 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://meny.no/oppskrifter/kaker/glutenfri-sjokoladekake": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/kaker/glutenfritt-sukkerbrod": {
   "reason": "ikke middag",
   "date": "2026-12-07"
@@ -1778,6 +1982,10 @@
  "https://meny.no/oppskrifter/kaker/halloweenkake-med-spindelvev": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://meny.no/oppskrifter/kaker/hjemmelaget-pistasjkrem": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/hjertekake": {
   "reason": "ikke middag",
@@ -1834,6 +2042,10 @@
  "https://meny.no/oppskrifter/kaker/kolibrikake": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/kaker/konfektkake": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/kremkake-uten-egg-melk-og-gluten": {
   "reason": "ikke middag",
@@ -1915,6 +2127,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/kaker/opp-ned-banankake": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/kaker/oreokake": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -1927,9 +2143,17 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/kaker/ostekake-med-hvit-sjokolade-og-oreo": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/kaker/ostekake-med-pepperkakebunn": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://meny.no/oppskrifter/kaker/ostekake-med-sitrongele": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/ostekake-med-sjokolade": {
   "reason": "ikke middag",
@@ -1942,6 +2166,10 @@
  "https://meny.no/oppskrifter/kaker/pavlova-med-iskrem-og-bjornebar": {
   "reason": "ikke middag",
   "date": "2026-10-26"
+ },
+ "https://meny.no/oppskrifter/kaker/pavlova-med-lemon-curd": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/pavlovarull-med-friske-bar": {
   "reason": "ikke middag",
@@ -1971,6 +2199,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/kaker/regnbuekake": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/kaker/saftig-appelsinkake": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -1983,9 +2215,17 @@
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://meny.no/oppskrifter/kaker/saftig-kake-med-sprite": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/kaker/saftig-laktosefri-sjokoladekake": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://meny.no/oppskrifter/kaker/saftig-sitronkake": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/saftig-sjokoladekake-med-coca-cola": {
   "reason": "ikke middag",
@@ -2035,6 +2275,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/kaker/sjokoladekake-med-bringebarmousse": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/kaker/sjokoladekake-med-lakris": {
   "reason": "ikke middag",
   "date": "2026-11-30"
@@ -2054,6 +2298,10 @@
  "https://meny.no/oppskrifter/kaker/sjokoladeterte-med-bringebar-og-moccashot": {
   "reason": "ikke middag",
   "date": "2026-11-30"
+ },
+ "https://meny.no/oppskrifter/kaker/sjokoladeterte-med-fyll-av-karamell": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/sjoroverskute": {
   "reason": "ikke middag",
@@ -2078,6 +2326,10 @@
  "https://meny.no/oppskrifter/kaker/suksessterte": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://meny.no/oppskrifter/kaker/suksessterte-uten-egg": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/kaker/terrazzo-ostekake": {
   "reason": "ikke middag",
@@ -2159,6 +2411,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/lam/braisert-lammeskank-med-gronnsaker-og-saus": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/lam/ytrefilet-av-far-i-foccacia": {
   "reason": "ikke middag",
   "date": "2026-11-23"
@@ -2171,13 +2427,25 @@
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://meny.no/oppskrifter/pai/glutenfri-smuldrepai-med-epler": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/pai/pumpkin-pie": {
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://meny.no/oppskrifter/pai/rustikk-terte-med-beter-rodlok-og-pare": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/pai/sitronterte-med-marengs": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://meny.no/oppskrifter/pai/smuldrepai-med-bar": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/pai/smuldrepai-med-bar-og-pistasj": {
   "reason": "ikke middag",
@@ -2247,6 +2515,10 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/pannekaker/amerikanske-pannekaker-med-bacon": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/pannekaker/bananpannekaker-med-yoghurt": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -2279,6 +2551,10 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/pannekaker/pannekaker-med-appelsin-iskrem-og-karamellsaus": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/pannekaker/pannekaker-med-blabar": {
   "reason": "ikke middag",
   "date": "2026-12-07"
@@ -2302,6 +2578,10 @@
  "https://meny.no/oppskrifter/pasta/gnocchi-med-salviesmor": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/pasta/italiensk-pasta-med-indrefilet-og-pesto": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/pasta/linguini-med-reker-i-kremet-saus": {
   "reason": "ikke middag",
@@ -2371,6 +2651,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://meny.no/oppskrifter/salat/biffsalat-med-granateple-og-urtedressing": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/salat/biffsalat-med-spicy-avokadodressing": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -2431,6 +2715,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/skalldyr/grillet-hummer-med-kryddersmor": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/skalldyr/kokt-kongekrabbe-med-dressing": {
   "reason": "ikke middag",
   "date": "2026-10-26"
@@ -2467,6 +2755,10 @@
   "reason": "ikke middag",
   "date": "2026-11-09"
  },
+ "https://meny.no/oppskrifter/smakaker-kjeks/marengstopper-pikekyss": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/smakaker-kjeks/pepperkake-cookies": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -2502,6 +2794,10 @@
  "https://meny.no/oppskrifter/sot-gjarbakst/allergivennelige-boller": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://meny.no/oppskrifter/sot-gjarbakst/amerikanske-donuts-med-rosa-glasur": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/sot-gjarbakst/boller-med-pistasjkrem": {
   "reason": "ikke middag",
@@ -2587,6 +2883,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://meny.no/oppskrifter/svin/grillet-svinefilet-med-fersken-potetmos-og-bbq-saus": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/svin/grillet-svinenakke-med-gratinert-tomatsmor": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -2615,6 +2915,14 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://meny.no/oppskrifter/svin/pulled-pork": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://meny.no/oppskrifter/svin/pulled-pork-burger": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/svin/pulled-pork-burger-med-bbq-saus-og-coleslaw": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -2623,9 +2931,17 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/svin/steam-buns-med-pulled-pork": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/svin/steamed-buns-med-pulled-pork": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://meny.no/oppskrifter/svin/svinekoteletter-med-pesto": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/taco/chunky-guacamole": {
   "reason": "ikke middag",
@@ -2686,6 +3002,10 @@
  "https://meny.no/oppskrifter/tilbehor/hjemmelaget-guacamole": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://meny.no/oppskrifter/tilbehor/hjemmelaget-marinade": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/tilbehor/hjemmelaget-pesto": {
   "reason": "ikke middag",
@@ -2795,9 +3115,17 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://meny.no/oppskrifter/vegetar/spicy-vegetarburger-med-avokado": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://meny.no/oppskrifter/vegetar/vegansk-salat-med-rodbethummus": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://meny.no/oppskrifter/vegetar/vegetar-wrap-med-guacamole": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://meny.no/oppskrifter/vegetar/vegetarburger-med-hummus": {
   "reason": "ikke middag",
@@ -2827,6 +3155,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
  },
+ "https://panlasangpinoy.com/10-foods-proven-to-boost-brain-power/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/10-ways-to-cook-an-egg/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
@@ -2834,6 +3166,10 @@
  "https://panlasangpinoy.com/10-well-loved-filipino-desserts/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
+ },
+ "https://panlasangpinoy.com/11-high-cholesterol-foods-that-you-must-avoid/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/11-things-to-consider-in-choosing-a-culinary-school/": {
   "reason": "ikke oppskrift",
@@ -2863,6 +3199,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
  },
+ "https://panlasangpinoy.com/17-tips-for-saving-money-on-groceries/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/21-common-cooking-mistakes-and-how-to-avoid-them/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
@@ -2870,6 +3210,10 @@
  "https://panlasangpinoy.com/21-dessert-recipes-perfect-for-the-holidays/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/23-of-the-best-cupcake-recipes-in-the-internet/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/25-filipino-recipes-to-enjoy-with-the-family/": {
   "reason": "ikke oppskrift",
@@ -2899,6 +3243,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
  },
+ "https://panlasangpinoy.com/5-simple-ways-to-cook-tuyo/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/5-things-to-consider-in-making-the-best-fried-rice/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
@@ -2910,6 +3258,10 @@
  "https://panlasangpinoy.com/7-advantages-of-attending-cake-decorating-classes/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/7-best-cancer-fighting-foods/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/7-foods-proven-to-lower-blood-pressure/": {
   "reason": "ikke oppskrift",
@@ -2975,9 +3327,29 @@
   "reason": "ikke middag",
   "date": "2026-11-09"
  },
+ "https://panlasangpinoy.com/aratilis-remembering-the-child-in-you/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/are-organic-foods-more-nutritious/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/are-pumpkin-seeds-good-for-you/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/arginine-rich-foods/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/artichoke-dip/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/asian-foods-another-cool-entry-for-my-weblog/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/asparagus-soup/": {
   "reason": "ikke oppskrift",
@@ -3038,6 +3410,10 @@
  "https://panlasangpinoy.com/beer-battered-cream-dory-fillet-with-toyomansi/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/beer-battered-fish/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/bell-pepper-health-benefits/": {
   "reason": "ikke oppskrift",
@@ -3115,6 +3491,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
  },
+ "https://panlasangpinoy.com/best-foods-for-rosacea-diet/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/best-foods-for-the-immune-system/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
@@ -3171,6 +3551,10 @@
   "reason": "ikke middag",
   "date": "2026-11-09"
  },
+ "https://panlasangpinoy.com/bok-choy-with-garlic-and-oyster-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/boosting-health-with-antioxidants/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
@@ -3195,6 +3579,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/brownies-recipe/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/brussels-sprouts/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
@@ -3214,6 +3602,10 @@
  "https://panlasangpinoy.com/burn-more-fats-by-eating-low-carb-foods/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/butter-puto/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/buttermilk-substitute-suggestions/": {
   "reason": "ikke oppskrift",
@@ -3243,6 +3635,10 @@
   "reason": "ikke middag",
   "date": "2026-12-07"
  },
+ "https://panlasangpinoy.com/chai-tea/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/champorado-with-tuyo-chocolate-porridge-with-salted-dried-fish/": {
   "reason": "ikke middag",
   "date": "2026-10-26"
@@ -3263,6 +3659,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
  },
+ "https://panlasangpinoy.com/chicken-cordon-bleu-with-dijon-cream-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/chicken-nutrition/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
@@ -3274,6 +3674,10 @@
  "https://panlasangpinoy.com/chicken-recipes/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-24"
+ },
+ "https://panlasangpinoy.com/chicken-with-ampalaya-in-oyster-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/chocolate-biko-recipe/": {
   "reason": "ikke middag",
@@ -3295,9 +3699,21 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/choline-rich-foods/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/cinnabons-cinnamon-roll/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/coconut-buko-pie-recipe/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/coconut-macaroons/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/coconut-the-wonder-fruit/": {
   "reason": "ikke oppskrift",
@@ -3318,6 +3734,10 @@
  "https://panlasangpinoy.com/consume-anti-aging-foods-to-look-vibrant-and-younger/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/cook-broccoli/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/cook-filet-mignon/": {
   "reason": "ikke oppskrift",
@@ -3346,6 +3766,10 @@
  "https://panlasangpinoy.com/cornbread-muffins-recipe/": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/cranberry-apple-juice/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/craving-for-crispy-fried-daing/": {
   "reason": "ikke oppskrift",
@@ -3407,6 +3831,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
  },
+ "https://panlasangpinoy.com/culinary-schools-in-illinois/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/culinary-schools-in-iowa/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
@@ -3462,6 +3890,10 @@
  "https://panlasangpinoy.com/culinary-training-programs-south-dakota-cooking-schools/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/curcumin/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/dark-chocolate-banana-bread/": {
   "reason": "ikke middag",
@@ -3547,6 +3979,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/do-apple-seeds-really-contain-cyanide/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/does-eating-kamote-sweet-potato-make-you-fart/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
@@ -3558,6 +3994,10 @@
  "https://panlasangpinoy.com/easy-champorado-recipe/": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/easy-crock-pot-beef-stew-for-those-who-can-wait/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/easy-english-muffin-pepperoni-pizza-recipe/": {
   "reason": "ikke oppskrift",
@@ -3591,6 +4031,14 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
  },
+ "https://panlasangpinoy.com/fatty-foods-can-be-addictive-as-cocaine-and-heroin/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/feta-cheese/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/fettuccine-pasta-with-tomato-meat-sauce/": {
   "reason": "ikke middag",
   "date": "2026-11-09"
@@ -3598,6 +4046,14 @@
  "https://panlasangpinoy.com/filipino-asian-dessert-food-leche-flancustard-cake-recipe/": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/filipino-asian-food-cooking-congee-porridge-beef-lugaw/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/filipino-asian-food-dessert-rice-cake-biko-recipe/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/filipino-cuban-spanish-food-chicken-empanada-picadillo-recipe/": {
   "reason": "ikke middag",
@@ -3679,6 +4135,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/foods-to-eat-while-breastfeeding/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/foods-with-chlorophyll/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
@@ -3690,6 +4150,10 @@
  "https://panlasangpinoy.com/foods-with-leptin/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/foods-with-prebiotics/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/foods-with-tyramine/": {
   "reason": "ikke oppskrift",
@@ -3771,6 +4235,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
  },
+ "https://panlasangpinoy.com/halloween-party-food-for-kids/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/halo-halo/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
@@ -3827,6 +4295,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/health-benefits-of-cucumbers/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/health-benefits-of-dates/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
@@ -3842,6 +4314,10 @@
  "https://panlasangpinoy.com/health-benefits-of-green-tea/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
+ },
+ "https://panlasangpinoy.com/health-benefits-of-honey/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/health-benefits-of-kale/": {
   "reason": "ikke oppskrift",
@@ -3871,6 +4347,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
  },
+ "https://panlasangpinoy.com/health-benefits-of-spinach/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/health-benefits-of-the-navy-bean/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
@@ -3890,6 +4370,10 @@
  "https://panlasangpinoy.com/healthy-frozen-blueberry-yogurt-recipe/": {
   "reason": "ikke middag",
   "date": "2026-11-16"
+ },
+ "https://panlasangpinoy.com/healthy-sources-of-protein/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/high-fiber-diet-can-reduce-the-risk-of-colon-cancer/": {
   "reason": "ikke oppskrift",
@@ -3947,6 +4431,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/how-to-become-a-corporate-chef/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/how-to-become-a-dietary-cook/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
@@ -4003,6 +4491,10 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/how-to-cook-black-beans/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/how-to-cook-brown-rice/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
@@ -4034,6 +4526,10 @@
  "https://panlasangpinoy.com/how-to-cook-filet-mignon/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
+ },
+ "https://panlasangpinoy.com/how-to-cook-green-beans/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/how-to-cook-kale/": {
   "reason": "ikke oppskrift",
@@ -4079,6 +4575,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/how-to-cookcorned-beef-with-potatoes/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/how-to-cut-a-mango/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
@@ -4107,6 +4607,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
  },
+ "https://panlasangpinoy.com/how-to-lose-weight-by-eating-more-food/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/how-to-make-alfredo-sauce/": {
   "reason": "ikke middag",
   "date": "2026-11-23"
@@ -4118,6 +4622,10 @@
  "https://panlasangpinoy.com/how-to-make-apple-cider/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/how-to-make-basic-asian-dipping-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/how-to-make-black-forest-cupcake/": {
   "reason": "ikke middag",
@@ -4155,6 +4663,10 @@
   "reason": "ikke middag",
   "date": "2026-11-16"
  },
+ "https://panlasangpinoy.com/how-to-make-marinara-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/how-to-make-mashed-potatoes/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
@@ -4166,6 +4678,10 @@
  "https://panlasangpinoy.com/how-to-make-oatmeal-2/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
+ },
+ "https://panlasangpinoy.com/how-to-make-oatmeal/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/how-to-make-pastry-dough-for-a-single-crust-pie/": {
   "reason": "ikke oppskrift",
@@ -4190,6 +4706,10 @@
  "https://panlasangpinoy.com/how-to-make-salsa/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
+ },
+ "https://panlasangpinoy.com/how-to-make-soy-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/how-to-make-spaghetti-with-meat-sauce/": {
   "reason": "ikke middag",
@@ -4235,9 +4755,17 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/how-to-ripen-bananas/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/how-to-smoke-ribs/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/how-to-start-a-restaurant-successful/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/how-to-start-a-wordpress-blog-on-bluehost/": {
   "reason": "ikke oppskrift",
@@ -4303,9 +4831,17 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
  },
+ "https://panlasangpinoy.com/leche-flan/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/leche-puto-recipe/": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/lechon-paksiw-recipe/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/lemon-cupcake-with-cream-cheese-frosting/": {
   "reason": "ikke middag",
@@ -4327,6 +4863,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
  },
+ "https://panlasangpinoy.com/list-of-culinary-schools-in-california/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/list-of-culinary-schools-in-maryland/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
@@ -4343,9 +4883,17 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://panlasangpinoy.com/magnesium-rich-foods/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/maja-blanca-recipe/": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/make-beef-jerky/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/make-bread-pudding/": {
   "reason": "ikke middag",
@@ -4403,6 +4951,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/miso-soup/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/moist-banana-bread-with-raisins-recipe/": {
   "reason": "ikke middag",
   "date": "2026-11-09"
@@ -4414,6 +4966,14 @@
  "https://panlasangpinoy.com/most-effective-natural-cholesterol-lowering-foods/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/nevada-culinary-schools/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://panlasangpinoy.com/new-hampshire-culinary-schools/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/new-jersey-culinary-schools/": {
   "reason": "ikke oppskrift",
@@ -4438,6 +4998,10 @@
  "https://panlasangpinoy.com/nutritional-value-of-beets/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/oat-bran-chocolate-chip-cookie/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/oatmeal-chocolate-chip-cookies/": {
   "reason": "ikke middag",
@@ -4499,6 +5063,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
  },
+ "https://panlasangpinoy.com/pasta-recipes/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/pastimallows/": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -4527,6 +5095,10 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/pineapple-cake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/pineapple-upside-down-cake/": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -4550,6 +5122,10 @@
  "https://panlasangpinoy.com/pork-with-zucchini-in-oyster-sauce/": {
   "reason": "ikke middag",
   "date": "2026-11-16"
+ },
+ "https://panlasangpinoy.com/practical-camping-food-ideas/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/product-review-kitchenaid-artisan-stand-mixer/": {
   "reason": "ikke oppskrift",
@@ -4591,9 +5167,17 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/quick-and-easy-corned-beef-dinner/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/quick-guide/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-24"
+ },
+ "https://panlasangpinoy.com/raisin-bran-muffin-recipe/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/raspberry-nutrition/": {
   "reason": "ikke oppskrift",
@@ -4643,6 +5227,10 @@
   "reason": "ikke middag",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/sausage-and-egg-waffle-sandwich/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/scallops-nutrition/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
@@ -4679,6 +5267,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
  },
+ "https://panlasangpinoy.com/shared-recipe-fruity-prune-cake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/shared-recipe-genesees-baked-stuffed-potato/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-02"
@@ -4694,6 +5286,10 @@
  "https://panlasangpinoy.com/shared-recipe-jens-summer-roll/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/shared-recipe-jocelyns-chicken-curry/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/shared-recipe-maja-blanca/": {
   "reason": "ikke middag",
@@ -4723,6 +5319,10 @@
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://panlasangpinoy.com/sinangag-na-dilis-what-do-you-pair-this-with/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/singkamas-at-bagoong/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
@@ -4734,6 +5334,10 @@
  "https://panlasangpinoy.com/smoked-salmon-nutrition/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/sous-chef-job-description/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/sous-chef-training-overview/": {
   "reason": "ikke oppskrift",
@@ -4747,9 +5351,17 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/steamed-lobster-with-lemon-butter-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/strawberry-angel-food-cake/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
+ },
+ "https://panlasangpinoy.com/strawberry-greek-yogurt-smoothie/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/strawberry-health-benefits/": {
   "reason": "ikke oppskrift",
@@ -4794,6 +5406,10 @@
  "https://panlasangpinoy.com/swiss-chard/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
+ },
+ "https://panlasangpinoy.com/t-fal-actifry-low-fat-multi-cooker-review/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/taho-bean-curd-tofu-high-protein-food-philippine-street-food/": {
   "reason": "ikke oppskrift",
@@ -4867,6 +5483,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://panlasangpinoy.com/time-to-satisfy-your-buchi-cravings/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/tinapang-tawilis-an-unexpected-discovery/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
@@ -4878,6 +5498,10 @@
  "https://panlasangpinoy.com/tips-on-how-to-enjoy-eating-sardines/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
+ },
+ "https://panlasangpinoy.com/tofu-steak-fried-in-honey-and-rosemary-with-tuna-tomato-sauce/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/tomato-health-benefits/": {
   "reason": "ikke oppskrift",
@@ -4895,9 +5519,17 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
  },
+ "https://panlasangpinoy.com/top-10-filipino-christmas-recipes/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/top-5-pastry-schools/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/top-cooking-classes-in-boston/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/top-culinary-education-at-ohio-cooking-culinary-schools/": {
   "reason": "ikke oppskrift",
@@ -4906,6 +5538,10 @@
  "https://panlasangpinoy.com/top-culinary-schools-in-arizona/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
+ },
+ "https://panlasangpinoy.com/top-culinary-schools-in-minnesota/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/top-culinary-schools-in-the-us/": {
   "reason": "ikke oppskrift",
@@ -5015,9 +5651,17 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
  },
+ "https://panlasangpinoy.com/what-are-mustard-greens/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/what-are-sea-grapes-or-lato/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://panlasangpinoy.com/what-are-the-best-foods-for-fibromyalgia/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/what-are-the-foods-that-cause-inflammation/": {
   "reason": "ikke oppskrift",
@@ -5075,6 +5719,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://panlasangpinoy.com/what-is-a-sous-chef/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://panlasangpinoy.com/what-is-a-spatula/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
@@ -5086,6 +5734,10 @@
  "https://panlasangpinoy.com/what-is-a-vacuum-fryer/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/what-is-ahi-tuna/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/what-is-an-executive-chef/": {
   "reason": "ikke oppskrift",
@@ -5110,6 +5762,10 @@
  "https://panlasangpinoy.com/what-is-brie/": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://panlasangpinoy.com/what-is-cream-of-tartar/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/what-is-extra-virgin-olive-oil/": {
   "reason": "ikke oppskrift",
@@ -5194,6 +5850,10 @@
  "https://panlasangpinoy.com/what-is-the-difference-between-jam-and-jelly/": {
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
+ },
+ "https://panlasangpinoy.com/what-is-the-healthiest-oatmeal/": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://panlasangpinoy.com/what-is-the-healthiest-yoghurt/": {
   "reason": "ikke oppskrift",
@@ -5750,6 +6410,10 @@
  "https://trinesmatblogg.no/recipe/djevelegg-med-chili/": {
   "reason": "låst",
   "date": "2026-11-09"
+ },
+ "https://trinesmatblogg.no/recipe/doble-sjokoladecookies-med-appelsinkrem/": {
+  "reason": "låst",
+  "date": "2026-12-14"
  },
  "https://trinesmatblogg.no/recipe/eggemuffins-med-paprika-spinat-og-feta/": {
   "reason": "ikke middag",
@@ -6639,6 +7303,10 @@
   "reason": "låst",
   "date": "2026-10-23"
  },
+ "https://trinesmatblogg.no/recipe/krumkaker-2/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://trinesmatblogg.no/recipe/krydderkokte-paerer/": {
   "reason": "låst",
   "date": "2026-10-23"
@@ -6902,6 +7570,10 @@
  "https://trinesmatblogg.no/recipe/marengs-med-mork-sjokolade-og-mandler/": {
   "reason": "låst",
   "date": "2026-11-09"
+ },
+ "https://trinesmatblogg.no/recipe/maries-coctailkaker/": {
+  "reason": "låst",
+  "date": "2026-12-14"
  },
  "https://trinesmatblogg.no/recipe/marmorkake-med-espressokrem/": {
   "reason": "låst",
@@ -7535,6 +8207,10 @@
   "reason": "låst",
   "date": "2026-10-23"
  },
+ "https://trinesmatblogg.no/recipe/rokelakskrem/": {
+  "reason": "låst",
+  "date": "2026-12-14"
+ },
  "https://trinesmatblogg.no/recipe/rokelaksmousse-med-eple-og-spro-quinoa/": {
   "reason": "låst",
   "date": "2026-10-23"
@@ -7554,6 +8230,10 @@
  "https://trinesmatblogg.no/recipe/rullekake-med-bringebaersyltetoy/": {
   "reason": "ikke oppskrift",
   "date": "2026-10-23"
+ },
+ "https://trinesmatblogg.no/recipe/safranboller-med-appelsin-og-vaniljefyll/": {
+  "reason": "låst",
+  "date": "2026-12-14"
  },
  "https://trinesmatblogg.no/recipe/saftig-appelsinkake-med-ostekrem/": {
   "reason": "låst",
@@ -8091,6 +8771,10 @@
   "reason": "låst",
   "date": "2026-11-09"
  },
+ "https://trinesmatblogg.no/recipe/tomatmarmelade-med-ingefaer/": {
+  "reason": "låst",
+  "date": "2026-12-14"
+ },
  "https://trinesmatblogg.no/recipe/tomatsalat-med-tomatconsomme-og-stracciatella/": {
   "reason": "låst",
   "date": "2026-10-23"
@@ -8303,6 +8987,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/alpine-pork-schnitzel-65fc562f7b309a7a47f51431": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/american-bacon-hotdog-64637d416ced9aa0d6353b53": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -8358,6 +9046,10 @@
  "https://www.hellofresh.no/recipes/american-style-baked-potato-with-bacon-639c388a61206091c70f521d": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/american-style-bbq-grill-kit-and-summer-slaw-65eec47f4252a4a5e7e83d97": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/american-style-beef-pizza-6511677f3e0981e84af206ce": {
   "reason": "ikke middag",
@@ -8423,6 +9115,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/apricot-and-balsamic-glazed-duck-leg-65f19da997477827aca4e4bb": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/apricot-glazed-chicken-tenderloin-6511643dadeb498a75282a7c": {
   "reason": "annet språk",
   "date": "2026-11-30"
@@ -8434,6 +9130,10 @@
  "https://www.hellofresh.no/recipes/aromatic-veggie-mince-biryani-6311e45bbebaf97bb80ac064": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/asian-breaded-veggie-strips-65c6393a402a74da69d4d0fa": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/asian-chicken-6274ff70fabd8854209415f9": {
   "reason": "annet språk",
@@ -8507,6 +9207,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/asian-style-beef-noodle-65d5b0de7597174e16c101a3": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/asian-style-mixed-mince-noodles-655ca2825234ba85b73b66d3": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -8519,9 +9223,17 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/asian-style-trout-65aa8eedb1758b5c6f88ea35": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/asian-sweet-potato-tempura-bowl-62c80b2a4743ced996b0dbdb": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/asian-veggie-mince-bowl-65bcdfeb75a56b8c9f84d33f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/asian-veggie-mince-wok-6371ff8c6875fac468eeb9dc": {
   "reason": "annet språk",
@@ -8583,6 +9295,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/asiatisk-svinewok-65f2f3bc97477827aca51dfa": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/asiatiska-kycklingspett-622241eeda2e5f07cb2bfb73": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -8630,6 +9346,14 @@
  "https://www.hellofresh.no/recipes/asiatiskt-ankbrost-622241d5d32cf4770e5e7bce": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/asparagus-soup-with-ciabatta-65eb01634252a4a5e7e824ea": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/athenian-chicken-gyros-65d32a975d02509305953784": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/aubergine-and-pepper-pasta-63a4183722d1e6678745d790": {
   "reason": "annet språk",
@@ -8687,13 +9411,25 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/bacon-mac-n-cheese-65eee98d767061375270d09a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/bacon-og-perlecouscous-62a5f0ddb69eb23bebb10d6f": {
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/bacon-onion-chutney-topped-hotdogs-65b8ee8cd1da3988cdd8d705": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/bacon-pasta-boscaiola-648861ab343321ec3663987e": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/bacon-wrapped-chicken-65d898c4af983757033473c4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/bacon-wrapped-pork-64637d7c8c393b044d74482e": {
   "reason": "annet språk",
@@ -8759,6 +9495,14 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/baked-creamy-basil-orzo-and-chicken-65b21ee8a8fb57b0b41e6a03": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/baked-greek-cheese-65bb65e44ea9c06e9e330356": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/baked-lemon-oregano-cod-63933c2aef92d00cfdc932ce": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -8815,6 +9559,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/basil-and-sundried-tomato-tagliatelle-65967e72c7596f421e53ee45": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/basilikakyckling-622241eb2a02a7431e76815e": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -8835,13 +9583,29 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/bbq-chicken-and-braised-kidney-beans-65a00cf3cbafa858007afba7": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/bbq-chicken-and-gratinated-tomato-6597c93c6b4bf2cf1c67dce3": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/bbq-chicken-and-rainbow-fries-63ad97c5b1ab4b4b8a219488": {
   "reason": "ikke middag",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/bbq-chicken-and-rainbow-fries-659e86a2aa12a55eb3537988": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/bbq-chicken-breast-6450d0a6e915ac78ee7c6790": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/bbq-chicken-on-chilled-udon-noodle-salad-65e0428bacc901eff8e7b548": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/bbq-chickpeas-bowl-6222413fd5c56b018a212631": {
   "reason": "annet språk",
@@ -8855,6 +9619,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/bbq-glazed-chicken-65d5b0d76c4f2239898794e0": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/bbq-glazed-mixed-mince-patties-63a0e1b62a35705314f05ef6": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -8866,6 +9634,10 @@
  "https://www.hellofresh.no/recipes/bbq-glazed-steak-burger-62224173213d2f532425b1ff": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/bbq-glazed-veggie-mince-65bcdff675a56b8c9f84d39c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/bbq-kottfarsbiffar-med-grekisk-salladsost-60c0ad161f646510964384d8": {
   "reason": "annet språk",
@@ -8894,6 +9666,10 @@
  "https://www.hellofresh.no/recipes/bbq-marinated-chicken-and-corn-salad-64588f1d572079217b737df2": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/bbq-marinated-chicken-traybake-65e04767fdf05323a2e29c2b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/bbq-marinated-pork-tenderloin-63e6bbe3838062841f0e724c": {
   "reason": "annet språk",
@@ -8950,6 +9726,18 @@
  "https://www.hellofresh.no/recipes/bbq-pulled-chicken-burger-63c576079dc1b01144aed80d": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/bbq-pulled-chicken-burger-6614ed9e17fb871fe34ef313": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/bbq-pulled-pork-hotdog-65e05f5efdf05323a2e2a192": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/bbq-ranch-chicken-pita-65fd40b878b19ca7c0a94f8f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/bbq-sausage-62224228888ee976f8611cd7": {
   "reason": "annet språk",
@@ -9139,9 +9927,17 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/breaded-bbq-chicken-65f19d9a086e015a83582b5b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/breaded-cod-651d7396be675f371f8a86c8": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/breaded-goats-cheese-and-garlic-fries-65a9121820524547906255be": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/breaded-haddock-642bc12e4e15eb605b2041fd": {
   "reason": "ikke oppskrift",
@@ -9251,9 +10047,17 @@
   "reason": "ikke middag",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/caesar-salad-wrap-with-grill-cheese-65c9e1105d02509305941821": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/caesar-style-kycklingsallad-6222424aff90e73b10742dbf": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/cajun-and-honey-roasted-carrots-65bcdf3975a56b8c9f84d287": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/cajun-beef-mince-patties-64198abbffff206704442641": {
   "reason": "annet språk",
@@ -9291,9 +10095,17 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/cajun-spiced-kebab-strips-65b8ee9519543b8e362ed1b0": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/cajun-spiced-pork-chop-6582c0e6c6869ff77feab035": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/cajun-spiced-pork-tenderloin-65faa27389ba98305e89bf81": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/cajun-spiced-saithe-62873231890fcc7432e45321": {
   "reason": "annet språk",
@@ -9303,9 +10115,17 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/cajun-style-shrimp-spaghetti-65ce08625d0250930594dc72": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/cajunbiffar-622f702bcc17816ab144f317": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/cajunkrydret-orret-65c37babbe3a8f661c333ad7": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/cajunkyckling-60cf85706886e9174704abe3": {
   "reason": "annet språk",
@@ -9350,6 +10170,10 @@
  "https://www.hellofresh.no/recipes/calabrese-pesto-chicken-6275164cfabd88542094160b": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/calori-smart-65a8da102052454790624a95": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/cannellini-bean-korma-64770613904daffe76f2697d": {
   "reason": "annet språk",
@@ -9403,6 +10227,14 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/celeriac-rostis-and-smoked-salmon-65b10aec205245479062cc78": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/central-american-spiced-chicken-65fbe314aed1d40579f2bb54": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/ceviche-style-shrimp-and-garlic-spring-onion-rice-62fba1155054b458a973a380": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -9431,6 +10263,10 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/cheesy-appetizer-board-65ae4248b1758b5c6f88fbd6": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/cheesy-baked-meatballs-in-tomato-sauce-648181823232ce748829251b": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -9458,6 +10294,10 @@
  "https://www.hellofresh.no/recipes/cheesy-kidney-bean-taquitos-6336d29e7865b775eb7f8289": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/cheesy-panko-crumbed-saithe-65f17895086e015a8358248e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/cheesy-paprika-pasta-6511645c3e0981e84af20609": {
   "reason": "annet språk",
@@ -9550,6 +10390,10 @@
  "https://www.hellofresh.no/recipes/chicken-orzotto-6298a926890fcc7432e455b6": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/chicken-pasta-salad-65c9eb5a5d02509305941a82": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/chicken-shawarma-65806f40bd1df37bfc8687b0": {
   "reason": "annet språk",
@@ -9695,9 +10539,21 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/chocolate-brownies-6602c4828928bc357c2d2560": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/chocolate-cake-64c7b8a5d4684302b875bcec": {
   "reason": "annet språk",
   "date": "2026-11-30"
+ },
+ "https://www.hellofresh.no/recipes/chocolate-chip-pancakes-65eadefa8912df9b4c163fa3": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/chocolate-mousse-6602c69688ae29ee0ef47cce": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/chocolate-salted-butter-caramel-mousse-641191df7bee82308d5512ee": {
   "reason": "ikke oppskrift",
@@ -9730,6 +10586,10 @@
  "https://www.hellofresh.no/recipes/chorizo-roasted-cherry-tomato-and-spinach-risotto-622f700295eb447f51245b7b": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/chorizo-spaghetti-in-cajun-sauce-65e055fdfdf05323a2e29fe4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/chutney-glazed-curry-chicken-breast-626f8cd8fabd88542094157f": {
   "reason": "annet språk",
@@ -9815,6 +10675,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/coconut-breaded-saithe-65cddd6b5d0250930594d50b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/coconut-cajun-breaded-chicken-64d20c9cb199bd79fa71687c": {
   "reason": "annet språk",
   "date": "2026-11-30"
@@ -9823,6 +10687,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/coconut-pineapple-upside-down-cake-65eefedea5feed166da16ba4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/cod-and-fennel-6527c3c1be675f371f8b7ec1": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -9830,6 +10698,10 @@
  "https://www.hellofresh.no/recipes/cod-in-sweet-chilli-soy-glaze-64588f1ab0a4d655ddff9b3a": {
   "reason": "ikke middag",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/cold-n-crunchy-noodle-salad-65f457811d9f403b835b1fa4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/colourful-vegetarian-pizza-63a42879ffab8043da7d02ef": {
   "reason": "annet språk",
@@ -9871,6 +10743,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/creamy-bacon-pasta-65b8ee9219543b8e362ed169": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/creamy-bacon-spaghetti-643e9f1ebd920571a8a4bfd3": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -9911,6 +10787,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/creamy-chicken-paprikash-65bcdff94ea9c06e9e33293a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/creamy-chicken-tenderloin-63cf9dd2812a821893bf0541": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -9947,6 +10827,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/creamy-curry-fried-chickpeas-65cddd5b5d0250930594d3fa": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/creamy-french-chicken-and-apple-casserole-65155904be675f371f89ef77": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -9958,6 +10842,10 @@
  "https://www.hellofresh.no/recipes/creamy-gnocci-and-proscitto-622241d329fb2c6bd3423f7b": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/creamy-harissa-and-tomato-tagliatelle-65ef34ac4916f82b1a902c19": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/creamy-honey-mustard-chicken-64b63f5066be97d461e92faa": {
   "reason": "annet språk",
@@ -9991,6 +10879,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/creamy-mixed-mince-and-corn-rigatoni-65ce022252f6e2fd05ccbb17": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/creamy-mushroom-and-leek-tortelloni-64fb1e7a71b62ce1283418f2": {
   "reason": "annet språk",
   "date": "2026-11-30"
@@ -10002,6 +10894,10 @@
  "https://www.hellofresh.no/recipes/creamy-mushroom-bruschetta-653f65bbe06ba99102771811": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/creamy-mushroom-tortelloni-gratin-65cdcc8852f6e2fd05ccb082": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/creamy-mushroom-tortolloni-64d33a752a63efcc605eb7c0": {
   "reason": "annet språk",
@@ -10018,6 +10914,10 @@
  "https://www.hellofresh.no/recipes/creamy-mustard-pork-tenderloin-62a7190cb69eb23bebb10e91": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/creamy-paprika-salmon-65cddd6a5d0250930594d4e7": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/creamy-paprika-spiced-chicken-6582c0e0600988fb9c063250": {
   "reason": "annet språk",
@@ -10071,6 +10971,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/creamy-sausage-and-mushroom-rigatoni-65b24fa53ebf28940b30040e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/creamy-shrimp-rigatoni-642bc3dd6725a79a3ad734f8": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -10102,6 +11006,10 @@
  "https://www.hellofresh.no/recipes/creamy-tomato-risotto-653a4ab32fab1d7bab109993": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/creamy-tomato-soup-with-stone-oven-baked-baguette-65cf4de8ad601d3d957a7900": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/creamy-tomato-tortelloni-655373691b313a369d6182b7": {
   "reason": "annet språk",
@@ -10135,13 +11043,29 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/crispy-bbq-chicken-65bcc54bfb38871420c61f22": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/crispy-bbq-chicken-strips-64ae8cf2565e2133abaa51b6": {
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/crispy-cauliflower-tacos-65fbf761aed1d40579f2bff8": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/crispy-cauliflower-tzatziki-bowl-65fbefd689ba98305e89e200": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/crispy-chicken-64b783aba1aa6db20ea0dc3d": {
   "reason": "annet språk",
   "date": "2026-11-30"
+ },
+ "https://www.hellofresh.no/recipes/crispy-chicken-and-cheesy-beans-65a00eacaa12a55eb353aca5": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/crispy-chicken-and-truffle-caesar-64acf23248c7b9302c332c76": {
   "reason": "ikke oppskrift",
@@ -10151,9 +11075,17 @@
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/crispy-chicken-tenders-with-roasted-veg-65fc562fa302a46b20a9aa91": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/crispy-cod-poke-bowl-649aa939b4dbfc471f989723": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/crispy-curry-pork-65f2f3aa97477827aca51d3c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/crispy-falafel-with-potato-wedges-60d98f9913691e2eea6ee80d": {
   "reason": "annet språk",
@@ -10170,6 +11102,10 @@
  "https://www.hellofresh.no/recipes/crispy-fried-zucchini-6529409dc88a1f5ba6f4c400": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/crispy-onion-rings-65dc9498ed8dba64009392fd": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/crispy-oven-roasted-gnocchi-658015e959e9d368332e4477": {
   "reason": "annet språk",
@@ -10207,6 +11143,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/crispy-prosciutto-and-rigatoni-65cddee769f9a536d428a713": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/crispy-prosciutto-panino-64143ed96b23cefedf01c982": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -10234,6 +11174,10 @@
  "https://www.hellofresh.no/recipes/crumbed-pork-65113645adeb498a75282154": {
   "reason": "ikke middag",
   "date": "2026-11-30"
+ },
+ "https://www.hellofresh.no/recipes/crunchy-cucumber-salad-65eeefda63963517a640722a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/crunchy-thai-noodle-salad-6384c3ee1b397fe89f097334": {
   "reason": "annet språk",
@@ -10286,6 +11230,10 @@
  "https://www.hellofresh.no/recipes/danish-beef-stew-63e6bbc811d6aa361e490730": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/danish-frikadeller-in-brown-sauce-6597c94c6b4bf2cf1c67dd4c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/danish-krebinetter-64ae8ce3565e2133abaa5168": {
   "reason": "annet språk",
@@ -10363,6 +11311,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/duck-a-lorange-65cddd695d0250930594d4d8": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/duck-and-orange-salad-622241bf0eba573bc5141375": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -10390,6 +11342,10 @@
  "https://www.hellofresh.no/recipes/dukkah-spiced-beef-meatballs-63a4179e59152f2f3e13bb8a": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/dukkah-spiced-salmon-6613d4ec17fb871fe34ec954": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/dukkahkryddat-flaskkott-62224248f270d020a321f499": {
   "reason": "annet språk",
@@ -10419,9 +11375,17 @@
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/easter-deluxe-brunch-65cc8aa608f1b9082fbcfb9f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/easter-lemon-cake-roll-6593ddc3aa12a55eb352a23d": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/easter-lemon-cake-roll-65cf62045d0250930594fe7c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/easy-chicken-breast-and-gravy-629473cc890fcc7432e45543": {
   "reason": "annet språk",
@@ -10515,6 +11479,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/fish-finger-hotdogs-65d70a6f7597174e16c13a8e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/fish-gratin-63bea844e790a93cc1f8fad1": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
@@ -10595,6 +11563,22 @@
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/french-chevre-chaud-salad-65d328365d0250930595358d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/french-chicken-cordon-bleu-and-parsley-sauce-65aa8eef20524547906278e8": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/french-chicken-in-creamy-tarragon-sauce-65fbfdcc862d54a1e89007e2": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/french-honey-mustard-glazed-pork-65d898c5700746d2fe5203d4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/french-salmon-en-papillote-658015f116590f43e9698ad8": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -10615,6 +11599,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/fried-chicken-and-ranch-sauce-sandwich-65df38a22d1c9fa9bc74dbc1": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/fried-chicken-with-creamy-pepper-sauce-64d20c97b199bd79fa71685e": {
   "reason": "annet språk",
   "date": "2026-11-30"
@@ -10634,6 +11622,10 @@
  "https://www.hellofresh.no/recipes/fried-steak-and-bearnaise-sauce-622249ae29fb2c6bd3423fb3": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/fried-thai-salmon-and-basil-65fc1870aed1d40579f2d3d1": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/frisk-asiatisk-sallad-622241f03013ca7b4e6e7bc4": {
   "reason": "annet språk",
@@ -10671,6 +11663,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/gamjajeon-65eef08103841ae151ba97bb": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/garam-masala-curry-622f6ff9db849b6e8d02fe29": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -10695,6 +11691,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/garlic-butter-roasted-whole-chicken-and-gravy-65f2b52f086e015a83585ceb": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/garlic-herb-pork-and-creamy-tagliatelle-6349222ae9568549b78497de": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -10710,6 +11710,10 @@
  "https://www.hellofresh.no/recipes/garlicky-portobello-and-pork-naanizza-6222419b00a0dd06212a4e76": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/gazpacho-soup-with-ciabatta-660ea6ec1f3d24d03a7198af": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/ginger-and-soy-coconut-sauce-6222422e3a9582548a1c9353": {
   "reason": "annet språk",
@@ -10730,6 +11734,14 @@
  "https://www.hellofresh.no/recipes/gnocchi-carbonara-648832600635a1e9befbb3c0": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/goat-cheese-charcuterie-board-659d089faa12a55eb3534d12": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/goats-cheese-bruschetta-65fd4ca07b309a7a47f52236": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/golden-halloumi-6504098432e9107c6db93381": {
   "reason": "annet språk",
@@ -10807,6 +11819,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/greek-inspired-salmon-659e86a8aa12a55eb35379df": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/greek-koftas-630c97c5c7f7abb735908900": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -10814,6 +11830,10 @@
  "https://www.hellofresh.no/recipes/greek-lamb-and-spanakopita-style-rice-6593e32ac7596f421e53b6fa": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/greek-lemon-basil-haddock-65faa2858b3de89f4a7888c9": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/greek-meatballs-648849eeb46962f525d6543b": {
   "reason": "annet språk",
@@ -10835,6 +11855,10 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/greek-salad-65eeeb6603841ae151ba970d": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/greek-salad-with-cannellini-beans-633a952780b9116fd7f58d66": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -10842,6 +11866,18 @@
  "https://www.hellofresh.no/recipes/greek-shrimp-salad-630c97957a1fb716bde08fb7": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/greek-style-orzo-salad-6597c948aa12a55eb3530e08": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/greek-style-pork-65faa27c473c4f42771d1edc": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/greek-tapas-platter-65d34365ebca12e273050ad4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/green-avocado-wrap-653fc8b2e06ba99102772a54": {
   "reason": "annet språk",
@@ -10922,6 +11958,10 @@
  "https://www.hellofresh.no/recipes/grill-cheese-korma-64d0f18b317ec2bf51927502": {
   "reason": "annet språk",
   "date": "2026-11-30"
+ },
+ "https://www.hellofresh.no/recipes/grill-cheese-pita-and-oregano-potatoes-6597c943c7596f421e541512": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/grillad-ryggbiff-623052fdf78ecef3f6716ba7": {
   "reason": "annet språk",
@@ -11030,6 +12070,10 @@
  "https://www.hellofresh.no/recipes/gyros-inspirert-kylling-61b231325ea6c55559159639": {
   "reason": "ikke middag",
   "date": "2026-10-23"
+ },
+ "https://www.hellofresh.no/recipes/h-f-c-hello-fried-chicken-65fbfaf3aed1d40579f2c958": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/haddock-in-coconut-green-curry-6450d1d2d33c4d3a387cf4a1": {
   "reason": "annet språk",
@@ -11143,6 +12187,10 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/harissa-oil-on-almond-dukkah-shrimps-65fc03e2862d54a1e8900a8f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/harissakyckling-622f701366cf0218d77bd6ef": {
   "reason": "annet språk",
   "date": "2026-11-02"
@@ -11154,6 +12202,10 @@
  "https://www.hellofresh.no/recipes/hawaiian-bbq-chickpea-bowl-62b45e9295d685c7bec84a08": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/hawaiian-smoked-salmon-poke-bowl-659e86aec7596f421e547c9a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/hawaiisk-kikertbowl-630c984fc7f7abb73590893c": {
   "reason": "ikke middag",
@@ -11170,6 +12222,10 @@
  "https://www.hellofresh.no/recipes/herb-chicken-and-quinoa-bowl-64b6278ed5b71fbd262330b9": {
   "reason": "annet språk",
   "date": "2026-11-30"
+ },
+ "https://www.hellofresh.no/recipes/herby-fish-fingers-65aa8eefb1758b5c6f88ea44": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/het-blomkalssoppa-622f6ff2766d180fb958fa82": {
   "reason": "annet språk",
@@ -11247,6 +12303,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/honey-and-lime-glazed-bbq-chicken-65966efac7596f421e53ec5c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/honey-and-soy-marinated-chicken-6512c25f4dbea4929878ffdc": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -11270,6 +12330,14 @@
  "https://www.hellofresh.no/recipes/honey-lime-sweet-potato-wedges-626f8d4ffabd885420941585": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/honey-mustard-and-serrano-salad-65c63ca6aa2a0ee1303ca40a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/honey-mustard-glazed-pork-65f19da6d4f950689014ade3": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/honey-mustard-pork-and-rustic-potato-kale-mash-6234a6d0f78ecef3f6716c21": {
   "reason": "annet språk",
@@ -11302,6 +12370,10 @@
  "https://www.hellofresh.no/recipes/honey-walnut-baked-goats-cheese-65718a8f02bcfeab65566d6a": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/honeyed-bacon-and-goat-cheese-salad-660ff0ef1f3d24d03a71af8d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/honning-og-srirachaglasert-kylling-653103648732f93fdb155874": {
   "reason": "ikke middag",
@@ -11363,6 +12435,14 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://www.hellofresh.no/recipes/indian-6596790fc7596f421e53eda4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/indian-breaded-grill-cheese-65c63932770ae9faa07a0c5d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/indian-chicken-korma-655373732d94ad532d60531f": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -11370,6 +12450,14 @@
  "https://www.hellofresh.no/recipes/indian-chickpea-curry-64fed32c333d6f05dac3642f": {
   "reason": "annet språk",
   "date": "2026-11-30"
+ },
+ "https://www.hellofresh.no/recipes/indian-chickpea-stew-65d5f9022fd93ee7e59ee830": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/indian-glazed-chickpea-bowl-65bcdfebfb38871420c621fb": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/indian-glazed-lentil-bowl-64ae8d15565e2133abaa5240": {
   "reason": "annet språk",
@@ -11395,6 +12483,14 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/indian-roasted-chickpea-bowl-65aa8edf205245479062785c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/indian-salmon-tikka-65ef34b1a66a6a1427fc3161": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/indian-shrimp-korma-6502f22632e9107c6db91718": {
   "reason": "annet språk",
   "date": "2026-11-30"
@@ -11410,6 +12506,10 @@
  "https://www.hellofresh.no/recipes/indian-spiced-veggie-mince-64074bb69c6d10cd16eab860": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/indian-tikka-masala-dhal-6597c9516b4bf2cf1c67ddac": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/indian-tikka-spiced-chicken-64818199207fe578b2fff8de": {
   "reason": "annet språk",
@@ -11450,6 +12550,10 @@
  "https://www.hellofresh.no/recipes/israeli-pearl-couscous-salad-65646c4c2d94ad532d620105": {
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/italian-chicken-rigatoni-660e49c04c86bc584f551745": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/italian-inspired-buddha-bowl-63d143a8f3cad3f4f35bf033": {
   "reason": "annet språk",
@@ -11515,6 +12619,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/jamaican-style-sweet-potato-curry-659e86adaa12a55eb3537a3f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/japan-inspirerade-pannkakor-622f7033ddda110afa7d5167": {
   "reason": "annet språk",
   "date": "2026-11-02"
@@ -11527,9 +12635,17 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/japanese-ebi-fry-crispy-shrimps-6601555488ae29ee0ef45d1c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/japanese-fried-chicken-donburi-64ae8cff48c7b9302c333e34": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/japanese-inspired-katsu-pork-sando-66017415d3a080fba6907108": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/japanese-panko-chicken-60d98e824b0dd479497c4be4": {
   "reason": "annet språk",
@@ -11539,9 +12655,17 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/japanese-pulled-pork-ramen-65d5b0e77597174e16c1022e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/japanese-style-panko-pork-cutlets-622f6ffc73826f6c644df9d2": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/japanese-style-panko-pork-cutlets-65fc563e09492af87e8151ee": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/japanese-veggie-kebab-bowl-653a3c49e06ba9910276d7b0": {
   "reason": "ikke oppskrift",
@@ -11643,9 +12767,17 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://www.hellofresh.no/recipes/king-prawns-paella-and-charred-spring-onion-65f2b5501d9f403b835ae240": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/kjottdeig-i-hoisinsaus-63a97ae092c25465fb350ca2": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/kjottkaker-og-potetmos-65a8f45d2052454790625028": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/kjottpudding-61964b977837f62d410401b5": {
   "reason": "ikke middag",
@@ -11658,6 +12790,10 @@
  "https://www.hellofresh.no/recipes/klassisk-ostburgare-622f7036aa17f820ad585f63": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/klassisk-shepherds-pie-65f19db297477827aca4e4e8": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/kofta-61a7792f8bfba8021062767a": {
   "reason": "ikke middag",
@@ -11691,6 +12827,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/kokospanert-torsk-65f4600a086e015a8358a67b": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/kokossoppa-622241f9a5c6d55fec55e097": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -11698,6 +12838,10 @@
  "https://www.hellofresh.no/recipes/kokossoppa-62224215028dd56b2c7904d2": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/korean-bbq-inspired-pulled-beans-65c6392e402a74da69d4d0d0": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/korean-bbq-mixed-mince-bowl-658015f716590f43e9698b59": {
   "reason": "annet språk",
@@ -11970,6 +13114,10 @@
  "https://www.hellofresh.no/recipes/kremet-blomkalskarri-630c978bc7f7abb7359088e8": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/kremet-blomkalskarri-65aa8ee47a5c42553ab7115b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/krispig-bbq-kyckling-623889809888a4638e2bb3d2": {
   "reason": "annet språk",
@@ -12303,6 +13451,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/lemon-baked-cod-65aa8ee97a5c42553ab71191": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/lemon-baked-dill-cod-62224125b3913b0d754fd0e5": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -12362,6 +13514,10 @@
  "https://www.hellofresh.no/recipes/lemongrass-coconut-pork-62349579f78ecef3f6716c15": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/lentil-curry-and-baked-aubergine-65b8ee9419543b8e362ed18d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/lentil-soup-with-stone-oven-baked-baguette-658438aac6869ff77feade6b": {
   "reason": "annet språk",
@@ -12423,6 +13579,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/loaded-bacon-and-cheese-fries-660ff0ec267f7c03f6172f71": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/loaded-baked-potato-6295bf67890fcc7432e45589": {
   "reason": "annet språk",
   "date": "2026-11-02"
@@ -12474,6 +13634,14 @@
  "https://www.hellofresh.no/recipes/mandelpanert-svinekjott-6319dfb36a9d6c014d8554ff": {
   "reason": "ikke middag",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/mandelpanert-svinekjott-6597c93faa12a55eb3530d78": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/margherita-style-ciabatta-pizza-65dc764aaf983757033495ce": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/marinated-chicken-bowl-6538bd8e16f966aee9253d15": {
   "reason": "annet språk",
@@ -12559,6 +13727,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/mediterranean-bulgur-bowl-65d89965af983757033474aa": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/mediterranean-chicken-6516ab4cbe675f371f8a071a": {
   "reason": "ikke middag",
   "date": "2026-12-07"
@@ -12583,9 +13755,21 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/mediterranean-inspired-crispy-fish-6597c94aaa12a55eb3530e17": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/mediterranean-inspired-whipped-feta-65c63ca5402a74da69d4d1c7": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/mediterranean-mixed-mince-pasta-63e6bbf411d6aa361e490790": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/mediterranean-oven-baked-cod-659ebdedc7596f421e54885a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/mediterranean-pork-tenderloin-634d1af5ebf08332f1bff19e": {
   "reason": "annet språk",
@@ -12610,6 +13794,10 @@
  "https://www.hellofresh.no/recipes/mediterranean-shrimp-traybake-63b81c09749d7fa20bf99abd": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/mediterranean-spiced-chicken-65fc563709492af87e815182": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/mediterranean-steak-burger-6245418d4bf5670d00ab836e": {
   "reason": "annet språk",
@@ -12735,6 +13923,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/mexican-salmon-bowl-65d5b0e26c4f2239898794fe": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/mexican-shrimp-bowl-6538bd8a16f966aee9253cd6": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -12758,6 +13950,10 @@
  "https://www.hellofresh.no/recipes/mexican-style-haddock-6529409bc88a1f5ba6f4c3b9": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/mexican-styled-shrimp-tostadas-65b0c9f5205245479062c54f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/mexican-veggie-mince-pasta-bake-6531286a544f761551f53a70": {
   "reason": "annet språk",
@@ -12907,6 +14103,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/miso-glazed-haddock-6613d4f29064812f6170a819": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/miso-mushroom-tortelloni-6593e317c7596f421e53b5a4": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -12955,6 +14155,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/mixed-mince-smokey-stroganoff-65b25667d1da3988cdd86cee": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/mixed-mince-teriyaki-bowl-63e6bc044d7950e3ae0bf0be": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -12971,6 +14175,14 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/moroccan-spiced-roasted-aubergine-65b8ee95d1da3988cdd8d798": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/moroccan-style-zucchini-bulgur-bowl-65fb3afeaed1d40579f2b96c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/moroccan-tagine-6311da8ebebaf97bb80ac05e": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -12983,9 +14195,25 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/mothers-day-appetizers-board-660bbb1d3f0f2e6d306d7480": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/mothers-day-family-brunch-65b78be63ebf28940b305441": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/mothers-day-raspberry-swirl-muffins-65fd4aef7b309a7a47f52142": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/mujadara-rice-and-crispy-grilling-cheese-63cfec409ef03d3cc4532a03": {
   "reason": "ikke oppskrift",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/mushroom-and-bacon-brioche-65e1cfa8174d24a929922e03": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/mushroom-and-bacon-spaghetti-634d2859971d5eddb3ff71c5": {
   "reason": "annet språk",
@@ -12998,6 +14226,10 @@
  "https://www.hellofresh.no/recipes/mushroom-bhaji-6222420b203686600421a6af": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/mushroom-bourgognon-65b0cb17c53ee87ca20d5310": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/mushroom-bourguignon-6222413efe157f240467d85d": {
   "reason": "annet språk",
@@ -13022,6 +14254,10 @@
  "https://www.hellofresh.no/recipes/nachos-med-kidneybonor-622f6ff8dea8246d40172cd7": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/nachos-with-jalapeno-dip-65dc787baf98375703349621": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/noodle-soup-with-coconut-622f7012178c2a1b2e6ce1df": {
   "reason": "annet språk",
@@ -13159,6 +14395,10 @@
   "reason": "ikke middag",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/ost-og-sennepspanert-hyse-65e9be98d3af67a2d73c0587": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/ost-og-sennepspanert-kyllingfilet-626b9442fabd88542094156d": {
   "reason": "ikke middag",
   "date": "2026-11-02"
@@ -13219,6 +14459,14 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/pad-thai-inspirerte-reker-65bb83234ea9c06e9e33089c": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/pan-fried-celeriac-fritters-65bcdfee4ea9c06e9e3328e9": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/pan-fried-chicken-655ca28c5234ba85b73b6742": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -13242,6 +14490,14 @@
  "https://www.hellofresh.no/recipes/pan-fried-gnocchi-with-creamy-mushroom-sauce-622241256181c575993edebb": {
   "reason": "ikke oppskrift",
   "date": "2026-10-23"
+ },
+ "https://www.hellofresh.no/recipes/pan-fried-haddock-65c0b02c638c45973e0120e0": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/pan-fried-haddock-and-lemon-butter-sauce-65a90c7dcbafa858007bb115": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pan-fried-herb-chicken-6502f1ea32e9107c6db915f7": {
   "reason": "annet språk",
@@ -13279,6 +14535,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/pan-fried-spiced-chicken-659e86a670cc438cf4f7816a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/pan-fried-steak-630c978cf126362f3f6a18fc": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -13290,6 +14550,10 @@
  "https://www.hellofresh.no/recipes/pan-seared-chicken-with-tahini-dill-yoghurt-6555f2032d94ad532d609c1c": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/pan-seared-pork-chop-and-bearnaise-sauce-65bcdff375a56b8c9f84d37e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pan-seared-salmon-6511645eadeb498a75282ae8": {
   "reason": "annet språk",
@@ -13515,6 +14779,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/paprikapanert-grillost-65d3291e833ed7a0e818b323": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/parmesan-crumbed-chicken-64637d5a6ced9aa0d6353b80": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -13530,6 +14798,10 @@
  "https://www.hellofresh.no/recipes/parmesankyckling-622f7001bc3a3866bd4cb6f1": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/parmesankylling-65e71d33762a70483e9dc697": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pasta-alla-norma-6222420d88db284826436b3a": {
   "reason": "annet språk",
@@ -13627,9 +14899,17 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/philly-style-cheese-and-kebab-strip-sub-65b20b463ebf28940b2ff2e4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/pico-de-gallo-shrimp-6311f26de109efa48fb2c5e9": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/pineapple-glazed-bbq-chicken-65d7046d014fe506cca7e79b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pistacchio-crusted-lamb-and-small-potatoes-623889792f0feb33d12eda35": {
   "reason": "annet språk",
@@ -13663,6 +14943,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/plant-based-miso-aubergine-65d5b0e46c4f22398987952b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/plant-based-miso-glazed-aubergine-651fd908be675f371f8acada": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -13674,6 +14958,10 @@
  "https://www.hellofresh.no/recipes/plant-based-pumpkin-tikka-masala-651d738cbe675f371f8a8657": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/plant-based-teriyaki-oyster-mushrooms-65d898c7af983757033473f1": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/poached-saithe-and-creamed-leeks-622f6ff882e1d9669c380112": {
   "reason": "annet språk",
@@ -13695,6 +14983,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/pokebowl-og-rokelaks-65e9be89d3af67a2d73c04ef": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/ponzu-cucumber-salad-63e10fb67b328d129cb6d54a": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -13715,9 +15007,17 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/pork-gyros-6597c94e6b4bf2cf1c67dd6d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/pork-in-creamy-chive-pan-sauce-63c5766f5d055dd6f722b098": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/pork-in-creamy-lemon-pepper-sauce-65faa28989ba98305e89c04a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pork-meatballs-in-green-curry-6554cb9a2d94ad532d608704": {
   "reason": "annet språk",
@@ -13731,6 +15031,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/pork-sausage-and-vegetable-traybake-65e04c742d1c9fa9bc74ebf6": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/pork-schnitzel-with-creamy-shallot-sauce-635a4cab5ebcac2718d2fe57": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -13742,6 +15046,10 @@
  "https://www.hellofresh.no/recipes/pork-tenderloin-and-red-wine-sauce-65293aa1c88a1f5ba6f4c2bf": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/pork-tenderloin-and-wild-rice-pilaf-6613d4dc17fb871fe34ec8b5": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pork-tenderloin-in-creamy-honey-mustard-sauce-6222419461095c7db931576a": {
   "reason": "annet språk",
@@ -13835,6 +15143,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/provencal-ratatouille-rigatoni-659e86a470cc438cf4f78159": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/puff-pastry-wrapped-chicken-62224221686937392b2a1e80": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -13859,6 +15171,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/pulled-beans-taco-65d898c0700746d2fe520398": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/pulled-beans-tacos-613a0277e406ec2ce45c2a4d": {
   "reason": "ikke middag",
   "date": "2026-10-23"
@@ -13866,6 +15182,10 @@
  "https://www.hellofresh.no/recipes/pulled-beef-i-pita-6540fb872fab1d7bab119446": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/pulled-beef-i-pitabrod-65a67eada4190de83372ebeb": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pulled-beef-ragu-6463871a6ced9aa0d6353bc5": {
   "reason": "annet språk",
@@ -13878,6 +15198,10 @@
  "https://www.hellofresh.no/recipes/pulled-pork-tacos-6488377c0635a1e9befbb3d0": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/pulled-pork-taquitos-with-enchilada-sauce-65dc7c1bed8dba640093902f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/pulled-pork-toppet-bakt-potet-651e84bb6c05521bbf6db4e1": {
   "reason": "annet språk",
@@ -13951,6 +15275,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/quick-veggie-tikka-masala-659e5f7eaa12a55eb35371fa": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/quinoa-almond-mint-salad-w-pomegranate-seeds-6222422d2cf23204623578a0": {
   "reason": "ikke oppskrift",
   "date": "2026-10-26"
@@ -14019,6 +15347,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/raspberry-jam-and-cream-cheese-bagel-65c9fbe85d02509305941db0": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/ratatouille-pasta-62224223a6327853933e0622": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -14063,6 +15395,10 @@
   "reason": "annet språk",
   "date": "2026-11-02"
  },
+ "https://www.hellofresh.no/recipes/red-curry-soup-with-stone-oven-baked-baguette-65cf4ffa52f6e2fd05ccdb22": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/red-kidney-bean-curry-64477213b9e290fea667b1c7": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -14095,6 +15431,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/rigatoni-in-a-creamy-meatball-sauce-65b8ee96d1da3988cdd8d7a7": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/risotto-622241d7a5c6d55fec55e08f": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -14111,6 +15451,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/roasted-haddock-and-salsa-verde-65f2f3af1d9f403b835aee48": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/roasted-lamb-63c5766c4494e24a69b3c145": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -14122,6 +15466,10 @@
  "https://www.hellofresh.no/recipes/roasted-pepper-and-lentil-tart-6222421fd136b63f387c62a3": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/roasted-potatoes-with-greek-cheese-65eeee4f767061375270d1e6": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/roasted-root-veggie-and-chickpea-panzanella-63c575fa5d055dd6f722b04a": {
   "reason": "annet språk",
@@ -14143,6 +15491,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/rokt-paprika-panert-kylling-6614ed9817fb871fe34ef2a4": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/root-vegetable-rosti-and-smoked-salmon-63777f47ff0536512eae7724": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -14150,6 +15502,10 @@
  "https://www.hellofresh.no/recipes/rosemary-baked-camembert-656468b52d94ad532d61fb64": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/rosemary-breaded-pork-and-lingonberry-65f19db3086e015a83582cd6": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/rosmarinsglaserad-kyckling-622f7008ec7588438620b38f": {
   "reason": "annet språk",
@@ -14203,6 +15559,10 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/rustic-spiced-beef-patties-65b8ee8219543b8e362ed0cd": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/ryggbiff-622241ffb32b1e7686324d9d": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -14251,6 +15611,10 @@
   "reason": "ikke middag",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/saftig-epleburger-65faa270473c4f42771d1e37": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/saftig-storfeburger-64ae8ce1b22c4a8c5919a9a6": {
   "reason": "ikke middag",
   "date": "2026-11-23"
@@ -14291,6 +15655,10 @@
   "reason": "ikke oppskrift",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/salted-caramel-fondant-6602c745aa3c1e8a85746c91": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/saltimbocca-in-garlic-pan-sauce-630c97897a1fb716bde08fae": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -14327,6 +15695,14 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/scandi-chicken-feast-with-creamy-sauce-65b8ee9019543b8e362ed137": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/scandinavian-honey-mustard-salmon-65d5b0e16c4f2239898794ef": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/scandinavian-snack-board-6593ef346b4bf2cf1c677c20": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -14362,6 +15738,14 @@
  "https://www.hellofresh.no/recipes/sea-bream-and-creamy-tarragon-sauce-64ae8d1348c7b9302c333e65": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/seared-chicken-breast-65cddd585d0250930594d3c1": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/seared-salmon-and-summer-panzanella-salad-65ef34a7a66a6a1427fc30d8": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/seared-salmon-in-light-lemon-butter-sauce-63a2c312f3f6a3e5b6d2c116": {
   "reason": "ikke middag",
@@ -14431,6 +15815,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/sharing-snack-platter-with-salchichon-65dc9792ed8dba640093940a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/sheet-pan-cheesy-chicken-63848c019263387c980c8017": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -14479,6 +15867,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/sicilian-style-tuna-and-pinenut-pasta-65f2c8bb97477827aca51575": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/sill-pa-tomatbadd-622f701b88a8ca1f6b26216f": {
   "reason": "annet språk",
   "date": "2026-11-02"
@@ -14494,6 +15886,18 @@
  "https://www.hellofresh.no/recipes/sitronstekt-kylling-62a71a3ab69eb23bebb10f5a": {
   "reason": "ikke middag",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/smoked-paprika-creamy-salmon-65c6393b402a74da69d4d11e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/smoked-paprika-spiced-pork-chops-65bb5d89fb38871420c5fc18": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/smoked-salmon-and-cream-cheese-bagel-65c0d44f633eb6f93b8c5b6e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/smoked-salmon-sandwich-65115124adeb498a7528263b": {
   "reason": "ikke middag",
@@ -14619,9 +16023,17 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/south-american-spiced-chicken-and-veg-65968999aa12a55eb352e544": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/south-american-veggie-chilli-bowl-649ac712461c4ddf323098cc": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/south-east-asian-style-bbq-grill-kit-65eeccda4252a4a5e7e83e95": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/southeast-asian-chicken-64637d696ced9aa0d6353b98": {
   "reason": "annet språk",
@@ -14711,6 +16123,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/spiced-beef-and-greek-cheese-meatballs-65a8efb3cbafa858007bad5a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/spiced-beef-bowl-62e902fe9a497fa8c76d13a6": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -14755,6 +16171,10 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/spiced-italian-beef-sandwich-65bcdfed4ea9c06e9e3328da": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/spiced-lime-baked-haddock-651fd8fdbe675f371f8aca32": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -14798,6 +16218,10 @@
  "https://www.hellofresh.no/recipes/spiced-shrimp-rigatoni-643e5dd467455c3b22ab5346": {
   "reason": "annet språk",
   "date": "2026-11-23"
+ },
+ "https://www.hellofresh.no/recipes/spiced-sweet-potato-fries-65dc7dbdaf9837570334973c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/spiced-tahini-chicken-651147754dbea4929878d0ea": {
   "reason": "annet språk",
@@ -14847,6 +16271,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/spinach-and-cheese-koftas-65c63938770ae9faa07a0cbf": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/spinach-and-cheese-mixed-mince-koftas-63846d76efd7ed534c49f666": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -14859,6 +16287,10 @@
   "reason": "ikke middag",
   "date": "2026-10-23"
  },
+ "https://www.hellofresh.no/recipes/spro-kyllingpinner-og-rotgronnsaker-65c23c6a600bb8e53d74e849": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/sprostekt-kylling-622241b6c627ac633932ab53": {
   "reason": "ikke middag",
   "date": "2026-10-26"
@@ -14866,6 +16298,10 @@
  "https://www.hellofresh.no/recipes/sprostekt-kylling-65806f33bd1df37bfc868747": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/sprostekt-kylling-65faa2828b3de89f4a7888a4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/sriracha-chicken-60d1e92719a0443e1b558106": {
   "reason": "annet språk",
@@ -14903,6 +16339,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/steak-and-cheese-sauce-65f19da3d4f950689014adaa": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/steak-and-creamy-red-wine-sauce-63c520e54042293406a89c3f": {
   "reason": "annet språk",
   "date": "2026-11-16"
@@ -14926,6 +16366,10 @@
  "https://www.hellofresh.no/recipes/steak-tagliata-with-tomato-salad-62224214d136b63f387c629f": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/steak-with-creamy-mushroom-sauce-65cddd635d0250930594d4a8": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/steak-with-nordic-chimichurri-6238897cbf4ee61b431307ed": {
   "reason": "annet språk",
@@ -15019,6 +16463,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/sticky-harissa-chicken-659e5a3170cc438cf4f77a28": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/sticky-miso-veggie-mince-6488705e7b6a161d101f7564": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -15030,6 +16478,18 @@
  "https://www.hellofresh.no/recipes/sticky-sesame-veggie-strip-6530f2cd544f761551f5319c": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/sticky-teriyaki-cauliflower-wings-65d5b0df7597174e16c101bb": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/stir-fried-mushroom-mie-noodles-65fc0f42aed1d40579f2d13d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/street-food-style-nacho-fiesta-65b393e3d1da3988cdd887ba": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/street-style-thai-satay-bites-658018aebd1df37bfc867a0a": {
   "reason": "annet språk",
@@ -15050,6 +16510,10 @@
  "https://www.hellofresh.no/recipes/summer-gnocchi-salad-6222416dfe157f240467d881": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/summer-slaw-with-apple-65eedb1f63963517a6406c57": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/sundried-tomato-rigatoni-64d20c8c317ec2bf51927a36": {
   "reason": "annet språk",
@@ -15171,6 +16635,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/sweet-and-spicy-plantbased-kebab-65bcdff84ea9c06e9e33292b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/sweet-and-spicy-soy-glazed-hicken-651fd8f8188676f47c1b1dca": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -15178,6 +16646,10 @@
  "https://www.hellofresh.no/recipes/sweet-and-spicy-soy-glazed-pork-62946f09890fcc7432e4553d": {
   "reason": "annet språk",
   "date": "2026-11-02"
+ },
+ "https://www.hellofresh.no/recipes/sweet-apple-pancakes-65b393e43ebf28940b302420": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/sweet-brioche-french-toast-6593da7cc7596f421e53b451": {
   "reason": "annet språk",
@@ -15255,6 +16727,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/tacos-al-pastor-65f2f3ba086e015a83586a67": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/tacos-med-notfars-622f7001ce4c391b71377ebf": {
   "reason": "annet språk",
   "date": "2026-10-26"
@@ -15287,6 +16763,10 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/tapas-board-65ae58dd2052454790629031": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/tapas-style-garlic-and-chilli-shrimp-6543738cd637bf067f09b672": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -15298,6 +16778,10 @@
  "https://www.hellofresh.no/recipes/tarteletter-6222419f4283b849363dadc1": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/tear-n-share-cheesy-garlic-baguette-65dc8013ed8dba64009390c6": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/teriyaki-bowl-622241300eba573bc5141315": {
   "reason": "annet språk",
@@ -15318,6 +16802,14 @@
  "https://www.hellofresh.no/recipes/teriyaki-chickpea-bowl-63bc2666338ae9e59395eb88": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/teriyaki-glazed-beef-patty-65c63939aa2a0ee1303ca2f4": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/teriyaki-glazed-trout-65f2f3bd97477827aca51e1e": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/teriyaki-kidney-bean-bibimbap-6336d56bebff879ce569ae74": {
   "reason": "annet språk",
@@ -15455,6 +16947,14 @@
   "reason": "ikke middag",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/tex-mex-pork-buritto-65c9e62dd95a98e8defe637c": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/tex-mex-pork-buritto-65fd4ca44e3f783005519269": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/tex-mex-pulled-chicken-64198618ffff206704442638": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -15495,6 +16995,10 @@
   "reason": "annet språk",
   "date": "2026-12-07"
  },
+ "https://www.hellofresh.no/recipes/thai-coconut-lentil-stew-65fad1b18b3de89f4a789610": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/thai-coconut-mango-curry-62fb75eb61a943f049e27a56": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -15502,6 +17006,10 @@
  "https://www.hellofresh.no/recipes/thai-cod-in-sweet-chilli-soy-glaze-65295308c88a1f5ba6f4c646": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/thai-cod-in-sweet-chilli-soy-glaze-65b8ee9719543b8e362ed1c1": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/thai-curry-noodles-623dd5361e605f4b920bf4d5": {
   "reason": "annet språk",
@@ -15559,6 +17067,10 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/thai-takeout-style-cashew-chicken-65cddd7152f6e2fd05ccb480": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/thai-veggie-strips-6538bd942fab1d7bab106812": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -15570,6 +17082,10 @@
  "https://www.hellofresh.no/recipes/thailandsk-kjottbollegryte-64143eae6b23cefedf01c946": {
   "reason": "annet språk",
   "date": "2026-11-16"
+ },
+ "https://www.hellofresh.no/recipes/the-big-fresh-cheeseburger-65f2f3b2086e015a835869e3": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/thyme-pork-6222419199dd8b1f2638ac8e": {
   "reason": "annet språk",
@@ -15623,6 +17139,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/tomato-ricotta-and-basil-stuffed-chicken-65faa28289ba98305e89c041": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/tomatsoppa-622f7015cc17816ab144f30f": {
   "reason": "annet språk",
   "date": "2026-11-02"
@@ -15655,6 +17175,14 @@
   "reason": "annet språk",
   "date": "2026-11-09"
  },
+ "https://www.hellofresh.no/recipes/tortilla-pizza-6597c9cf6b4bf2cf1c67de03": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/tortilla-pizza-pockets-659e86aa70cc438cf4f7818a": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/tortilla-with-baked-veggies-64770658904daffe76f26980": {
   "reason": "ikke oppskrift",
   "date": "2026-11-23"
@@ -15679,6 +17207,18 @@
   "reason": "annet språk",
   "date": "2026-10-26"
  },
+ "https://www.hellofresh.no/recipes/tropical-mango-and-coconut-pancakes-65fd4ca578b19ca7c0a951f9": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/tropical-smoothie-kit-65dc81f4ed8dba6400939105": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/tropisk-pulled-pork-65a67eb1cbafa858007b49d7": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/trout-pasta-642bc06e6725a79a3ad734f5": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -15699,6 +17239,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/turkish-meatballs-in-spiced-lemon-sauce-65bcdff7fb38871420c622b0": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/turkish-mixed-mince-flatbread-6502ca1f53d80a036210e289": {
   "reason": "annet språk",
   "date": "2026-11-30"
@@ -15715,6 +17259,10 @@
   "reason": "annet språk",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/tuscan-inspired-chicken-and-potatoes-65a0060e70cc438cf4f7ae66": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/tuscan-salmon-and-creamy-tagliatelle-64788e48904daffe76f26a36": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -15722,6 +17270,10 @@
  "https://www.hellofresh.no/recipes/tuscan-spiced-mixed-mince-rigatoni-6349418be9568549b78497f7": {
   "reason": "annet språk",
   "date": "2026-11-09"
+ },
+ "https://www.hellofresh.no/recipes/tyrkiske-kjottkaker-i-krydret-sitronsaus-65c23c72600bb8e53d74e8f6": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/ugnsbakad-aggakaka-62224220f270d020a321f47d": {
   "reason": "annet språk",
@@ -15891,6 +17443,10 @@
   "reason": "ikke middag",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/vegetarian-pulled-bean-gyro-wrap-65b8ee86ff40ab187c9ed124": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/vegetarian-pulled-bean-teriyaki-644771fbb9e290fea667b1a0": {
   "reason": "annet språk",
   "date": "2026-11-23"
@@ -15966,6 +17522,10 @@
  "https://www.hellofresh.no/recipes/vegetarisk-poke-bowl-6222420a3d13a6577e460fa0": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/vegetarisk-pulled-bean-gyro-65bb93fafb38871420c606c3": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/vegetarisk-pulled-beans-gyros-64d20cd32a63efcc605eb230": {
   "reason": "ikke middag",
@@ -16043,6 +17603,14 @@
   "reason": "ikke oppskrift",
   "date": "2026-11-30"
  },
+ "https://www.hellofresh.no/recipes/veggie-bag-large-660fcde69064812f61707a57": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
+ },
+ "https://www.hellofresh.no/recipes/veggie-breakfast-bagel-659ff62daa12a55eb353a73b": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/veggie-chilli-dog-653a4f5ae06ba9910276d9d8": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -16055,6 +17623,10 @@
   "reason": "annet språk",
   "date": "2026-11-16"
  },
+ "https://www.hellofresh.no/recipes/veggie-kebab-bowl-with-couscous-and-red-cabbage-salad-65f857dc4690e3c090470c34": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/veggie-kebab-loaded-baking-potatoes-6565bacb2d94ad532d621adc": {
   "reason": "annet språk",
   "date": "2026-12-07"
@@ -16062,6 +17634,10 @@
  "https://www.hellofresh.no/recipes/veggie-kebab-style-pulled-beans-651fd905be675f371f8acaa7": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/veggie-korean-bbq-tacos-65967fb9c7596f421e53ee8e": {
+  "reason": "ikke oppskrift",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/veggie-lasagna-63984758145057b782b23e31": {
   "reason": "ikke oppskrift",
@@ -16123,6 +17699,10 @@
   "reason": "annet språk",
   "date": "2026-11-23"
  },
+ "https://www.hellofresh.no/recipes/vietnamese-haddock-65bcdff04ea9c06e9e3328f8": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
  "https://www.hellofresh.no/recipes/vietnamese-meatballs-62cbc52e4743ced996b0dd4f": {
   "reason": "annet språk",
   "date": "2026-11-09"
@@ -16178,6 +17758,10 @@
  "https://www.hellofresh.no/recipes/w35-veggie-fajitas-62224227b3913b0d754fd181": {
   "reason": "annet språk",
   "date": "2026-10-26"
+ },
+ "https://www.hellofresh.no/recipes/walnut-cake-with-pear-6597e8f1aa12a55eb353149f": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/warm-chicken-salad-627a3c837497c13c5c9b987f": {
   "reason": "annet språk",
@@ -16274,6 +17858,10 @@
  "https://www.hellofresh.no/recipes/zucchini-and-cheese-gratinated-chicken-656de49502bcfeab65561aee": {
   "reason": "annet språk",
   "date": "2026-12-07"
+ },
+ "https://www.hellofresh.no/recipes/zucchini-and-tomato-gratin-65aa8ede205245479062784d": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
  },
  "https://www.hellofresh.no/recipes/zucchinibatar-622f7025ce4c391b71377ecb": {
   "reason": "annet språk",
@@ -21855,6 +23443,10 @@
   "reason": "ikke middag",
   "date": "2026-12-07"
  },
+ "https://www.matprat.no/oppskrifter/kos/lam-morbrad-i-spinatsalat-med-honningdressing/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
  "https://www.matprat.no/oppskrifter/kos/lammecarre-med-persimonchutney/": {
   "reason": "ikke middag",
   "date": "2026-12-07"
@@ -21862,5 +23454,657 @@
  "https://www.matprat.no/oppskrifter/kos/lammekoteletter-med-sennepsmor/": {
   "reason": "ikke middag",
   "date": "2026-12-07"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lammeskiver-med-kapers--og-tomatsalsa/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lefserull-med-fenalar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lemon-bars/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lemonade-med-koriander-og-gronn-chili/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lemonade/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/limesukker/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/limoncello-spritz/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/linser/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/loaded-nykal/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lokringer/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/london-fog-te/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lumumba---varm-kakao-med-rom/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lun-ost-med-multer-pa-bal/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lun-salat-med-blodpudding-epler-og-linser/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/lune-pannekaker-med-is-og-bar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/maiskrem-med-chilismor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/maissalsa/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/maistortilla/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/makroner-med-bringebar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/makroner-med-gul-krem/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/makroner-med-salt-karamell/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/makronsandwich-med-sjokoladeis/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mandelfristelser/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mandelmelk/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mandelpotet-med-spekeskinke/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mandelsmor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mango-sticky-rice/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mangochutney--og-peanottdip/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mangodressing/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mangosalsa/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mangosorbet/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marengsjuletrar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marinerte-oliven/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marinerte-sjampinjonger/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marry-me-chicken-med-pasta/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marry-me-chicken/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marshmallows/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/marsipanpolse/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/matcha-latte/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mexikansk-salsa/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/milkshake-med-oreokake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/milkshake-med-ostekake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/milkshake-med-pavlova/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/milkshake-med-pistasj/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mini-doughnuts-med-sitronglasur/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mini-eplekake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mini-skoleboller/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/minicroissanter-med-appelsinmarmelade/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/minicroissanter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mochi-iskrem/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mochi-isrull/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mocktail-med-honning-og-ingefarol/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/mojito-med-jordbar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/monkey-bread-muffins/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/monkeybread-med-ramslok/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/monster-cookies/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/muffins-med-bygg/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/muffins-med-rabarbra/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/muffins-med-sjokoladebiter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/muhammara-paprikadip-fra-syria/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/muslibars/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/myke-pannebrod-med-lammeboller/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/neslepesto-med-valnotter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/neslerundstykker/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/nord-norske-lunsjvafler/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/notter-i-honning/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/nottesaus/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/nottesmor-med-cashew/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/nottesmor-med-pekan/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/okonomiyaki/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/olivenmajones/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ollebrod/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/opp-ned-kake-med-bringebar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/opp-ned-kake-med-plommer/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/oreo-milkshake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ost--og-hvitloksbaguette/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/osteboller-med-pulled-pork/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ostekake-med-bygggryn-og-bringebar/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ostekake-med-chevre-og-posjert-pare/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ostekake-med-snofrisk/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ostesaus/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ostevaffel-med-brie/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ovnsbakt-asparges-med-spekeskinkesmor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ovnsbakte-persillerotter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ovnspannekake-med-honning-og-notter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ovnsstekte-poteter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pai-med-stikkelsbar-og-marengs/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/panna-cotta-med-appelsinsaus/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pannebiff/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pannekaketarn-med-blodappelsinkrem/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pappas-beste-vafler/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/parekake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/paresyltetoy/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/paskemakroner/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pasta-al-limone/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pastinakkchips/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pavlova-i-airfryer/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pavlova-med-appelsin-og-sjokolade/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pavlova-med-appelsin/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pavlova-til-paske/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/peanottsmor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pepperkake-med-blamuggost/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pepperkakeby-i-krukke/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pepperkakecookies/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/peppermyntegodis/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pesto/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/physalis-relish/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pimientos-de-padron-stekt-padronpaprika/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pinnebrod-med-sjokolade-og-notter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pinnekjott-med-bbq-saus/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pinsa-med-pulled-pork/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pisket-smor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pistasjkrem/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pizza-med-moreller-og-feta/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pizzadeig/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pizzasnurrer-med-chilimayo/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pizzasnurrer-med-kjottdeig/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/plommeclafoutis/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/plommekake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/plommesaus/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/plommesyltetoy/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/plommeterte-med-marengs/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/polse-med-eple--og-rodbetsalsa/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/polser-med-mais--og-chilisalsa/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pommes-frites/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/popcornmakroner/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pornstar-martini/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/posjerte-eggepakker-med-urter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potet--og-aiolisalat-med-chorizo/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potet--og-mandelkake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potet--og-sellerirosti/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetchips/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetkake-med-pinnekjott/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetkroketter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetsalat-med-oljedressing/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetsalat-med-sennepsvinaigrette/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetsalat-med-spinat-og-fetaost/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetsalat-med-stilkkapers/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/potetstrips/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/profiteroles/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pulled-pork-bbq-pizza/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pulled-pork-i-stekeovnen/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pulled-pork-med-julerub/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/pulled-pork-sandwich-med-syltet-fennikel/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/punsjeboller/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/quinoakaker/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/rabarbra-tarte-tatin/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/rabarbraketchup/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/rabarbramarmelade/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/rabarbrapai-med-vaniljesaus/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/rabarbraterte-med-diplomatkrem/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/rakrem-med-frosne-bar-og-kakekronsj/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ramslokpesto/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ramslokpoteter/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ramslokpure/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ramsloksalt/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/ravioli-med-brunet-safransmor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/red-curry-beef/": {
+  "reason": "annet språk",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/red-velvet-cupcakes/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/red-velvet-kake/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/reinsdyrbiff-med-lime--og-einebarsmor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/reinsdyrbiff-med-nottesmor/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
+ },
+ "https://www.matprat.no/oppskrifter/kos/reinsdyrbiff-med-varm-rosenkal--og-olivensalat/": {
+  "reason": "ikke middag",
+  "date": "2026-12-14"
  }
 }
